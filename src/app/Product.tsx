@@ -85,9 +85,17 @@ const asState = (v: string | string[] | undefined): ListState => (v === 'loading
 /** A list's load state, previewable from the URL; retry goes through loading back to ready. */
 function useListState(initial: ListState) {
   const [state, setState] = useState<ListState>(initial);
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(
+    () => () => {
+      if (timer.current) clearTimeout(timer.current);
+    },
+    [],
+  );
   const retry = () => {
     setState('loading');
-    setTimeout(() => setState('ready'), 700);
+    if (timer.current) clearTimeout(timer.current);
+    timer.current = setTimeout(() => setState('ready'), 700);
   };
   return [state, retry] as const;
 }

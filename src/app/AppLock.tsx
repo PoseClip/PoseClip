@@ -34,6 +34,13 @@ export default function AppLockScreen() {
   const [shakeKey, setShakeKey] = useState(0);
   const [prototype, setPrototype] = useState(false);
   const checking = useRef(false);
+  const mounted = useRef(true);
+  useEffect(
+    () => () => {
+      mounted.current = false;
+    },
+    [],
+  );
   const bottom = Math.max(insets.bottom, 34);
 
   useEffect(() => {
@@ -74,6 +81,7 @@ export default function AppLockScreen() {
       setTimeout(async () => {
         const ok = await verifyPasscode(next);
         checking.current = false;
+        if (!mounted.current) return;
         if (ok) setMode('open');
         else {
           setCur('');

@@ -31,12 +31,16 @@ const secureStorage: SupportedStorage = {
   async setItem(key, value) {
     if (isServer) return;
     if (Platform.OS === 'web') return AsyncStorage.setItem(key, value);
+    const old = Number((await SecureStore.getItemAsync(`${key}.n`)) ?? 0);
     if (value.length <= CHUNK) {
+      // A short value replacing a chunked one: drop every old chunk so no token fragment is left behind.
+      for (let i = 0; i < old; i++) await SecureStore.deleteItemAsync(`${key}.${i}`);
       await SecureStore.deleteItemAsync(`${key}.n`);
       return SecureStore.setItemAsync(key, value);
     }
     const parts = Math.ceil(value.length / CHUNK);
     for (let i = 0; i < parts; i++) await SecureStore.setItemAsync(`${key}.${i}`, value.slice(i * CHUNK, (i + 1) * CHUNK));
+    for (let i = parts; i < old; i++) await SecureStore.deleteItemAsync(`${key}.${i}`);
     await SecureStore.setItemAsync(`${key}.n`, String(parts));
     await SecureStore.deleteItemAsync(key);
   },

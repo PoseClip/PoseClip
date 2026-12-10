@@ -88,7 +88,7 @@ export default function CashOutScreen() {
 
   const cash = () => {
     if (!ready) return;
-    // TODO(server): call the `creator-cashout` Supabase edge function with { method: m } (amount is computed server-side). Never log payout details.
+    // TODO(server): call supabase.rpc('cash_out', { p_amount_cents, p_method: m }); it checks the gate and the balance in one transaction and records the ledger row. Never log payout details.
     setSent(true);
   };
 

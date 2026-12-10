@@ -1,4 +1,4 @@
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { View } from 'react-native';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Path } from 'react-native-svg';
@@ -26,6 +26,13 @@ export default function PasscodeSetupScreen() {
   const [err, setErr] = useState('');
   const [shakeKey, setShakeKey] = useState(0);
   const checking = useRef(false);
+  const mounted = useRef(true);
+  useEffect(
+    () => () => {
+      mounted.current = false;
+    },
+    [],
+  );
 
   const fail = (message: string) => {
     setCur('');
@@ -55,6 +62,7 @@ export default function PasscodeSetupScreen() {
     if (next.length === PASSCODE_LENGTH) {
       checking.current = true;
       setTimeout(async () => {
+        if (!mounted.current) return;
         await check(next);
         checking.current = false;
       }, 180);
