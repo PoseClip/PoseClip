@@ -86,7 +86,7 @@ export default function OccasionScreen() {
           </View>
           <ScrollView horizontal showsHorizontalScrollIndicator={false} accessibilityRole="tablist" accessibilityLabel="Occasion" contentContainerStyle={{ gap: 8, paddingHorizontal: 16, paddingVertical: 12 }}>
             {OCCASIONS.map((o) => (
-              <Chip key={o} label={o} role="tab" selected={occ === o} onPress={() => setOcc(o)} />
+              <Chip key={o} caps label={o} role="tab" selected={occ === o} onPress={() => setOcc(o)} style={{ borderColor: color.ink }} />
             ))}
           </ScrollView>
           <View style={{ marginHorizontal: 16, paddingVertical: 12, paddingHorizontal: 14, borderRadius: 14, backgroundColor: color.surface, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 10 }}>

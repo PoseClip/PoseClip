@@ -19,7 +19,9 @@ import { COLLECTION, COMING_SOON_SECONDS, FEATURE_SIZES, NEW_DROPS, ROTATION, WA
 export function usePageMetrics() {
   const insets = useSafeAreaInsets();
   const { height, width } = useWindowDimensions();
-  return { top: insets.top + 41, vs: Math.min(1, height / 844), insets, width, height };
+  // Page content starts 46 pt below the top chrome (design: chrome at 54, content at 100), so it
+  // follows the chrome's 8 pt floor when there is no top inset and the two never overlap.
+  return { top: Math.max(insets.top - 5, 8) + 46, vs: Math.min(1, height / 844), insets, width, height };
 }
 
 const fill = { position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 } as const;

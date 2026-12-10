@@ -24,10 +24,13 @@ export function Countdown({ seconds, style }: { seconds: number; style?: StylePr
     >
       {cells.map(([n, label], i) => (
         <View key={label} style={{ flex: 1, paddingVertical: 12, alignItems: 'center', borderRightWidth: i < 2 ? 1 : 0, borderRightColor: color.ink }}>
-          <Text size={30} weight={300} style={{ fontVariant: ['tabular-nums'] }}>
+          {/* The design's line boxes: 30 px Jost at its normal 1.44 line height, and the unit in a 16 px (23 pt) line, so each cell is ~91 pt tall. */}
+          <Text size={30} weight={300} lineHeight={1.44} style={{ fontVariant: ['tabular-nums'] }}>
             {n}
           </Text>
-          <Label color={color.sub}>{label}</Label>
+          <Label color={color.sub} lineHeight={2.1}>
+            {label}
+          </Label>
         </View>
       ))}
     </View>

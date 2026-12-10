@@ -15,7 +15,8 @@ export interface RatingStarsProps {
 
 /** Five small stars as drawn on the product page ("Rated 4.8 out of 5"). */
 export function RatingStars({ rating, size = 14, style }: RatingStarsProps) {
-  const filled = Math.round(rating);
+  // 4.8 draws four full stars and a grey fifth, as the design does.
+  const filled = Math.floor(rating);
   return (
     <View accessibilityRole="image" accessibilityLabel={`Rated ${rating} out of 5`} style={[{ flexDirection: 'row', gap: 2 }, style]}>
       {[0, 1, 2, 3, 4].map((i) => (

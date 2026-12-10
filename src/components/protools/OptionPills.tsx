@@ -14,7 +14,7 @@ export interface OptionPillsProps {
   outline?: 'ink' | 'quiet';
   /** 40 pt (default for grids) or 34 pt pills. Hit areas still reach 44 pt. */
   height?: 34 | 40;
-  /** Uppercase tracked text (IndieLabels slots). */
+  /** The kit's `caps` chip: 11 pt uppercase tracked label (IndieLabels slots). */
   uppercase?: boolean;
   style?: StyleProp<ViewStyle>;
 }
@@ -28,8 +28,8 @@ export function OptionPills({ options, value, onChange, accessibilityLabel, colu
         const chip = (
           <Chip
             key={o}
-            label={uppercase ? o.toUpperCase() : o}
-            accessibilityLabel={o}
+            caps={uppercase}
+            label={o}
             selected={on}
             onPress={() => onChange(i)}
             style={{ height, borderRadius: height / 2, borderColor: outline === 'ink' || on ? color.ink : color.lineStrong, paddingHorizontal: 14 }}

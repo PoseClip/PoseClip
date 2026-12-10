@@ -86,7 +86,7 @@ export default function CheckoutScreen() {
           </TotalsBlock>
         </Rise>
       </ScreenScroll>
-      <BottomBar>
+      <BottomBar style={{ paddingHorizontal: 16 }}>
         <PayButton label={payLabel} amount={total} href={payHref} />
       </BottomBar>
     </Screen>

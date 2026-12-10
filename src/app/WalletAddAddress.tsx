@@ -12,16 +12,14 @@ import {
   DefaultSwitch,
   DoneBanner,
   FormError,
-  US_STATES,
   ADDRESS_COUNTRIES,
 } from "@/components/wallet";
 
 /**
  * Wallet · Add an address (design/WalletAddAddress.dc.html).
  * Label (Home / Work / Other), full name, street, apartment, city, state, ZIP, country,
- * phone for the courier and "Use as my default address". In the United States the state is
- * picked from a chooser sheet (elsewhere it's a free-text region); the design's country
- * select is a chooser sheet too. "Save address" checks name, street, city and ZIP, then
+ * phone for the courier and "Use as my default address". City, State and ZIP share one row
+ * (1.4 : 0.8 : 1) as plain fields; the design's country select is a chooser sheet. "Save address" checks name, street, city and ZIP, then
  * shows the saved line and "Back to Wallet" (→ Wallet). Back → Wallet. No search params.
  * Nothing leaves local state.
  */
@@ -46,7 +44,7 @@ export default function WalletAddAddressScreen() {
   const [def, setDef] = useState(false);
   const [err, setErr] = useState("");
   const [done, setDone] = useState(false);
-  const [picker, setPicker] = useState<"state" | "country" | null>(null);
+  const [picker, setPicker] = useState<"country" | null>(null);
 
   const us = country === "United States";
   const edit = (set: (v: string) => void) => (v: string) => {
@@ -128,25 +126,16 @@ export default function WalletAddAddressScreen() {
                 textContentType="addressCity"
                 autoCapitalize="words"
               />
-              <View style={{ flex: 0.8 }}>
-                {us ? (
-                  <ChooserField
-                    label="State"
-                    value={st}
-                    placeholder="NY"
-                    onPress={() => setPicker("state")}
-                  />
-                ) : (
-                  <LineField
-                    label="State"
-                    value={st}
-                    onChangeText={edit(setSt)}
-                    placeholder="NY"
-                    autoComplete="postal-address-region"
-                    textContentType="addressState"
-                  />
-                )}
-              </View>
+              <LineField
+                containerStyle={{ flex: 0.8 }}
+                label="State"
+                value={st}
+                onChangeText={edit(setSt)}
+                placeholder="NY"
+                autoComplete="postal-address-region"
+                textContentType="addressState"
+                autoCapitalize="characters"
+              />
               <LineField
                 containerStyle={{ flex: 1 }}
                 label="ZIP"
@@ -200,24 +189,11 @@ export default function WalletAddAddressScreen() {
         )}
       </BottomBar>
       <ChooserSheet
-        visible={picker === "state"}
-        title="State"
-        options={US_STATES.map(([code, n]) => ({
-          value: code,
-          label: n,
-          meta: code,
-        }))}
-        value={st}
-        onPick={edit(setSt)}
-        onClose={() => setPicker(null)}
-      />
-      <ChooserSheet
         visible={picker === "country"}
         title="Country"
         options={ADDRESS_COUNTRIES.map((c) => ({ value: c, label: c }))}
         value={country}
         onPick={(c) => {
-          if ((c === "United States") !== us) setSt("");
           setCountry(c);
           setErr("");
         }}

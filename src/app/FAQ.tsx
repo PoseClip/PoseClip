@@ -49,9 +49,8 @@ export default function FAQScreen() {
               <Chip
                 key={t}
                 label={t}
+                caps
                 selected={tab === t}
-                size="s"
-                style={{ height: 34, borderRadius: 17, paddingHorizontal: 14 }}
                 onPress={() => {
                   setTab(t);
                   setOpen(-1);

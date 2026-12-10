@@ -7,9 +7,9 @@ import { Rise } from '@/motion';
 import { Text, Label } from '@/theme/Text';
 import { color } from '@/theme/tokens';
 import { formatUSD } from '@/lib/rules/fees';
-import { bag, bagActions, useBag } from '@/state/bag';
+import { bagActions, useBag } from '@/state/bag';
 import { useListLoad } from '@/components/profile';
-import { BagLine, TotalsBlock, TotalsRow, FitFinePrint, AddressRow, PaymentRow, PayButton, SAMPLE_BAG } from '@/components/orders';
+import { BagLine, TotalsBlock, TotalsRow, FitFinePrint, AddressRow, PaymentRow, PayButton, seedSampleBag } from '@/components/orders';
 
 /**
  * Shop 2 · Bag (design/Bag.dc.html).
@@ -22,16 +22,12 @@ import { BagLine, TotalsBlock, TotalsRow, FitFinePrint, AddressRow, PaymentRow, 
  * The first time the screen opens with nothing in the bag (and no `state`), the
  * design's two Look 01 pieces are added so the screen can be previewed as drawn.
  */
-let seeded = false;
-
 export default function BagScreen() {
   const params = useLocalSearchParams<{ state?: string }>();
   const items = useBag((s) => s.items);
 
   useEffect(() => {
-    if (seeded || params.state) return;
-    seeded = true;
-    if (bag.get().items.length === 0) SAMPLE_BAG.forEach((p) => bagActions.add(p));
+    if (!params.state) seedSampleBag();
   }, [params.state]);
 
   const { status, retry } = useListLoad(items.length, params.state, 600);

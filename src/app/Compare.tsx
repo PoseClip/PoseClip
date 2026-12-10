@@ -60,7 +60,7 @@ export default function CompareScreen() {
           />
           <ChipRow role="list" accessibilityLabel="Angle" style={{ paddingHorizontal: 16, paddingVertical: 12 }}>
             {ANGLES.map((a) => (
-              <Chip key={a} role="tab" label={a} selected={angle === a} haptic="selection" onPress={() => setAngle(a)} />
+              <Chip key={a} caps role="tab" label={a} selected={angle === a} haptic="selection" onPress={() => setAngle(a)} style={{ borderColor: color.ink }} />
             ))}
           </ChipRow>
           <View style={{ flexDirection: 'row', gap: 8, paddingHorizontal: 16 }}>

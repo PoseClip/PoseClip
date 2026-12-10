@@ -1,7 +1,6 @@
 import React, { useState } from 'react';
-import { Image, ScrollView, View } from 'react-native';
-import * as ImagePicker from 'expo-image-picker';
-import { Screen, ScreenScroll, Header, ScreenTitle, BottomBar, Press, Chip, ChipRow, Figure, Icon } from '@/ui';
+import { ScrollView, View } from 'react-native';
+import { Screen, ScreenScroll, Header, ScreenTitle, BottomBar, Press, Chip, ChipRow, Figure } from '@/ui';
 import { Rise } from '@/motion';
 import { Text, Label } from '@/theme/Text';
 import { color } from '@/theme/tokens';
@@ -13,8 +12,7 @@ import { RoundStep, PayButton, ORDER_48213 } from '@/components/orders';
  * List a bought piece with its original Angle Proof clips (Front, Side, Back, Walk; each
  * can be left out), the condition, a price stepped by $20 between $40 and the paid $520,
  * and the split: buyer pays, the 10% resale fee (RESALE_FEE), what you get. "List for $360"
- * becomes "Listed ✓ with original clips". Your own photos can be added to the clip strip
- * through the phone's photo picker (an addition to the design, see the report). No search params.
+ * becomes "Listed ✓ with original clips". No search params.
  */
 const CLIPS = [
   { t: 'Front', angle: 'Front' },
@@ -32,7 +30,6 @@ export default function ResellScreen() {
   const [priceCents, setPriceCents] = useState(36000);
   const [cond, setCond] = useState('Like new');
   const [clips, setClips] = useState<boolean[]>(CLIPS.map(() => true));
-  const [photos, setPhotos] = useState<string[]>([]);
   const [listed, setListed] = useState(false);
 
   const feeCents = round(priceCents * RESALE_FEE);
@@ -40,12 +37,6 @@ export default function ResellScreen() {
   const setPrice = (next: number) => {
     setPriceCents(Math.min(piece.priceCents, Math.max(MIN_CENTS, next)));
     setListed(false);
-  };
-
-  const addPhoto = async () => {
-    const res = await ImagePicker.launchImageLibraryAsync({ mediaTypes: ['images'], quality: 0.9, selectionLimit: 4, allowsMultipleSelection: true }).catch(() => null);
-    if (!res || res.canceled) return;
-    setPhotos((p) => [...p, ...res.assets.map((a) => a.uri)].slice(0, 4));
   };
 
   return (
@@ -92,19 +83,6 @@ export default function ResellScreen() {
                     </Label>
                   </Press>
                 ))}
-                {photos.map((uri) => (
-                  <View key={uri} style={{ width: 74, height: 110, borderRadius: 10, borderWidth: 2, borderColor: color.ink, overflow: 'hidden' }}>
-                    <Image source={{ uri }} style={{ width: '100%', height: '100%' }} accessibilityIgnoresInvertColors accessibilityLabel="Your photo" />
-                  </View>
-                ))}
-                {photos.length < 4 ? (
-                  <Press accessibilityLabel="Add a photo" pressScale={0.97} onPress={addPhoto} style={{ width: 74, height: 110, borderRadius: 10, borderWidth: 1, borderStyle: 'dashed', borderColor: color.lineStrong, alignItems: 'center', justifyContent: 'center', gap: 4 }}>
-                    <Icon name="plus" size={18} color={color.sub} />
-                    <Label letterSpacing={1} color={color.sub}>
-                      Photo
-                    </Label>
-                  </Press>
-                ) : null}
               </ScrollView>
               <Text size={12} lineHeight={1.5} color={color.sub}>
                 From @noor.wears’s Angle Proof look. Buyers see exactly how it’s made and how it fits, from the day it was new. @noor.wears is credited.
@@ -115,7 +93,7 @@ export default function ResellScreen() {
               <Label color={color.sub}>Condition</Label>
               <ChipRow accessibilityLabel="Condition">
                 {CONDITIONS.map((c) => (
-                  <Chip key={c} label={c} selected={cond === c} onPress={() => setCond(c)} />
+                  <Chip key={c} caps label={c} selected={cond === c} onPress={() => setCond(c)} style={{ borderColor: color.ink }} />
                 ))}
               </ChipRow>
             </View>

@@ -80,13 +80,9 @@ export function PieceRow({ piece, size, included, onToggle, onSize, last }: Piec
           {piece.brand}
         </Label>
         <Text size={15}>{piece.name}</Text>
-        <View style={{ flexDirection: 'row', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
-          <Press accessibilityLabel={`Size ${size}, change`} onPress={onSize} disabled={!onSize} style={{ alignSelf: 'flex-start', minHeight: 28, paddingHorizontal: 10, borderWidth: 1, borderColor: color.ink, borderRadius: 14, alignItems: 'center', justifyContent: 'center', flexDirection: 'row', gap: 4 }}>
-            <Text size={12}>Size {size}</Text>
-            {onSize ? <Icon name="chevronDown" size={10} color={color.ink} strokeWidth={2} /> : null}
-          </Press>
-          {piece.earnsCommission ? <EarnsCommissionBadge /> : null}
-        </View>
+        <Press accessibilityLabel={`Size ${size}, change`} onPress={onSize} style={{ alignSelf: 'flex-start', minHeight: 28, paddingHorizontal: 10, borderWidth: 1, borderColor: color.ink, borderRadius: 14, alignItems: 'center', justifyContent: 'center' }}>
+          <Text size={12}>Size {size} ▾</Text>
+        </Press>
       </View>
       <PriceLine priceCents={piece.priceCents} size={15} />
     </View>

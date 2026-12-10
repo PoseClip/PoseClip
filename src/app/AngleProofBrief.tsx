@@ -5,9 +5,9 @@ import { Screen, ScreenScroll, Header, ScreenTitle, Button, Chip, ChipRow } from
 import { Rise } from '@/motion';
 import { Label, Text } from '@/theme/Text';
 import { color } from '@/theme/tokens';
-import { formatUSD } from '@/lib/rules/fees';
+import { formatUSD, splitCollab } from '@/lib/rules/fees';
 import { GradientFill } from '@/components/runway';
-import { FinePrint, OfferSplit, BriefPieceRow, PROOF_PIECES, PROOF_CREATOR_COUNTS, PROOF_FEE_CENTS } from '@/components/live';
+import { FinePrint, BriefPieceRow, PROOF_PIECES, PROOF_CREATOR_COUNTS, PROOF_FEE_CENTS } from '@/components/live';
 
 /**
  * Brand · Angle Proof brief (design/AngleProofBrief.dc.html).
@@ -22,6 +22,7 @@ export default function AngleProofBriefScreen() {
   const [sent, setSent] = useState(false);
   const k = PROOF_PIECES.filter((_, i) => sel[i]).length;
   const total = k * n * PROOF_FEE_CENTS;
+  const split = splitCollab(total);
   const footH = 14 + 52 + Math.max(insets.bottom, 34);
 
   return (
@@ -65,7 +66,8 @@ export default function AngleProofBriefScreen() {
                 {PROOF_CREATOR_COUNTS.map((c) => (
                   <Chip
                     key={c}
-                    label={`${c} creators`.toUpperCase()}
+                    caps
+                    label={`${c} creators`}
                     accessibilityLabel={`${c} creators`}
                     selected={n === c}
                     onPress={() => {
@@ -78,16 +80,12 @@ export default function AngleProofBriefScreen() {
               </ChipRow>
               <FinePrint>Picked for a range of heights and sizes, from the fit details creators typed in.</FinePrint>
             </View>
-            <OfferSplit
-              budgetCents={total}
-              budgetLabel="You pay"
-              totalLabel="You pay"
-              showFee={false}
-              lines={[
-                { label: 'Per piece, per creator', amount: formatUSD(PROOF_FEE_CENTS) },
-                { label: 'Shoots', amount: String(k * n) },
-              ]}
-            />
+            <View accessibilityLabel="Brief summary" style={{ padding: 14, borderRadius: 14, backgroundColor: color.surface, gap: 8 }}>
+              <SumRow k="Per piece, per creator" v={formatUSD(PROOF_FEE_CENTS)} />
+              <SumRow k="Shoots" v={String(k * n)} />
+              <SumRow k={`Creators get ${Math.round(split.creatorShare * 100)}%`} v={formatUSD(split.creatorCents)} />
+              <SumRow k="You pay" v={formatUSD(total)} bold />
+            </View>
           </View>
         </Rise>
       </ScreenScroll>
@@ -102,5 +100,19 @@ export default function AngleProofBriefScreen() {
         <Button title={sent ? 'Brief sent ✓' : `Send brief · ${formatUSD(total)}`} accessibilityState={{ selected: sent }} haptic="medium" disabled={total === 0} onPress={() => setSent(true)} />
       </View>
     </Screen>
+  );
+}
+
+/** One 14 pt line of the summary box (the total in 600). */
+function SumRow({ k, v, bold }: { k: string; v: string; bold?: boolean }) {
+  return (
+    <View accessible accessibilityLabel={`${k} ${v}`} style={{ flexDirection: 'row', justifyContent: 'space-between', gap: 12 }}>
+      <Text size={14} weight={bold ? 600 : 400} style={{ flexShrink: 1 }}>
+        {k}
+      </Text>
+      <Text size={14} weight={bold ? 600 : 400}>
+        {v}
+      </Text>
+    </View>
   );
 }

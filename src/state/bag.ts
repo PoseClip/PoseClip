@@ -7,6 +7,8 @@ export interface BagItem {
   name: string;
   priceCents: number;
   size: string;
+  /** Color name the buyer picked ("Cream"); the bag prints "Cream · S". */
+  color?: string;
   qty: number;
   /** Creator whose look drove this add (for the 10% commission). */
   attributedCreator?: string | null;
@@ -25,7 +27,7 @@ export const useBag = bag.use;
 export const bagActions = {
   add(item: Omit<BagItem, 'id' | 'qty'> & { qty?: number }) {
     bag.set((s) => {
-      const existing = s.items.find((i) => i.pieceId === item.pieceId && i.size === item.size);
+      const existing = s.items.find((i) => i.pieceId === item.pieceId && i.size === item.size && i.color === item.color);
       if (existing) return { items: s.items.map((i) => (i === existing ? { ...i, qty: i.qty + (item.qty ?? 1) } : i)) };
       return { items: [...s.items, { ...item, id: `${item.pieceId}-${item.size}-${Date.now()}`, qty: item.qty ?? 1 }] };
     });

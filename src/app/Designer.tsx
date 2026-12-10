@@ -71,7 +71,7 @@ export default function DesignerScreen() {
             </Hero>
             <View style={{ position: 'absolute', top: insets.top, left: 4 }}>{icon('back', 'Back', () => router.navigate('/Main'))}</View>
             <View style={{ position: 'absolute', top: insets.top, right: 4, flexDirection: 'row' }}>
-              {icon('message', 'Message Maison Verre', () => router.push('/Chat'))}
+              {icon('share', 'Message Maison Verre', () => router.push('/Chat'))}
               {icon('share', 'Share', () => setShareOpen(true))}
               {icon('more', 'More: report or block', () => router.push('/Report'))}
             </View>

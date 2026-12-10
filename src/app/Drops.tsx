@@ -83,12 +83,13 @@ export default function DropsScreen() {
             {FILTERS.map((f) => (
               <Chip
                 key={f.key}
+                caps
                 role="tab"
                 label={f.label}
                 selected={filter === f.key}
                 haptic="selection"
                 onPress={() => setFilter(f.key)}
-                style={{ height: 34, borderRadius: 17, borderColor: color.ink }}
+                style={{ borderColor: color.ink }}
               />
             ))}
           </ScrollView>

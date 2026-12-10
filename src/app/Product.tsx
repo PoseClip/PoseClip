@@ -1,4 +1,4 @@
-import React, { useRef, useState } from 'react';
+import React, { useEffect, useRef, useState } from 'react';
 import { Linking, ScrollView, useWindowDimensions, View } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -9,7 +9,8 @@ import { Text, Label } from '@/theme/Text';
 import { color } from '@/theme/tokens';
 import { bagActions, useBag } from '@/state/bag';
 import { formatUSD } from '@/lib/rules/fees';
-import { PriceLine, SizePicker, FitRow, FitScale, RatingStars, RatingBreakdown, ReviewCard, VideoReviewTile, LookTile, EarnsCommissionBadge, ShareSheet, LookbookSheet, Review, VideoReview, LookFigure } from '@/components/shop';
+import { seedSampleBag } from '@/components/orders';
+import { PriceLine, SizePicker, FitRow, FitScale, RatingStars, RatingBreakdown, ReviewCard, VideoReviewTile, LookTile, ShareSheet, LookbookSheet, Review, VideoReview, LookFigure } from '@/components/shop';
 
 /**
  * Shop 1 · Piece, ratings & reviews (design/Product.dc.html).
@@ -97,6 +98,8 @@ export default function ProductScreen() {
   const { width } = useWindowDimensions();
   const params = useLocalSearchParams<{ size?: string; color?: string; view?: string; reviews?: string; fit?: string }>();
   const bagCount = useBag((s) => s.items.reduce((n, i) => n + i.qty, 0));
+  // The design's header shows the bag with its two sample pieces ("Bag, 2 items").
+  useEffect(seedSampleBag, []);
 
   const [view, setView] = useState(() => Math.max(0, VIEWS.findIndex((v) => v.label === params.view)));
   const [colorIx, setColorIx] = useState(() => Math.max(0, COLORS.findIndex((c) => c.name === params.color)));
@@ -128,7 +131,7 @@ export default function ProductScreen() {
   const toReviews = () => scrollRef.current?.scrollTo({ y: Math.max(0, reviewsY - insets.top - 8), animated: true });
 
   const addToBag = () => {
-    bagActions.add({ ...PIECE, pieceId: PIECE.id, size });
+    bagActions.add({ ...PIECE, pieceId: PIECE.id, size, color: picked.name });
     router.push('/Bag');
   };
 
@@ -188,7 +191,6 @@ export default function ProductScreen() {
                   <Path d="M7 12l3 3 7-7" fill="none" stroke={color.paper} strokeWidth={2.4} />
                 </Svg>
               </Press>
-              <EarnsCommissionBadge />
             </View>
             <View style={{ flexDirection: 'row', justifyContent: 'space-between', alignItems: 'baseline', gap: 12, marginTop: -8 }}>
               <Text size={28} weight={300} lineHeight={1.15} accessibilityRole="header" style={{ flexShrink: 1 }}>

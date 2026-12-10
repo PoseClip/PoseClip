@@ -14,7 +14,7 @@ import { OrderCard, CardActions, Timeline, TimelineStep, OrderLinkRow, Swatch, O
 /**
  * Shop 5 · Orders (design/Orders.dc.html).
  * Active (2) / Past tabs. Active: the Lune Atelier order being prepared (Message seller →
- * Chat, Cancel order → CancelOrder sheet) and the shipped Maison Verre order with its
+ * Chat, Cancel order → CancelOrder) and the shipped Maison Verre order with its
  * delivery progress (Track package → TrackPackage, Message seller → Chat), then
  * Resell it (→ Resell), Start a return (→ ReturnRequest), Withdraw from contract
  * (→ Withdraw; only on EU/UK business-seller orders, per hasWithdrawalRight) and

@@ -100,6 +100,8 @@ export function LineField({
           style={[
             {
               flex: 1,
+              // Lets fields share a row (City / State / ZIP, Expiry / Security code) without overflowing.
+              minWidth: 0,
               height: 48,
               padding: 0,
               borderBottomWidth: 1,

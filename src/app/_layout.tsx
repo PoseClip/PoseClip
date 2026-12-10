@@ -10,7 +10,7 @@ import { color } from '@/theme/tokens';
 void SplashScreen.preventAutoHideAsync();
 
 /** Screens that are bottom sheets over the previous screen (design: scrim + sheet). */
-const SHEET_SCREENS = ['Unfollow', 'Block', 'LookOptions', 'Report', 'ChatOptions', 'CancelOrder'];
+const SHEET_SCREENS = ['Unfollow', 'Block', 'LookOptions', 'Report', 'ChatOptions'];
 /** Full-screen camera and live flows slide up as modals. */
 const MODAL_SCREENS = ['Capture', 'AngleProof', 'GoLive', 'LiveHost', 'CoachCapture'];
 

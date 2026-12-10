@@ -57,7 +57,7 @@ Import with the `@/` alias (`@/ui`, `@/theme`, `@/motion`, `@/lib/rules`, `@/sta
 - Share, photo picker and camera flip use the phone's own sheets and APIs. Pro checkout finishes on poseclip.com (Stripe), not App Store purchase.
 
 ## Navigation
-Single root `Stack` (`src/app/_layout.tsx`), headers off, 380 ms slide; feed tabs cross-fade. Sheet screens (`Unfollow`, `Block`, `LookOptions`, `Report`, `ChatOptions`, `CancelOrder`) are transparent modals built with `SheetScreen`. Camera/live screens are full-screen modals. `TabBar` uses `router.navigate` so tabs never stack. Screens with a tab bar in the design: Main, Look, Angles, Runway, Highlights, Profile, Search, Inbox, Notifications, PersonProfile.
+Single root `Stack` (`src/app/_layout.tsx`), headers off, 380 ms slide; feed tabs cross-fade. Sheet screens (`Unfollow`, `Block`, `LookOptions`, `Report`, `ChatOptions`) are transparent modals built with `SheetScreen`; `CancelOrder` is a full page (normal stack screen). Camera/live screens are full-screen modals. `TabBar` uses `router.navigate` so tabs never stack. Screens with a tab bar in the design: Main, Look, Angles, Runway, Highlights, Profile, Search, Inbox, Notifications, PersonProfile.
 
 ## Done means
 A screen matches its design file side by side, passes `docs/QA_CHECKLIST.md`, every link and button goes where the design says (`npm run routes:check` is clean for it), and it handles the app states.
