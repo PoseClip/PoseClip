@@ -147,17 +147,17 @@ export default function LiveNowScreen() {
               <Icon name="heart" size={22} color={heart ? color.oxblood : color.paper} fill={heart ? color.oxblood : 'none'} strokeWidth={1.6} />
             </RailButton>
             <RailButton accessibilityLabel="Shop this live" onPress={() => setShopOpen(true)} count={String(LIVE_PIECES.length)}>
-              <Svg width={20} height={20} viewBox="0 0 24 24" accessible={false} importantForAccessibility="no">
+              <Svg width={20} height={20} viewBox="0 0 24 24" aria-hidden>
                 <Path d="M6 8h12l-1 12H7z M9 8a3 3 0 016 0" fill="none" stroke={color.paper} strokeWidth={1.6} />
               </Svg>
             </RailButton>
             <RailButton accessibilityLabel="Share this live" onPress={() => setShareOpen(true)}>
-              <Svg width={19} height={19} viewBox="0 0 24 24" accessible={false} importantForAccessibility="no">
+              <Svg width={19} height={19} viewBox="0 0 24 24" aria-hidden>
                 <Path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7" fill="none" stroke={color.paper} strokeWidth={1.6} />
               </Svg>
             </RailButton>
             <RailButton accessibilityLabel="Report this live" role="link" onPress={() => router.push('/Report')}>
-              <Svg width={18} height={18} viewBox="0 0 24 24" accessible={false} importantForAccessibility="no">
+              <Svg width={18} height={18} viewBox="0 0 24 24" aria-hidden>
                 <Path d="M5 21V4h11l-2 4 2 4H5" fill="none" stroke={color.paper} strokeWidth={1.6} />
               </Svg>
             </RailButton>

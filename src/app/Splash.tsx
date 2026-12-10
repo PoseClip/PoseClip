@@ -73,7 +73,7 @@ export default function SplashScreen() {
   return (
     <Screen dark>
       <Press accessibilityLabel="POSECLIP. Tap to continue" pressScale={1} onPress={next} style={{ flex: 1, alignItems: 'center', justifyContent: 'center' }}>
-        <Svg width={150} height={150} viewBox="0 0 96 96" accessible={false}>
+        <Svg width={150} height={150} viewBox="0 0 96 96" aria-hidden>
           <Path d={g.d} fill="none" stroke={color.paper} strokeWidth={8} strokeLinecap="round" strokeLinejoin="round" />
           <Path d={g.arc} fill="none" stroke="#C9726A" strokeWidth={5} strokeLinecap="round" />
         </Svg>

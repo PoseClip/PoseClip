@@ -90,7 +90,7 @@ export default function AppLockScreen() {
 
   return (
     <Screen dark background="#161615">
-      <Svg pointerEvents="none" style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }} width="100%" height="100%" accessible={false} importantForAccessibility="no">
+      <Svg pointerEvents="none" style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }} width="100%" height="100%" aria-hidden>
         <Defs>
           <LinearGradient id="lock" x1="0" y1="0" x2="0" y2="1">
             <Stop offset="0" stopColor={color.darkStage} />

@@ -21,7 +21,7 @@ export function ProgressRing({ progress, text, stroke = color.paper, size = 80, 
   const p = Math.max(0, Math.min(1, progress));
   const cx = size / 2;
   return (
-    <Svg width={size} height={size} viewBox={`0 0 ${size} ${size}`} style={style} accessible={false} importantForAccessibility="no">
+    <Svg width={size} height={size} viewBox={`0 0 ${size} ${size}`} style={style} aria-hidden>
       <Circle cx={cx} cy={cx} r={r} stroke="rgba(255,255,255,.35)" strokeWidth={4} fill="none" />
       <Circle cx={cx} cy={cx} r={r} stroke={stroke} strokeWidth={4} fill="none" strokeLinecap="round" strokeDasharray={`${(c * p).toFixed(1)} ${c.toFixed(1)}`} transform={`rotate(-90 ${cx} ${cx})`} />
       <SvgText x={cx} y={cx + 5} textAnchor="middle" fontSize={13} fill={color.paper} fontFamily={font.regular}>

@@ -19,7 +19,7 @@ export function RatingStars({ rating, size = 14, style }: RatingStarsProps) {
   return (
     <View accessibilityRole="image" accessibilityLabel={`Rated ${rating} out of 5`} style={[{ flexDirection: 'row', gap: 2 }, style]}>
       {[0, 1, 2, 3, 4].map((i) => (
-        <Svg key={i} width={size} height={size} viewBox="0 0 24 24" accessible={false} importantForAccessibility="no">
+        <Svg key={i} width={size} height={size} viewBox="0 0 24 24" aria-hidden>
           <Path d={STAR} fill={i < filled ? color.ink : '#8E8E88'} stroke={color.ink} strokeWidth={1.2} />
         </Svg>
       ))}

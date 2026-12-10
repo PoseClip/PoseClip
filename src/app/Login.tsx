@@ -61,7 +61,7 @@ export default function LoginScreen() {
       ) : (
         <View accessibilityLiveRegion="polite" style={{ paddingTop: 80, paddingHorizontal: 24, alignItems: 'center', gap: 14 }}>
           <View style={{ width: 72, height: 72, borderRadius: 36, backgroundColor: color.surface, alignItems: 'center', justifyContent: 'center' }}>
-            <Svg width={30} height={30} viewBox="0 0 24 24" accessible={false}>
+            <Svg width={30} height={30} viewBox="0 0 24 24" aria-hidden>
               <Path d="M3 6h18v12H3z M3 6l9 7 9-7" fill="none" stroke={color.ink} strokeWidth={1.4} />
             </Svg>
           </View>
@@ -100,7 +100,7 @@ export default function LoginScreen() {
 
 function AppleMark() {
   return (
-    <Svg width={16} height={18} viewBox="0 0 16 19" accessible={false}>
+    <Svg width={16} height={18} viewBox="0 0 16 19" aria-hidden>
       <Path fill={color.paper} d="M13.2 10c0-2.4 2-3.5 2-3.6-1.1-1.6-2.8-1.8-3.4-1.8-1.4-.2-2.8.9-3.5.9s-1.9-.8-3.1-.8C3.6 4.7 2.1 5.6 1.3 7c-1.7 2.9-.4 7.2 1.2 9.6.8 1.2 1.7 2.4 2.9 2.4s1.6-.8 3.1-.8 1.8.8 3.1.8 2-1.2 2.8-2.3c.9-1.3 1.2-2.6 1.3-2.6-.1-.1-2.5-1-2.5-4.1zM10.9 3c.6-.8 1.1-1.9 1-3-.9 0-2.1.6-2.7 1.4-.6.7-1.1 1.8-1 2.9 1 .1 2.1-.5 2.7-1.3z" />
     </Svg>
   );
@@ -108,7 +108,7 @@ function AppleMark() {
 
 function GoogleMark() {
   return (
-    <Svg width={16} height={16} viewBox="0 0 24 24" accessible={false}>
+    <Svg width={16} height={16} viewBox="0 0 24 24" aria-hidden>
       <Path fill={color.ink} d="M21.6 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.4a4.6 4.6 0 01-2 3v2.5h3.2c1.9-1.7 3-4.3 3-7.3z M12 22c2.7 0 5-.9 6.6-2.4l-3.2-2.5c-.9.6-2 1-3.4 1-2.6 0-4.8-1.8-5.6-4.1H3.1v2.6A10 10 0 0012 22z M6.4 14c-.2-.6-.3-1.3-.3-2s.1-1.4.3-2V7.4H3.1a10 10 0 000 9.2z M12 6c1.5 0 2.8.5 3.8 1.5l2.9-2.9A10 10 0 003.1 7.4L6.4 10C7.2 7.7 9.4 6 12 6z" />
     </Svg>
   );

@@ -158,7 +158,7 @@ export default function PasskeySetupScreen() {
 function BenefitIcon({ kind }: { kind: 'key' | 'sync' | 'shield' }) {
   const common = { fill: 'none', stroke: color.ink, strokeWidth: 1.5 };
   return (
-    <Svg width={20} height={20} viewBox="0 0 24 24" accessible={false} importantForAccessibility="no">
+    <Svg width={20} height={20} viewBox="0 0 24 24" aria-hidden>
       {kind === 'key' ? (
         <>
           <Circle cx={8} cy={12} r={4} {...common} />

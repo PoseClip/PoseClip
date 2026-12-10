@@ -39,7 +39,7 @@ export default function SecuritySettingsScreen() {
           <ScreenTitle title="Sign-in & security" />
           <View accessible accessibilityRole="summary" style={{ marginTop: 14, marginHorizontal: 16, padding: 14, backgroundColor: color.surface, flexDirection: 'row', alignItems: 'center', gap: 12 }}>
             <View style={{ width: 44, height: 44, borderRadius: 22, backgroundColor: color.ink, alignItems: 'center', justifyContent: 'center' }}>
-              <Svg width={22} height={22} viewBox="0 0 24 24" accessible={false} importantForAccessibility="no">
+              <Svg width={22} height={22} viewBox="0 0 24 24" aria-hidden>
                 <Path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z M8.5 12l2.5 2.5 4.5-5" fill="none" stroke={color.paper} strokeWidth={1.6} />
               </Svg>
             </View>
@@ -75,7 +75,7 @@ export default function SecuritySettingsScreen() {
           <Section title="Where you’re signed in">
             {devices.map((d) => (
               <View key={d.name} style={{ flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 60, borderBottomWidth: 1, borderBottomColor: color.line }}>
-                <Svg width={22} height={22} viewBox="0 0 24 24" accessible={false} importantForAccessibility="no">
+                <Svg width={22} height={22} viewBox="0 0 24 24" aria-hidden>
                   <Path d={d.icon} fill="none" stroke={color.ink} strokeWidth={1.4} />
                 </Svg>
                 <View style={{ flex: 1 }}>

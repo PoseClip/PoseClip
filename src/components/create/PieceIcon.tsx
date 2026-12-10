@@ -15,7 +15,7 @@ const FALLBACK = 'M14 10 H40 L54 24 L30 44 L10 24 Z M20 18 h.5';
 
 export function PieceIcon({ category, width = 72, height = 54, color: c = color.ink }: { category: string; width?: number; height?: number; color?: string }) {
   return (
-    <Svg width={width} height={height} viewBox="0 0 64 48" accessible={false} importantForAccessibility="no">
+    <Svg width={width} height={height} viewBox="0 0 64 48" aria-hidden>
       <Path d={PIECE_ICON[category] ?? FALLBACK} fill="none" stroke={c} strokeWidth={1.2} strokeLinejoin="round" />
     </Svg>
   );

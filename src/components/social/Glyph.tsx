@@ -9,7 +9,7 @@ import { color } from '@/theme/tokens';
  */
 export function Glyph({ d, size = 20, color: c = color.ink, strokeWidth = 1.4, fill = 'none' }: { d: string; size?: number; color?: string; strokeWidth?: number; /** Fill for the heart when liked. */ fill?: string }) {
   return (
-    <Svg width={size} height={size} viewBox="0 0 24 24" accessible={false} importantForAccessibility="no">
+    <Svg width={size} height={size} viewBox="0 0 24 24" aria-hidden>
       <Path d={d} fill={fill} stroke={c} strokeWidth={strokeWidth} strokeLinecap="round" strokeLinejoin="round" />
     </Svg>
   );

@@ -159,7 +159,7 @@ export function FeedMasthead({ active, variant = 'masthead', issue, searchHref =
 /** The design's up-arrow "back to the previous feed page" glyph (the kit has no arrowUp). */
 export function ArrowUp({ size = 20, color: c = color.ink, strokeWidth = 1.5 }: { size?: number; color?: string; strokeWidth?: number }) {
   return (
-    <Svg width={size} height={size} viewBox="0 0 24 24" accessible={false} importantForAccessibility="no">
+    <Svg width={size} height={size} viewBox="0 0 24 24" aria-hidden>
       <Path d="M12 20V4M5 11l7-7 7 7" fill="none" stroke={c} strokeWidth={strokeWidth} strokeLinecap="round" strokeLinejoin="round" />
     </Svg>
   );

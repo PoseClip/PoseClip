@@ -242,7 +242,7 @@ function Discover({
         style={{ marginHorizontal: 16, marginBottom: 14, paddingVertical: 10, paddingHorizontal: 12, borderRadius: 14, borderWidth: 1, borderColor: color.line, flexDirection: 'row', alignItems: 'center', gap: 12 }}
       >
         <View style={{ width: 56, height: 56, borderRadius: 10, backgroundColor: '#D6D1C8', alignItems: 'center', justifyContent: 'center' }}>
-          <Svg width={40} height={24} viewBox="0 0 64 44" accessible={false}>
+          <Svg width={40} height={24} viewBox="0 0 64 44" aria-hidden>
             <Path d="M6 34 Q6 22 20 22 H34 Q42 22 48 28 L58 32 V38 H6 Z" fill="#3B2C24" />
           </Svg>
         </View>
@@ -340,7 +340,7 @@ function Discover({
                 borderColor: color.ink,
               }}
             >
-              <Svg width={52} height={40} viewBox="0 0 64 48" accessible={false}>
+              <Svg width={52} height={40} viewBox="0 0 64 48" aria-hidden>
                 <Path d={c.icon} fill="none" stroke={color.ink} strokeWidth={1.3} strokeLinejoin="round" />
               </Svg>
               <Label letterSpacing={1.2}>{c.label}</Label>

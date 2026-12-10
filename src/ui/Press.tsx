@@ -1,5 +1,5 @@
 import React, { useCallback, useState } from 'react';
-import { Insets, LayoutChangeEvent, Pressable, PressableProps, StyleProp, ViewStyle, GestureResponderEvent } from 'react-native';
+import { Platform, Insets, LayoutChangeEvent, Pressable, PressableProps, StyleProp, ViewStyle, GestureResponderEvent } from 'react-native';
 import Animated, { useAnimatedStyle, useSharedValue, withSpring } from 'react-native-reanimated';
 import * as Haptics from 'expo-haptics';
 import { hit, motion } from '@/theme/tokens';
@@ -70,7 +70,7 @@ export function Press({
         onPressOut?.(e);
       }}
       onPress={(e: GestureResponderEvent) => {
-        if (haptic) {
+        if (haptic && Platform.OS !== 'web') {
           if (haptic === 'selection') void Haptics.selectionAsync();
           else void Haptics.impactAsync(haptic === 'medium' ? Haptics.ImpactFeedbackStyle.Medium : Haptics.ImpactFeedbackStyle.Light);
         }

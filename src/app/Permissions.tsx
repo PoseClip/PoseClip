@@ -57,7 +57,7 @@ export default function PermissionsScreen() {
       </View>
       <View style={{ position: 'absolute', top: insets.top + 51, left: 24, right: 24, alignItems: 'center', gap: 16 }} accessibilityLiveRegion="polite">
         <View style={{ width: 180, height: 180, borderRadius: 90, backgroundColor: color.surface, alignItems: 'center', justifyContent: 'center' }}>
-          <Svg width={88} height={88} viewBox="0 0 24 24" accessible={false}>
+          <Svg width={88} height={88} viewBox="0 0 24 24" aria-hidden>
             <Path d={st.icon} fill="none" stroke={color.ink} strokeWidth={1} />
           </Svg>
         </View>

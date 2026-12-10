@@ -81,7 +81,7 @@ export default function DesignerScreen() {
                 Maison{'\n'}Verre
               </Text>
               <View style={{ flexDirection: 'row', alignItems: 'center', gap: 6 }}>
-                <Svg width={14} height={14} viewBox="0 0 24 24" accessible={false}>
+                <Svg width={14} height={14} viewBox="0 0 24 24" aria-hidden>
                   <Circle cx={12} cy={12} r={10} fill={color.oxblood} />
                   <Path d="M7 12l3 3 7-7" fill="none" stroke={color.paper} strokeWidth={2} />
                 </Svg>
@@ -142,7 +142,7 @@ export default function DesignerScreen() {
                     onPress={() => router.push('/Product')}
                     style={{ width: cellW, padding: 12, gap: 2, borderRightWidth: i % 2 === 0 ? 1 : 0, borderBottomWidth: i < 2 ? 1 : 0, borderColor: color.ink }}
                   >
-                    <Svg width={78} height={58} viewBox="0 0 64 48" accessible={false} style={{ alignSelf: 'center', marginVertical: 8 }}>
+                    <Svg width={78} height={58} viewBox="0 0 64 48" aria-hidden style={{ alignSelf: 'center', marginVertical: 8 }}>
                       <Path d={p.icon} fill="none" stroke={color.ink} strokeWidth={1.2} strokeLinejoin="round" />
                     </Svg>
                     <Text size={14} weight={500}>

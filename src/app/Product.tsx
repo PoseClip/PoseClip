@@ -183,7 +183,7 @@ export default function ProductScreen() {
             <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}>
               <Press accessibilityRole="link" accessibilityLabel="Maison Verre, verified" onPress={() => router.push('/Designer')} style={{ flexDirection: 'row', alignItems: 'center', gap: 6, minHeight: 44 }}>
                 <Label letterSpacing={1.5}>Maison Verre</Label>
-                <Svg width={12} height={12} viewBox="0 0 24 24" accessible={false}>
+                <Svg width={12} height={12} viewBox="0 0 24 24" aria-hidden>
                   <Circle cx="12" cy="12" r="10" fill={color.ink} />
                   <Path d="M7 12l3 3 7-7" fill="none" stroke={color.paper} strokeWidth={2.4} />
                 </Svg>

@@ -128,7 +128,7 @@ export function CoachOverlay({ steps, index, onIndex, hole, skipHref, finalHref,
   return (
     <View style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0, zIndex: 20 }}>
       <Pressable accessibilityRole="button" accessibilityLabel="Next tip" onPress={next} style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }}>
-        <Svg width={width} height={height} accessible={false} importantForAccessibility="no">
+        <Svg width={width} height={height} aria-hidden>
           {hole ? (
             <Defs>
               <Mask id="coach-hole" maskUnits="userSpaceOnUse" x={0} y={0} width={width} height={height}>

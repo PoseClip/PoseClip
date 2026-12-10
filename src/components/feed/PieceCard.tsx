@@ -68,7 +68,7 @@ export function PieceCard({ piece, index, total, onClose, onPrev, onNext, viewHr
     >
       <View style={{ flexDirection: 'row', gap: 12 }}>
         <View style={{ width: 72, height: 84, borderRadius: 10, backgroundColor: color.field, alignItems: 'center', justifyContent: 'center' }}>
-          <Svg width={58} height={44} viewBox="0 0 64 48" accessible={false} importantForAccessibility="no">
+          <Svg width={58} height={44} viewBox="0 0 64 48" aria-hidden>
             <Path d={piece.icon} fill="none" stroke={color.ink} strokeWidth={1.3} strokeLinejoin="round" />
           </Svg>
         </View>
@@ -80,7 +80,7 @@ export function PieceCard({ piece, index, total, onClose, onPrev, onNext, viewHr
             <Label letterSpacing={1.6} weight={500}>
               {piece.brand}
             </Label>
-            <Svg width={11} height={11} viewBox="0 0 24 24" accessible={false} importantForAccessibility="no">
+            <Svg width={11} height={11} viewBox="0 0 24 24" aria-hidden>
               <Circle cx={12} cy={12} r={10} fill={color.ink} />
               <Path d="M7 12l3 3 7-7" fill="none" stroke={color.paper} strokeWidth={2.6} />
             </Svg>

@@ -39,7 +39,7 @@ export default function LockScreenScreen() {
 
   return (
     <Screen dark background={BG}>
-      <Svg style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }} width="100%" height="100%" accessible={false} importantForAccessibility="no">
+      <Svg style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0 }} width="100%" height="100%" aria-hidden>
         <Defs>
           <LinearGradient id="lock" x1="0.1" y1="0" x2="0.9" y2="1">
             <Stop offset="0" stopColor={color.sub} />

@@ -91,7 +91,7 @@ export default function PasscodeSetupScreen() {
       ) : (
         <View accessibilityLiveRegion="polite" style={{ paddingTop: 70, paddingHorizontal: 24, alignItems: 'center', gap: 14 }}>
           <View style={{ width: 100, height: 100, borderRadius: 26, backgroundColor: color.ink, alignItems: 'center', justifyContent: 'center' }}>
-            <Svg width={46} height={46} viewBox="0 0 24 24" accessible={false} importantForAccessibility="no">
+            <Svg width={46} height={46} viewBox="0 0 24 24" aria-hidden>
               <Path d="M6 10V8a6 6 0 0112 0v2 M5 10h14v11H5z M12 14v3" fill="none" stroke={color.paper} strokeWidth={1.6} />
             </Svg>
           </View>

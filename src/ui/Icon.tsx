@@ -231,7 +231,7 @@ export function Icon({ name, size = 20, color: c = color.ink, strokeWidth, fill 
     }
   })();
   return (
-    <Svg width={size} height={size} viewBox="0 0 24 24" accessible={false} importantForAccessibility="no">
+    <Svg width={size} height={size} viewBox="0 0 24 24" aria-hidden>
       {body}
     </Svg>
   );

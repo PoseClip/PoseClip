@@ -26,7 +26,7 @@ export interface ShoeGlyphProps {
 /** A piece outline on the design's 64 × 48 grid. Decorative: hidden from VoiceOver. */
 export function ShoeGlyph({ d, width, height, fill = 'none', stroke = color.ink, strokeWidth = 1.2, dash }: ShoeGlyphProps) {
   return (
-    <Svg width={width} height={height} viewBox="0 0 64 48" accessible={false} importantForAccessibility="no-hide-descendants">
+    <Svg width={width} height={height} viewBox="0 0 64 48" aria-hidden>
       <Path d={d} fill={fill} stroke={stroke} strokeWidth={strokeWidth} strokeLinejoin="round" strokeDasharray={dash} />
     </Svg>
   );
@@ -37,7 +37,7 @@ const FLAME = 'M12 2c.8 3.6 5 6 5 11a5 5 0 01-10 0c0-2.2 1.2-3.8 2.4-4.8-.1 2 .8
 /** The heat flame (filled, or outlined when `on` is false). */
 export function Flame({ size = 11, on = true, strokeWidth = 2 }: { size?: number; on?: boolean; strokeWidth?: number }) {
   return (
-    <Svg width={size} height={size} viewBox="0 0 24 24" accessible={false} importantForAccessibility="no-hide-descendants">
+    <Svg width={size} height={size} viewBox="0 0 24 24" aria-hidden>
       <Path d={FLAME} fill={on ? color.warning : 'none'} stroke={color.warning} strokeWidth={strokeWidth} strokeLinejoin="round" />
     </Svg>
   );

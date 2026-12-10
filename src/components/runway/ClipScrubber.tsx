@@ -24,7 +24,7 @@ export function ClipScrubber({ playing, onTogglePlay, progress, time, pauseLabel
   return (
     <View style={[{ flexDirection: 'row', alignItems: 'center', gap: 10 }, style]}>
       <Press accessibilityLabel={playing ? pauseLabel : playLabel} onPress={onTogglePlay} style={{ width: 44, height: 44, marginLeft: -12, alignItems: 'center', justifyContent: 'center' }}>
-        <Svg width={16} height={16} viewBox="0 0 24 24" accessible={false} importantForAccessibility="no">
+        <Svg width={16} height={16} viewBox="0 0 24 24" aria-hidden>
           <Path d={playing ? 'M5 4h5v16H5z M14 4h5v16h-5z' : 'M6 4l14 8-14 8z'} fill={color.paper} />
         </Svg>
       </Press>
@@ -42,7 +42,7 @@ export function ClipScrubber({ playing, onTogglePlay, progress, time, pauseLabel
 export function SoundButton({ on, onToggle, style }: { on: boolean; onToggle: () => void; style?: StyleProp<ViewStyle> }) {
   return (
     <Press accessibilityLabel={on ? 'Mute' : 'Unmute'} onPress={onToggle} style={[{ width: 44, height: 44, alignItems: 'center', justifyContent: 'center' }, style]}>
-      <Svg width={20} height={20} viewBox="0 0 24 24" accessible={false} importantForAccessibility="no">
+      <Svg width={20} height={20} viewBox="0 0 24 24" aria-hidden>
         <Path d="M4 9h4l5-4v14l-5-4H4z" fill="none" stroke={color.paper} strokeWidth={1.5} />
         <Path d={on ? 'M16 9a4 4 0 010 6 M18.5 6.5a8 8 0 010 11' : 'M16 9l5 6 M21 9l-5 6'} fill="none" stroke={color.paper} strokeWidth={1.5} />
       </Svg>

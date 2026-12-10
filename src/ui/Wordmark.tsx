@@ -7,7 +7,7 @@ import { color } from '@/theme/tokens';
 /** The final Angle-Clip mark (design/LogoAngleClip.dc.html). */
 export function AngleClipMark({ size = 20, ink = color.ink, arc = color.oxblood, weight = 8, arcWeight }: { size?: number; ink?: string; arc?: string; weight?: number; arcWeight?: number }) {
   return (
-    <Svg width={size} height={size} viewBox="0 0 96 96" accessible={false} importantForAccessibility="no">
+    <Svg width={size} height={size} viewBox="0 0 96 96" aria-hidden>
       <Path d="M80 74 H22 L59.28 29.57 A7 7 0 0 1 70.01 38.57 L49.44 63.08" fill="none" stroke={ink} strokeWidth={weight} strokeLinecap="round" strokeLinejoin="round" />
       <Path d="M44 74 A22 22 0 0 0 36.14 57.15" fill="none" stroke={arc} strokeWidth={arcWeight ?? Math.max(4, weight - 3)} strokeLinecap="round" />
     </Svg>

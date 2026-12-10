@@ -52,7 +52,7 @@ export function Keypad({ onDigit, onDelete, onDark, leftSlot, disabled, style }:
         <View style={{ width: KEY, height: KEY, alignItems: 'center', justifyContent: 'center' }}>{leftSlot}</View>
         {key('0')}
         <Press accessibilityLabel="Delete" disabled={disabled} onPress={onDelete} style={{ width: KEY, height: KEY, alignItems: 'center', justifyContent: 'center' }}>
-          <Svg width={26} height={26} viewBox="0 0 24 24" accessible={false} importantForAccessibility="no">
+          <Svg width={26} height={26} viewBox="0 0 24 24" aria-hidden>
             <Path d="M8 5h12v14H8l-5-7z M11 9l6 6 M17 9l-6 6" fill="none" stroke={fg} strokeWidth={1.4} />
           </Svg>
         </Press>

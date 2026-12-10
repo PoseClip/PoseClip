@@ -85,7 +85,7 @@ export default function ProfileScreen() {
                 <Icon name="share" size={20} strokeWidth={1.4} />
               </Press>
               <Press accessibilityLabel="Settings, help and safety" onPress={() => router.push('/Settings')} style={{ width: 44, height: 44, alignItems: 'center', justifyContent: 'center' }}>
-                <Svg width={20} height={20} viewBox="0 0 24 24" accessible={false}>
+                <Svg width={20} height={20} viewBox="0 0 24 24" aria-hidden>
                   <Path d="M4 7h16M4 12h16M4 17h16" stroke={color.ink} strokeWidth={1.4} strokeLinecap="round" />
                 </Svg>
               </Press>

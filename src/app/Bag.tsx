@@ -111,7 +111,7 @@ function Suggestion({ label, d, divider }: { label: string; d: string; divider?:
   const router = useRouter();
   return (
     <Press accessibilityRole="link" accessibilityLabel={label} pressScale={0.98} onPress={() => router.push('/Product')} style={{ flex: 1, alignItems: 'center', gap: 4, padding: 12, borderRightWidth: divider ? 1 : 0, borderRightColor: color.ink }}>
-      <Svg width={56} height={42} viewBox="0 0 64 48" accessible={false} importantForAccessibility="no">
+      <Svg width={56} height={42} viewBox="0 0 64 48" aria-hidden>
         <Path d={d} fill="none" stroke={color.ink} strokeWidth={1.2} />
       </Svg>
       <Text size={12}>{label}</Text>

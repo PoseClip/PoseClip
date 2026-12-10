@@ -94,7 +94,7 @@ export default function FitTwinsScreen() {
 /** The design's share glyph (arrow up out of a tray), 20 pt. */
 function ShareUpIcon() {
   return (
-    <Svg width={20} height={20} viewBox="0 0 24 24" accessible={false} importantForAccessibility="no">
+    <Svg width={20} height={20} viewBox="0 0 24 24" aria-hidden>
       <Path d="M12 15V4M8 8l4-4 4 4M5 12v7h14v-7" fill="none" stroke={color.ink} strokeWidth={1.4} strokeLinecap="round" strokeLinejoin="round" />
     </Svg>
   );
