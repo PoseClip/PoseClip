@@ -228,12 +228,11 @@ function Discover({
       <Press
         accessibilityRole="link"
         onPress={() => onOpen('/BuiltLikeMe')}
-        style={{ marginHorizontal: 16, marginBottom: 14, minHeight: 48, paddingHorizontal: 14, borderRadius: 24, borderWidth: 1, borderColor: color.ink, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}
+        style={{ marginHorizontal: 16, marginBottom: 14, minHeight: 48, paddingHorizontal: 14, borderRadius: 24, borderWidth: 1, borderColor: color.ink, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' }}
       >
+        {/* Design: one 11 pt tracked line, the › in the same 11 pt type with no gap. */}
         <Label style={{ flexShrink: 1 }}>People built like me · filter by height, size, fit</Label>
-        <Text size={15} accessible={false}>
-          ›
-        </Text>
+        <Label accessible={false}>›</Label>
       </Press>
       <Press
         accessibilityRole="link"
@@ -257,7 +256,7 @@ function Discover({
 
       <ScrollView horizontal showsHorizontalScrollIndicator={false} accessibilityRole="radiogroup" accessibilityLabel="Filter" contentContainerStyle={{ gap: 8, paddingHorizontal: 16, paddingTop: 14 }}>
         {CHIPS.map((c) => (
-          <Chip key={c} label={c} selected={chip === c} onPress={() => setChip(c)} />
+          <Chip key={c} label={c} caps selected={chip === c} onPress={() => setChip(c)} style={{ height: 36, borderRadius: 18 }} />
         ))}
       </ScrollView>
 

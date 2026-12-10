@@ -9,6 +9,8 @@ import type { FeedCreator } from './types';
 export interface CaptionBlockProps {
   creator: FeedCreator;
   following: boolean;
+  /** Draw the unfollowed pill outlined (white border, clear fill) instead of filled, as on the feed tour still. */
+  followOutline?: boolean;
   onToggleFollow: () => void;
   /** Caption copy; any @handle listed in `mentions` becomes an underlined link. */
   caption: string;
@@ -37,7 +39,7 @@ function captionParts(caption: string, mentions: { handle: string; href: Href }[
  * profile), Follow/Following pill, caption with designer links, piece chips,
  * the "Earns commission" label and the arrow to the next page.
  */
-export function CaptionBlock({ creator, following, onToggleFollow, caption, mentions = [], chips = [], earnsCommission, next, style }: CaptionBlockProps) {
+export function CaptionBlock({ creator, following, followOutline, onToggleFollow, caption, mentions = [], chips = [], earnsCommission, next, style }: CaptionBlockProps) {
   const router = useRouter();
   return (
     <View style={[{ gap: 9 }, style]}>
@@ -58,12 +60,12 @@ export function CaptionBlock({ creator, following, onToggleFollow, caption, ment
             borderRadius: 15,
             borderWidth: 1,
             borderColor: following ? 'rgba(255,255,255,.6)' : color.paper,
-            backgroundColor: following ? 'rgba(255,255,255,.16)' : color.paper,
+            backgroundColor: following ? 'rgba(255,255,255,.16)' : followOutline ? 'transparent' : color.paper,
             alignItems: 'center',
             justifyContent: 'center',
           }}
         >
-          <Label letterSpacing={1.2} color={following ? color.paper : color.ink}>
+          <Label letterSpacing={1.2} color={following || followOutline ? color.paper : color.ink}>
             {following ? 'Following' : 'Follow'}
           </Label>
         </Press>

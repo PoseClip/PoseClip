@@ -4,7 +4,7 @@ import { TabBar, AngleRing, ANGLES, Press } from '@/ui';
 import { Hero } from '@/motion';
 import { Text, Label, Display } from '@/theme/Text';
 import { color } from '@/theme/tokens';
-import { FeedMasthead, StageBackdrop, FigureFill, PieceHotspots, ActionRail, CaptionBlock, useFeedLayout, earnsCommission, formatCount, SAMPLE_LOOKS, SAMPLE_ISSUE, STAGE } from '@/components/feed';
+import { FeedMasthead, StageBackdrop, FigureFill, PieceHotspots, ActionRail, CaptionBlock, useFeedLayout, formatCount, SAMPLE_LOOKS, SAMPLE_ISSUE, STAGE } from '@/components/feed';
 import { CoachTarget, useReportRect } from './CoachOverlay';
 
 /**
@@ -13,11 +13,10 @@ import { CoachTarget, useReportRect } from './CoachOverlay';
  * coach-mark targets `dot`, `chip`, `heat` and `plus` are reported to the overlay.
  */
 export function FeedPreview() {
-  const { fromTop, fromBottom, height, width, compact, tabH } = useFeedLayout();
+  const { fromTop, fromBottom, height, width, compact, tabH, stageHeight } = useFeedLayout();
   const look = SAMPLE_LOOKS[0];
   const stageTop = fromTop(STAGE.top);
-  const stageH = Math.max(1, height - stageTop - fromBottom(STAGE.bottom));
-  const scale = stageH / STAGE.height;
+  const scale = stageHeight / STAGE.height;
   const stageLeft = (width - STAGE.width * scale) / 2;
   const blazer = look.pieces.find((p) => p.id === 'blazer') ?? look.pieces[0];
   const [bx, by, bw, bh] = blazer.box;
@@ -30,32 +29,35 @@ export function FeedPreview() {
   return (
     <View pointerEvents="none" accessibilityElementsHidden importantForAccessibility="no-hide-descendants" style={{ position: 'absolute', left: 0, right: 0, top: 0, bottom: 0, backgroundColor: color.stone }}>
       <StageBackdrop floorHeight="30%" />
-      <Hero style={{ position: 'absolute', top: stageTop, bottom: fromBottom(STAGE.bottom), left: 0, right: 0 }}>
-        <FigureFill angle={look.angle} jacket={look.jacket} shirt={look.shirt} trouser={look.trouser} skin={look.skin} />
+      {/* This still's figure starts higher than Main's: inset 150px 0 236px 0. */}
+      <Hero style={{ position: 'absolute', top: fromTop(150), height: stageHeight + STAGE.top - 150, left: 0, right: 0 }}>
+        <FigureFill angle={look.angle} hands hair="#141210" jacket={look.jacket} shirt={look.shirt} trouser={look.trouser} skin={look.skin} />
       </Hero>
       <FeedMasthead active="pose" issue={SAMPLE_ISSUE} style={{ position: 'absolute', top: 0, left: 0, right: 0 }} />
 
-      <View style={{ position: 'absolute', left: 16, top: fromTop(240), width: 130, gap: 6 }}>
-        <Label letterSpacing={1.5}>{look.number}</Label>
-        <Display>{look.title}</Display>
+      <View style={{ position: 'absolute', left: 16, top: fromTop(196), alignItems: 'flex-start', gap: 6 }}>
+        <Label letterSpacing={1.5} style={{ width: 130 }}>
+          {look.number}
+        </Label>
+        <Display style={{ width: 130 }}>{look.title}</Display>
         <CoachTarget id="chip" pad={{ x: 6, y: 5 }} r={21} style={{ alignSelf: 'flex-start', marginTop: 4 }}>
           <Press pressScale={1} style={{ height: 32, paddingLeft: 5, paddingRight: 10, borderRadius: 15, backgroundColor: color.ink, flexDirection: 'row', alignItems: 'center', gap: 6 }}>
             <AngleRing active={0} onDark size={20} />
-            <Label letterSpacing={1} weight={600} color={color.paper}>
+            <Label letterSpacing={1} weight={600} color={color.paper} numberOfLines={1}>
               6 angles
             </Label>
-            <Label letterSpacing={1} color={color.paper} style={{ opacity: 0.7 }}>
+            <Label letterSpacing={1} color={color.paper} numberOfLines={1} style={{ opacity: 0.7 }}>
               {ANGLES[0]}
             </Label>
           </Press>
         </CoachTarget>
-        <Text size={11} lineHeight={1.4} color="#2E2E2B">
+        <Text size={11} lineHeight={1.4} color="#2E2E2B" style={{ width: 130 }}>
           {look.summary}
         </Text>
       </View>
 
       {!compact ? (
-        <View style={{ position: 'absolute', right: 16, top: fromTop(236), width: 96 }}>
+        <View style={{ position: 'absolute', right: 16, top: fromTop(200), width: 96 }}>
           <Label letterSpacing={1.2} lineHeight={1.5} align="right">
             Also inside
           </Label>
@@ -65,9 +67,9 @@ export function FeedPreview() {
         </View>
       ) : null}
 
-      <PieceHotspots pieces={look.pieces} selectedId={null} onSelect={() => {}} style={{ top: stageTop, bottom: fromBottom(STAGE.bottom) }} />
+      <PieceHotspots pieces={look.pieces} selectedId={null} onSelect={() => {}} style={{ top: stageTop, height: stageHeight }} />
 
-      <View style={{ position: 'absolute', left: 16, top: fromTop(432), height: 28, paddingHorizontal: 10, borderRadius: 14, backgroundColor: 'rgba(255,255,255,.75)', flexDirection: 'row', alignItems: 'center', gap: 6 }}>
+      <View style={{ position: 'absolute', left: 16, top: fromTop(336), height: 28, paddingHorizontal: 10, borderRadius: 14, backgroundColor: 'rgba(255,255,255,.75)', flexDirection: 'row', alignItems: 'center', gap: 6 }}>
         <View style={{ width: 8, height: 8, borderRadius: 4, backgroundColor: color.ink }} />
         <Label letterSpacing={1}>Tap a piece</Label>
       </View>
@@ -86,11 +88,11 @@ export function FeedPreview() {
         style={{ position: 'absolute', left: 16, right: 16, bottom: fromBottom(92) }}
         creator={look.creator}
         following={false}
+        followOutline
         onToggleFollow={() => {}}
         caption={look.caption}
         mentions={look.mentions}
         chips={look.chips}
-        earnsCommission={earnsCommission(look)}
         next={{ href: '/Look', accessibilityLabel: 'Next: photos' }}
       />
 

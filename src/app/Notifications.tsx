@@ -95,7 +95,7 @@ export default function NotificationsScreen() {
           </Text>
           <ChipRow accessibilityLabel="Filter activity" style={{ paddingTop: 14, paddingHorizontal: 16, paddingBottom: 6 }}>
             {FILTERS.map((f) => (
-              <Chip key={f} label={f} selected={filter === f} onPress={() => setFilter(f)} />
+              <Chip key={f} label={f} caps selected={filter === f} onPress={() => setFilter(f)} />
             ))}
           </ChipRow>
 

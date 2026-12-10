@@ -16,11 +16,12 @@ export interface HostControlsProps {
   viewers: number;
   muted: boolean;
   onToggleMute: () => void;
-  onFlip: () => void;
+  /** Shows a flip-camera button when given. design/LiveHost has none, so the screen leaves it out. */
+  onFlip?: () => void;
   style?: StyleProp<ViewStyle>;
 }
 
-/** The host's top strip over the camera: LIVE badge, clock, viewers, flip camera and the Mic on/off pill. */
+/** The host's top strip over the camera: LIVE badge, clock, viewers, an optional flip camera and the Mic on/off pill. */
 export function HostControls({ clock, viewers, muted, onToggleMute, onFlip, style }: HostControlsProps) {
   return (
     <View style={[{ flexDirection: 'row', alignItems: 'center', gap: 8 }, style]}>
@@ -28,9 +29,11 @@ export function HostControls({ clock, viewers, muted, onToggleMute, onFlip, styl
       <LivePill>{clock}</LivePill>
       <ViewerPill count={viewers} />
       <View style={{ flex: 1 }} />
-      <Press accessibilityLabel="Flip camera" onPress={onFlip} style={{ width: 30, height: 30, borderRadius: 15, borderWidth: 1, borderColor: 'rgba(255,255,255,.6)', alignItems: 'center', justifyContent: 'center' }}>
-        <Icon name="flipCamera" size={16} color={color.paper} strokeWidth={1.5} />
-      </Press>
+      {onFlip ? (
+        <Press accessibilityLabel="Flip camera" onPress={onFlip} style={{ width: 30, height: 30, borderRadius: 15, borderWidth: 1, borderColor: 'rgba(255,255,255,.6)', alignItems: 'center', justifyContent: 'center' }}>
+          <Icon name="flipCamera" size={16} color={color.paper} strokeWidth={1.5} />
+        </Press>
+      ) : null}
       <Press
         accessibilityLabel="Microphone"
         accessibilityValue={{ text: muted ? 'Mic off' : 'Mic on' }}

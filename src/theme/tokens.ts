@@ -74,7 +74,11 @@ export const tabBar = {
   /** 84 pt including the 34 pt home-indicator inset. */
   height: 84,
   itemHeight: 48,
-  background: 'rgba(17,17,17,.96)',
+  /**
+   * The design's rgba(17,17,17,.96) composited over its dark photos. Opaque here so
+   * light list rows and thumbnails scrolling underneath never show through the bar.
+   */
+  background: '#111111',
 } as const;
 
 export const hit = {

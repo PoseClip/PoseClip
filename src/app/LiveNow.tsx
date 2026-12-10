@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from 'react';
-import { ScrollView, TextInput, View } from 'react-native';
+import { ScrollView, TextInput, useWindowDimensions, View } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import { KeyboardAvoidingView } from 'react-native-keyboard-controller';
@@ -29,6 +29,8 @@ const pieceKey = (id: string) => `live/${LIVE_HOST.sellerId}/${id}`;
 export default function LiveNowScreen() {
   const router = useRouter();
   const insets = useSafeAreaInsets();
+  // The title is max-width 70% of the screen (not of the padded column), as in the design.
+  const { width } = useWindowDimensions();
   const bottom = Math.max(insets.bottom, 34);
   const bagItems = useBag((s) => s.items);
   const inBag = (id: string) => bagItems.some((i) => i.pieceId === pieceKey(id));
@@ -133,7 +135,7 @@ export default function LiveNowScreen() {
             <LivePill>{`${viewers.toLocaleString('en-US')} watching`}</LivePill>
             <SponsorLabel variant="paid" label="Paid partnership" />
           </View>
-          <Text size={15} lineHeight={1.3} color={color.paper} accessibilityRole="header" style={{ maxWidth: '70%', textShadowColor: 'rgba(0,0,0,.5)', textShadowOffset: { width: 0, height: 1 }, textShadowRadius: 4 }}>
+          <Text size={15} lineHeight={1.3} color={color.paper} accessibilityRole="header" style={{ maxWidth: width * 0.7, textShadowColor: 'rgba(0,0,0,.5)', textShadowOffset: { width: 0, height: 1 }, textShadowRadius: 4 }}>
             Winter tailoring, part 2: try-on and Q&A
           </Text>
         </Rise>

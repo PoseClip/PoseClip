@@ -68,7 +68,7 @@ export default function AnglesScreen() {
       <StageBackdrop floorHeight="32%" />
 
       <Hero style={{ position: 'absolute', top: fromTop(164), bottom: fromBottom(250), left: 0, right: 0, overflow: 'hidden' }}>
-        <FigureFill angle={ANGLES[sel]} {...figure} />
+        <FigureFill angle={ANGLES[sel]} seated hands hair="#141210" stoolStroke="#BDBDB8" {...figure} />
       </Hero>
 
       <View style={{ position: 'absolute', top: 0, left: 0, right: 0 }}>{header}</View>
@@ -107,7 +107,7 @@ export default function AnglesScreen() {
             setSel(i);
             setPlaying(false);
           }}
-          figure={figure}
+          figure={{ ...figure, seated: true }}
         />
       </View>
 

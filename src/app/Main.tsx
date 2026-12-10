@@ -37,7 +37,7 @@ import {
  */
 export default function MainScreen() {
   const router = useRouter();
-  const { fromTop, fromBottom, height, compact } = useFeedLayout();
+  const { fromTop, fromBottom, height, compact, stageHeight } = useFeedLayout();
   const feed = useFeedLooks();
   const look = feed.looks[0];
 
@@ -74,15 +74,20 @@ export default function MainScreen() {
     <Screen background={color.stone}>
       <StageBackdrop floorHeight="30%" />
 
-      <Hero style={{ position: 'absolute', top: fromTop(194), bottom: fromBottom(236), left: 0, right: 0 }}>
-        <FigureFill angle={look.angle} jacket={look.jacket} shirt={look.shirt} trouser={look.trouser} skin={look.skin} />
+      <Hero style={{ position: 'absolute', top: fromTop(194), height: stageHeight, left: 0, right: 0 }}>
+        <FigureFill angle={look.angle} hands hair="#141210" jacket={look.jacket} shirt={look.shirt} trouser={look.trouser} skin={look.skin} />
       </Hero>
 
       <FeedMasthead active="pose" issue={SAMPLE_ISSUE} searchHref="/Search" style={{ position: 'absolute', top: 0, left: 0, right: 0 }} />
 
-      <Rise style={{ position: 'absolute', left: 16, top: fromTop(240), width: 130, gap: 6 }}>
-        <Label letterSpacing={1.5}>{look.number}</Label>
-        <Display accessibilityRole="header">{look.title}</Display>
+      {/* The column is 130 wide, but the angles pill is nowrap and may overflow it, as in the design. */}
+      <Rise style={{ position: 'absolute', left: 16, top: fromTop(240), alignItems: 'flex-start', gap: 6 }}>
+        <Label letterSpacing={1.5} style={{ width: 130 }}>
+          {look.number}
+        </Label>
+        <Display accessibilityRole="header" style={{ width: 130 }}>
+          {look.title}
+        </Display>
         <Press
           accessibilityRole="link"
           accessibilityLabel="Six angles. Open the angle view."
@@ -90,14 +95,14 @@ export default function MainScreen() {
           style={{ alignSelf: 'flex-start', marginTop: 4, height: 32, paddingLeft: 5, paddingRight: 10, borderRadius: 15, backgroundColor: color.ink, flexDirection: 'row', alignItems: 'center', gap: 6, zIndex: 3 }}
         >
           <AngleRing active={a} onDark size={20} />
-          <Label letterSpacing={1} weight={600} color={color.paper}>
+          <Label letterSpacing={1} weight={600} color={color.paper} numberOfLines={1}>
             6 angles
           </Label>
-          <Label letterSpacing={1} color={color.paper} style={{ opacity: 0.7 }}>
+          <Label letterSpacing={1} color={color.paper} numberOfLines={1} style={{ opacity: 0.7 }}>
             {ANGLES[a]}
           </Label>
         </Press>
-        <Text size={11} lineHeight={1.4} color="#2E2E2B">
+        <Text size={11} lineHeight={1.4} color="#2E2E2B" style={{ width: 130 }}>
           {look.summary}
         </Text>
       </Rise>
@@ -113,7 +118,7 @@ export default function MainScreen() {
         </Press>
       ) : null}
 
-      <PieceHotspots pieces={pieces} selectedId={sel} onSelect={setSel} style={{ top: fromTop(194), bottom: fromBottom(236) }} />
+      <PieceHotspots pieces={pieces} selectedId={sel} onSelect={setSel} style={{ top: fromTop(194), height: stageHeight }} />
 
       {sel === null ? (
         <View pointerEvents="none" style={{ position: 'absolute', left: 16, top: fromTop(432), height: 28, paddingHorizontal: 10, borderRadius: 14, backgroundColor: 'rgba(255,255,255,.75)', flexDirection: 'row', alignItems: 'center', gap: 6 }}>

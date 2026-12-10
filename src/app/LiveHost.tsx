@@ -6,19 +6,18 @@ import { Screen, BottomBar, Button } from '@/ui';
 import { Label, Text } from '@/theme/Text';
 import { color } from '@/theme/tokens';
 import { formatUSD } from '@/lib/rules/fees';
-import { LiveChat } from '@/components/runway';
 import { useCamera, useScreenFocused } from '@/components/capture';
 import { HostStage, HostControls, HostStat, PinPieceRow, ChatModRow, LIVE_PIECES, HOST_CHAT, HOST_DEAL_RATE, HOST_DEAL_SECONDS, formatClock, pct } from '@/components/live';
 
 /**
  * The host's live view (design/LiveHost.dc.html). A full-screen modal.
  * Top: the camera (VisionCamera via useCamera; the design's dark stage and figure
- * when mocked) with LIVE, the running clock, viewers ticking up, flip camera and Mic on/off,
- * and the newest chat as viewers see it. Below: Sales / Orders / Deal ends, pin a piece,
- * and the chat to answer or hide. Bottom: start/end the 15% deal, End live → /LiveSummary.
+ * when mocked) with LIVE, the running clock, viewers ticking up and Mic on/off.
+ * Below: Sales / Orders / Deal ends, pin a piece (deal prices round to whole dollars,
+ * as the design's Math.round does), and the chat to answer or hide.
+ * Bottom: start/end the 15% deal, End live → /LiveSummary.
  *
  * Search params: `mock=1` draws the placeholder stage even when a camera is available.
- * Additions to the design (from the brief): the flip-camera button and the LiveChat overlay.
  */
 export default function LiveHostScreen() {
   const router = useRouter();
@@ -47,7 +46,6 @@ export default function LiveHostScreen() {
   const dealLeft = dealOn ? formatClock(Math.max(0, dealEndsAt - secs)) : 'Off';
   const stageH = 330 - 59 + insets.top;
   const barH = 66 + Math.max(insets.bottom, 16);
-  const overlay = HOST_CHAT.filter((m) => !hidden.includes(m.who)).map((m) => ({ id: m.who, who: m.who, text: m.text }));
 
   return (
     <Screen dark background={color.paper}>
@@ -57,10 +55,8 @@ export default function LiveHostScreen() {
           viewers={viewers}
           muted={muted}
           onToggleMute={() => setMuted(!muted)}
-          onFlip={camera.flip}
           style={{ position: 'absolute', top: insets.top, left: 14, right: 14 }}
         />
-        <LiveChat messages={overlay} visible={2} style={{ position: 'absolute', left: 14, bottom: 12, maxWidth: '62%' }} />
       </HostStage>
 
       <ScrollView style={{ flex: 1 }} contentContainerStyle={{ paddingBottom: barH + 12 }} showsVerticalScrollIndicator={false}>
@@ -82,7 +78,7 @@ export default function LiveHostScreen() {
               key={p.id}
               name={p.name}
               tone={p.tone}
-              meta={`${formatUSD(Math.round(p.priceCents * (dealOn ? 1 - HOST_DEAL_RATE : 1)))} live · ${p.stock} left`}
+              meta={`${formatUSD(Math.round((p.priceCents / 100) * (dealOn ? 1 - HOST_DEAL_RATE : 1)) * 100)} live · ${p.stock} left`}
               pinned={pin === p.id}
               onPin={() => setPin(p.id)}
             />

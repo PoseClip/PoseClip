@@ -23,6 +23,12 @@ export function useFeedLayout() {
     fromTop: (px: number) => insets.top + (px - safeArea.top),
     /** A design `bottom: Npx` above the tab bar → this phone's tab bar height. */
     fromBottom: (px: number) => tabH + (px - tabBar.height),
+    /**
+     * The hero stage's height: the design's `inset: 194px 0 236px 0` measured on the
+     * whole screen (844 − 194 − 236 = 414 on a 390 × 844 phone). Pair it with
+     * `top: fromTop(194)` so the figure keeps the design's size whatever the insets.
+     */
+    stageHeight: Math.max(1, height - STAGE.top - STAGE.bottom),
     /** The design hides "Also inside" on containers 780 pt or shorter. */
     compact: height <= 780,
   };
