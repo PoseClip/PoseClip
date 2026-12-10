@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>POSECLIP · Video review</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+
+:root{--snappy:linear(0, 0.022, 0.078, 0.154, 0.24, 0.331, 0.42, 0.505, 0.583, 0.654, 0.716, 0.77, 0.817, 0.856, 0.888, 0.915, 0.937, 0.954, 0.968, 0.979, 0.987, 0.993, 0.997, 1.001, 1.003, 1.004, 1.005, 1.005, 1.004, 1.003, 1.002, 1);--smooth:linear(0, 0.024, 0.082, 0.159, 0.245, 0.331, 0.415, 0.493, 0.564, 0.628, 0.684, 0.733, 0.775, 0.812, 0.843, 0.869, 0.891, 0.91, 0.926, 0.939, 0.949, 0.958, 0.966, 0.972, 0.977, 0.981, 0.985, 0.988, 0.99, 0.993, 0.996, 1);--bouncy:linear(0, 0.032, 0.111, 0.219, 0.341, 0.465, 0.582, 0.689, 0.782, 0.859, 0.922, 0.97, 1.005, 1.029, 1.044, 1.052, 1.054, 1.053, 1.048, 1.043, 1.036, 1.029, 1.023, 1.017, 1.012, 1.008, 1.004, 1.002, 1, 0.998, 0.998, 0.997, 0.997, 0.998, 1)}
+@keyframes iosRise{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+@keyframes iosSheet{from{translate:0 100%}to{translate:0 0}}@keyframes iosFade{from{opacity:0}to{opacity:1}}
+.ios-in>*{animation:iosRise 610ms var(--smooth) 40ms both}.ios-in>*:nth-child(2){animation-delay:85ms}.ios-in>*:nth-child(3){animation-delay:130ms}.ios-in>*:nth-child(4){animation-delay:175ms}.ios-in>*:nth-child(5){animation-delay:220ms}.ios-in>*:nth-child(6){animation-delay:265ms}.ios-in>*:nth-child(7){animation-delay:310ms}.ios-in>*:nth-child(8){animation-delay:355ms}.ios-in>*:nth-child(9){animation-delay:400ms}.ios-in>*:nth-child(n+10){animation-delay:400ms}
+.ios-sheet{animation:iosSheet 610ms var(--smooth) both}.ios-scrim{animation:iosFade 380ms ease-out both}
+a,button,[role=button]{transition:scale 380ms var(--snappy),opacity 200ms,background-color 250ms,color 250ms;-webkit-tap-highlight-color:transparent}
+a:not(.ios-scrim):active,button:active{scale:.97}.ios-tab:active{scale:.9}
+[role=switch],[role=radio],[role=tab],[aria-pressed]{transition:background-color 250ms,color 250ms,border-color 250ms,scale 380ms var(--snappy)}[role=switch]>span{transition:transform 380ms var(--bouncy),translate 380ms var(--bouncy),left 380ms var(--bouncy),margin 380ms var(--bouncy)}
+@keyframes iosHero{from{opacity:0;scale:.965;translate:0 10px}to{opacity:1;scale:1;translate:0 0}}.ios-hero{animation:iosHero 760ms var(--smooth) both;transform-origin:50% 100%}
+*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+@media (prefers-reduced-motion: reduce){.ios-hero,.ios-in>*,.ios-sheet,.ios-scrim{animation:none}a,button{transition:none}}
+/*GLOBALHIT*/:where(a[href],button):not([style*="position"]):not(:has([style*="position: absolute"])){position:relative}:where(a[href],button):is([style*="position"],:not(:has([style*="position: absolute"])))::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+</style>
+</helmet>
+<div style="position: relative; width: var(--dw, 390px); height: var(--dh, 844px); overflow: hidden; background: #CBCBC7; color: #1A1A1A; font-family: Jost, system-ui, sans-serif">
+  <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 32%; background: #2B2A28"></div>
+  <sc-for list="{{cur}}" as="f" hint-placeholder-count="1">
+    <div class="ios-hero" style="position: absolute; inset: 190px 0 250px 0; display: flex; justify-content: center; align-items: flex-end"><svg viewBox="0 0 200 480" aria-hidden="true" style="height: 100%; transform-origin: 50% 90%; transform: {{f.t}}"><path d="{{f.legs}}" fill="#2E2E2C"></path><path d="{{f.shoes}}" fill="#161616"></path><rect x="93" y="48" width="14" height="20" fill="#5A3B2B"></rect><path d="M84 58 Q100 52 116 58 L118 92 L82 92 Z" fill="#F6F4EE"></path><path d="M66 76 Q100 64 134 76 L144 252 L56 252 Z" fill="#E4DDCD"></path><path d="M88 74 L100 150 L112 74 Z" fill="{{f.vee}}"></path><path d="{{f.arms}}" fill="#E4DDCD"></path><ellipse cx="100" cy="34" rx="14" ry="17" fill="#5A3B2B"></ellipse><path d="M84 36 Q82 12 100 12 Q118 12 116 36 L118 64 L112 46 Q110 22 100 22 Q90 22 88 46 L82 64 Z" fill="#141210"></path></svg></div>
+  </sc-for>
+
+  <header style="position: absolute; top: 0; left: 0; right: 0; padding: 52px 12px 0; display: flex; flex-direction: column; gap: 8px">
+    <div style="height: 2px; background: rgba(26,26,26,.2); position: relative"><span style="{{bar}}"></span></div>
+    <div style="display: flex; align-items: center; gap: 10px">
+      <a href="Product.dc.html" aria-label="Close review" style="width: 40px; height: 40px; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.6" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></a>
+      <span aria-hidden="true" style="width: 36px; height: 36px; border-radius: 50%; background: #E4DDCD; font-size: 12px; display: flex; align-items: center; justify-content: center">MS</span>
+      <span style="flex: 1; display: flex; flex-direction: column"><span style="font-size: 14px; font-weight: 500">mara.s · Verified buyer</span><span style="font-size: 11px; color: #3F3F3C">Video review 1 of 24 · {{time}}</span></span>
+      <button onClick="{{togglePlay}}" aria-label="{{playLabel}}" style="width: 40px; height: 40px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="14" height="14" viewBox="0 0 24 24" fill="#1A1A1A" aria-hidden="true"><path d="{{playIcon}}"></path></svg></button>
+    </div>
+  </header>
+
+  <div style="position: absolute; left: 16px; top: 160px; display: flex; flex-direction: column; gap: 8px">
+    <span style="font-size: 16px; letter-spacing: 2px" role="img" aria-label="5 out of 5 stars">★★★★★</span>
+    <span style="display: flex; flex-direction: column; gap: 4px">
+      <span style="height: 26px; padding: 0 10px; border-radius: 13px; background: #1A1A1A; color: #FFFFFF; font-size: 11px; display: flex; align-items: center; align-self: flex-start">True to size</span>
+      <span style="height: 26px; padding: 0 10px; border-radius: 13px; background: rgba(255,255,255,.8); font-size: 11px; display: flex; align-items: center; align-self: flex-start">Wears S · 5′8″</span>
+      <span style="height: 26px; padding: 0 10px; border-radius: 13px; background: rgba(255,255,255,.8); font-size: 11px; display: flex; align-items: center; align-self: flex-start">{{angle}}&nbsp;view</span>
+    </span>
+  </div>
+
+  <div style="position: absolute; right: 8px; top: 330px; display: flex; flex-direction: column; align-items: center; gap: 4px">
+    <button onClick="{{toggleHelp}}" aria-pressed="{{helpPressed}}" aria-label="Helpful" style="width: 44px; height: 44px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="24" height="24" viewBox="0 0 24 24" fill="{{helpFill}}" stroke="#1A1A1A" stroke-width="1.4" aria-hidden="true"><path d="M7 10v10H4V10z M7 10l4-7a2 2 0 013 2l-1 5h6a2 2 0 012 2l-2 7a2 2 0 01-2 1H7"></path></svg></button>
+    <span style="font-size: 11px; margin-top: -6px">{{helpCount}}</span>
+    <button aria-label="Share review" onClick="{{openShare}}" style="width: 44px; height: 44px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.4" aria-hidden="true"><path d="M4 12l16-8-6 16-3-6z"></path></svg></button>
+  </div>
+
+  <p aria-live="polite" style="position: absolute; left: 20px; right: 20px; bottom: 210px; margin: 0; text-align: center; color: #FFFFFF; font-size: 16px; line-height: 1.4"><span style="background: rgba(17,17,17,.7); padding: 4px 8px; box-decoration-break: clone; -webkit-box-decoration-break: clone">{{caption}}</span></p>
+
+  <div style="position: absolute; left: 12px; right: 12px; bottom: 108px; display: flex; justify-content: space-between">
+    <a href="Product.dc.html" style="height: 40px; padding: 0 12px; display: flex; align-items: center; color: #FFFFFF; font-size: 11px; letter-spacing: 1.8px; text-transform: uppercase">‹ Prev review</a>
+    <a href="ReviewVideo.dc.html" style="height: 40px; padding: 0 12px; display: flex; align-items: center; color: #FFFFFF; font-size: 11px; letter-spacing: 1.8px; text-transform: uppercase">Next review ›</a>
+  </div>
+
+  <div style="position: absolute; left: 12px; right: 12px; bottom: 34px; height: 64px; border-radius: 32px; background: #FFFFFF; box-shadow: 0 10px 30px rgba(0,0,0,.25); display: flex; align-items: center; gap: 10px; padding: 0 8px 0 10px">
+    <span style="width: 44px; height: 44px; border-radius: 50%; background: #F2F2EF; display: flex; align-items: center; justify-content: center"><svg width="30" height="23" viewBox="0 0 64 48" fill="none" stroke="#1A1A1A" stroke-width="1.6" aria-hidden="true"><path d="M22 8 L32 13 L42 8 L54 16 L50 40 L43 38 L43 44 L21 44 L21 38 L14 40 L10 16 Z M32 13 L32 44"></path></svg></span>
+    <span style="flex: 1; display: flex; flex-direction: column"><span style="font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #5F5F5B">Maison Verre</span><span style="font-size: 14px">Soft-shoulder blazer · $520</span></span>
+    <a href="Bag.dc.html" style="height: 48px; padding: 0 16px; border-radius: 24px; background: #1A1A1A; color: #FFFFFF; display: flex; align-items: center; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase">Add · S</a>
+  </div>
+<sc-if value="{{shareOpen}}" hint-placeholder-val="{{ false }}"><div onClick="{{closeShare}}" aria-hidden="true" style="position: absolute; inset: 0; z-index: 60; background: rgba(0,0,0,.42)"></div><div role="dialog" aria-modal="true" aria-label="{{shareTitle}}" style="position: absolute; left: 0; right: 0; bottom: 0; z-index: 61; padding: 18px 16px 34px; border-radius: 16px 16px 0 0; background: #FFFFFF; color: #1A1A1A; font-family: Jost, system-ui, sans-serif"><div style="display: flex; align-items: center; justify-content: space-between"><span style="font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #5F5F5B">{{shareTitle}}</span><button type="button" onClick="{{closeShare}}" aria-label="Close" style="width: 44px; height: 44px; margin-right: -12px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.6" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div><div style="margin-top: 8px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px"><sc-for list="{{shareTargets}}" as="s" hint-placeholder-count="5"><button type="button" onClick="{{s.pick}}" style="border: 0; background: transparent; padding: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; cursor: pointer; color: #1A1A1A"><span aria-hidden="true" style="width: 52px; height: 52px; border-radius: 26px; background: #F2F2EF; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 500">{{s.mono}}</span><span style="font-size: 11px">{{s.label}}</span></button></sc-for></div><a href="NewMessage.dc.html" style="margin-top: 16px; height: 48px; border: 1px solid #1A1A1A; border-radius: 24px; display: flex; align-items: center; justify-content: center; font-size: 11px; letter-spacing: 1.8px; text-transform: uppercase; color: #1A1A1A; text-decoration: none">Send in a POSECLIP message</a><p aria-live="polite" style="margin: 10px 0 0; min-height: 18px; text-align: center; font-size: 13px; color: #2E7D4F">{{shareMsg}}</p><p style="margin: 2px 0 0; text-align: center; font-size: 11px; line-height: 1.45; color: #5F5F5B">Shared links keep the “Earns commission” label on looks with paid tags.</p></div></sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+const STAND = { legs: 'M62 240 L100 240 L94 452 L62 452 Z M100 240 L138 240 L138 452 L106 452 Z', shoes: 'M58 452 h38 v8 h-40 Z M104 452 h38 v8 h-38 Z', arms: 'M66 78 L52 232 L64 236 L80 120 Z M134 78 L148 232 L136 236 L120 120 Z' };
+const WALK = { legs: 'M62 240 L100 240 L70 448 L48 444 Z M100 240 L138 240 L158 444 L134 450 Z', shoes: 'M38 444 h32 v8 h-34 Z M130 448 h34 v8 h-32 Z', arms: 'M66 78 L42 220 L54 226 L80 120 Z M134 78 L154 226 L142 230 L120 120 Z' };
+const SEQ = [
+  { ...STAND, t: 'none', vee: '#F6F4EE', angle: 'Front', cap: 'Ordered my usual S. The shoulder is soft, no padding at all.' },
+  { ...STAND, t: 'scaleX(0.8)', vee: '#F6F4EE', angle: '3/4', cap: 'From the side it drapes, it doesn’t box out.' },
+  { ...STAND, t: 'scaleX(-1)', vee: '#E4DDCD', angle: 'Back', cap: 'Back view — clean, no pulling across the shoulders.' },
+  { ...WALK, t: 'none', vee: '#F6F4EE', angle: 'Walk', cap: 'Moves well. Heavier wool than it looks in photos.' }
+];
+const TOTAL = 32;
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { sec: 0, playing: true, help: false }; }
+  componentDidMount() { this.timer = setInterval(() => { if (this.state.playing) this.setState({ sec: (this.state.sec + 0.25) % TOTAL }); }, 250); }
+  componentWillUnmount() { clearInterval(this.timer); }
+  _rv() {
+    const s = this.state;
+    const k = Math.floor(s.sec / (TOTAL / SEQ.length)) % SEQ.length;
+    const F = SEQ[k];
+    const whole = Math.floor(s.sec);
+    return {
+      cur: [F], angle: F.angle, caption: F.cap,
+      bar: 'position: absolute; left: 0; top: 0; bottom: 0; background: #1A1A1A; width: ' + Math.round((s.sec / TOTAL) * 100) + '%',
+      time: '0:' + String(whole).padStart(2, '0') + ' / 0:32',
+      playLabel: s.playing ? 'Pause' : 'Play', playIcon: s.playing ? 'M5 4h5v16H5z M14 4h5v16h-5z' : 'M6 4l14 8-14 8z',
+      togglePlay: () => this.setState({ playing: !s.playing }),
+      helpPressed: s.help ? 'true' : 'false', helpFill: s.help ? '#1A1A1A' : 'none', helpCount: s.help ? 49 : 48,
+      toggleHelp: () => this.setState({ help: !s.help })
+    };
+  }
+  renderVals() {
+    const st = this.state || {};
+    return Object.assign({}, this._rv(), { shareOpen: !!st.shOpen, openShare: () => this.setState({ shOpen: true, shMsg: '' }), closeShare: () => this.setState({ shOpen: false }), shareTitle: 'Share review', shareMsg: st.shMsg || '', shareTargets: [['Copy link', '⧉', 'Link copied'], ['Messages', 'Msg', 'Opening Messages…'], ['Instagram', 'IG', 'Opening Instagram Stories…'], ['TikTok', 'TT', 'Opening TikTok…'], ['More', '•••', 'Opening the iPhone share sheet…']].map((t) => ({ label: t[0], mono: t[1], pick: () => this.setState({ shMsg: t[2] }) })) });
+  }
+}
+</script>
+</body>
+</html>

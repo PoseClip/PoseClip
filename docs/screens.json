@@ -1,0 +1,3313 @@
+{
+ "screens": [
+  {
+   "title": "Motion system · springs, safe areas, tab bar",
+   "file": "MotionSystem.dc.html",
+   "kind": "spec",
+   "goesTo": [],
+   "reachedFrom": []
+  },
+  {
+   "title": "Multi-angle mark · the angle ring",
+   "file": "AngleMark.dc.html",
+   "kind": "spec",
+   "goesTo": [],
+   "reachedFrom": []
+  },
+  {
+   "title": "Logo · Three directions",
+   "file": "LogoDirections.dc.html",
+   "kind": "spec",
+   "goesTo": [],
+   "reachedFrom": []
+  },
+  {
+   "title": "Feed 1 · Pose (full screen)",
+   "file": "Main.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Angles.dc.html",
+    "Bag.dc.html",
+    "Capture.dc.html",
+    "Comments.dc.html",
+    "Designer.dc.html",
+    "Highlights.dc.html",
+    "LiveNow.dc.html",
+    "Look.dc.html",
+    "NewMessage.dc.html",
+    "Product.dc.html",
+    "Profile.dc.html",
+    "Runway.dc.html",
+    "Search.dc.html"
+   ],
+   "reachedFrom": [
+    "Angles.dc.html",
+    "AppLock.dc.html",
+    "AppStates.dc.html",
+    "Block.dc.html",
+    "Capture.dc.html",
+    "Chat.dc.html",
+    "CoachCapture.dc.html",
+    "CoachFeed.dc.html",
+    "Comments.dc.html",
+    "Confirmed.dc.html",
+    "CreatorEarnings.dc.html",
+    "Designer.dc.html",
+    "Highlights.dc.html",
+    "Inbox.dc.html",
+    "LiveNow.dc.html",
+    "Login.dc.html",
+    "Look.dc.html",
+    "LookOptions.dc.html",
+    "Notifications.dc.html",
+    "Offline.dc.html",
+    "ParentApproval.dc.html",
+    "PersonProfile.dc.html",
+    "Product.dc.html",
+    "Profile.dc.html",
+    "Report.dc.html",
+    "Runway.dc.html",
+    "Search.dc.html",
+    "Storefront.dc.html",
+    "Welcome.dc.html"
+   ]
+  },
+  {
+   "title": "Staff · Overview",
+   "file": "StaffOverview.dc.html",
+   "kind": "staff-web",
+   "goesTo": [
+    "SecOverview.dc.html",
+    "StaffAppeals.dc.html",
+    "StaffEditorial.dc.html",
+    "StaffLegal.dc.html",
+    "StaffOrders.dc.html",
+    "StaffPerson.dc.html",
+    "StaffReports.dc.html",
+    "StaffSellers.dc.html",
+    "StaffTax.dc.html",
+    "StaffTeam.dc.html"
+   ],
+   "reachedFrom": [
+    "SecAccess.dc.html",
+    "SecAlerts.dc.html",
+    "SecFraud.dc.html",
+    "SecIncidents.dc.html",
+    "SecMonitor.dc.html",
+    "SecOverview.dc.html",
+    "SecPrivacy.dc.html",
+    "SecSensitive.dc.html",
+    "SecVulns.dc.html",
+    "StaffAppeals.dc.html",
+    "StaffEditorial.dc.html",
+    "StaffLegal.dc.html",
+    "StaffOrders.dc.html",
+    "StaffPerson.dc.html",
+    "StaffReports.dc.html",
+    "StaffSellers.dc.html",
+    "StaffTax.dc.html",
+    "StaffTeam.dc.html"
+   ]
+  },
+  {
+   "title": "Feed 2 · Photos",
+   "file": "Look.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Angles.dc.html",
+    "Capture.dc.html",
+    "Comments.dc.html",
+    "CompleteLook.dc.html",
+    "Highlights.dc.html",
+    "LookOptions.dc.html",
+    "Main.dc.html",
+    "NewMessage.dc.html",
+    "Product.dc.html",
+    "Profile.dc.html",
+    "Runway.dc.html"
+   ],
+   "reachedFrom": [
+    "Angles.dc.html",
+    "CoachFeed.dc.html",
+    "CompleteLook.dc.html",
+    "LookOptions.dc.html",
+    "Main.dc.html",
+    "Occasion.dc.html",
+    "Product.dc.html",
+    "Report.dc.html"
+   ]
+  },
+  {
+   "title": "Feed 3 · Angles clip",
+   "file": "Angles.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Capture.dc.html",
+    "Comments.dc.html",
+    "Highlights.dc.html",
+    "Look.dc.html",
+    "LookOptions.dc.html",
+    "Main.dc.html",
+    "Profile.dc.html",
+    "Runway.dc.html"
+   ],
+   "reachedFrom": [
+    "CoachFeed.dc.html",
+    "Comments.dc.html",
+    "CreatorEarnings.dc.html",
+    "Look.dc.html",
+    "Main.dc.html",
+    "PersonProfile.dc.html",
+    "Posting.dc.html",
+    "ProAnalytics.dc.html",
+    "Profile.dc.html",
+    "SizeGuide.dc.html"
+   ]
+  },
+  {
+   "title": "Coach marks · rules",
+   "file": "CoachRules.dc.html",
+   "kind": "spec",
+   "goesTo": [],
+   "reachedFrom": []
+  },
+  {
+   "title": "Runway clips",
+   "file": "Runway.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Capture.dc.html",
+    "Comments.dc.html",
+    "Designer.dc.html",
+    "Highlights.dc.html",
+    "Main.dc.html",
+    "NewMessage.dc.html",
+    "Product.dc.html",
+    "Profile.dc.html"
+   ],
+   "reachedFrom": [
+    "Angles.dc.html",
+    "CoachFeed.dc.html",
+    "Drops.dc.html",
+    "Highlights.dc.html",
+    "Inbox.dc.html",
+    "LockScreen.dc.html",
+    "Look.dc.html",
+    "Main.dc.html",
+    "Notifications.dc.html",
+    "PersonProfile.dc.html",
+    "Profile.dc.html",
+    "Search.dc.html"
+   ]
+  },
+  {
+   "title": "Staff · Reports queue",
+   "file": "StaffReports.dc.html",
+   "kind": "staff-web",
+   "goesTo": [
+    "SecOverview.dc.html",
+    "StaffAppeals.dc.html",
+    "StaffEditorial.dc.html",
+    "StaffLegal.dc.html",
+    "StaffOrders.dc.html",
+    "StaffOverview.dc.html",
+    "StaffPerson.dc.html",
+    "StaffSellers.dc.html",
+    "StaffTax.dc.html",
+    "StaffTeam.dc.html"
+   ],
+   "reachedFrom": [
+    "StaffAppeals.dc.html",
+    "StaffEditorial.dc.html",
+    "StaffLegal.dc.html",
+    "StaffOrders.dc.html",
+    "StaffOverview.dc.html",
+    "StaffPerson.dc.html",
+    "StaffSellers.dc.html",
+    "StaffTax.dc.html",
+    "StaffTeam.dc.html"
+   ]
+  },
+  {
+   "title": "Editorial highlights & model reels",
+   "file": "Highlights.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Capture.dc.html",
+    "Comments.dc.html",
+    "Designer.dc.html",
+    "FeedAd.dc.html",
+    "Main.dc.html",
+    "NewMessage.dc.html",
+    "Profile.dc.html",
+    "Runway.dc.html"
+   ],
+   "reachedFrom": [
+    "Angles.dc.html",
+    "CoachFeed.dc.html",
+    "Inbox.dc.html",
+    "Look.dc.html",
+    "Main.dc.html",
+    "Notifications.dc.html",
+    "Occasion.dc.html",
+    "PersonProfile.dc.html",
+    "Profile.dc.html",
+    "Runway.dc.html",
+    "Search.dc.html"
+   ]
+  },
+  {
+   "title": "Spec · creator commission rules",
+   "file": "CommissionRules.dc.html",
+   "kind": "spec",
+   "goesTo": [],
+   "reachedFrom": []
+  },
+  {
+   "title": "Staff · Appeals",
+   "file": "StaffAppeals.dc.html",
+   "kind": "staff-web",
+   "goesTo": [
+    "SecOverview.dc.html",
+    "StaffEditorial.dc.html",
+    "StaffLegal.dc.html",
+    "StaffOrders.dc.html",
+    "StaffOverview.dc.html",
+    "StaffPerson.dc.html",
+    "StaffReports.dc.html",
+    "StaffSellers.dc.html",
+    "StaffTax.dc.html",
+    "StaffTeam.dc.html"
+   ],
+   "reachedFrom": [
+    "StaffEditorial.dc.html",
+    "StaffLegal.dc.html",
+    "StaffOrders.dc.html",
+    "StaffOverview.dc.html",
+    "StaffPerson.dc.html",
+    "StaffReports.dc.html",
+    "StaffSellers.dc.html",
+    "StaffTax.dc.html",
+    "StaffTeam.dc.html"
+   ]
+  },
+  {
+   "title": "Staff · Seller verification",
+   "file": "StaffSellers.dc.html",
+   "kind": "staff-web",
+   "goesTo": [
+    "SecOverview.dc.html",
+    "StaffAppeals.dc.html",
+    "StaffEditorial.dc.html",
+    "StaffLegal.dc.html",
+    "StaffOrders.dc.html",
+    "StaffOverview.dc.html",
+    "StaffPerson.dc.html",
+    "StaffReports.dc.html",
+    "StaffTax.dc.html",
+    "StaffTeam.dc.html"
+   ],
+   "reachedFrom": [
+    "StaffAppeals.dc.html",
+    "StaffEditorial.dc.html",
+    "StaffLegal.dc.html",
+    "StaffOrders.dc.html",
+    "StaffOverview.dc.html",
+    "StaffPerson.dc.html",
+    "StaffReports.dc.html",
+    "StaffTax.dc.html",
+    "StaffTeam.dc.html"
+   ]
+  },
+  {
+   "title": "Staff · Legal (INFORM, takedowns, requests, disclosure)",
+   "file": "StaffLegal.dc.html",
+   "kind": "staff-web",
+   "goesTo": [
+    "SecOverview.dc.html",
+    "StaffAppeals.dc.html",
+    "StaffEditorial.dc.html",
+    "StaffOrders.dc.html",
+    "StaffOverview.dc.html",
+    "StaffPerson.dc.html",
+    "StaffReports.dc.html",
+    "StaffSellers.dc.html",
+    "StaffTax.dc.html",
+    "StaffTeam.dc.html"
+   ],
+   "reachedFrom": [
+    "StaffAppeals.dc.html",
+    "StaffEditorial.dc.html",
+    "StaffOrders.dc.html",
+    "StaffOverview.dc.html",
+    "StaffPerson.dc.html",
+    "StaffReports.dc.html",
+    "StaffSellers.dc.html",
+    "StaffTax.dc.html",
+    "StaffTeam.dc.html"
+   ]
+  },
+  {
+   "title": "Logo · A Play-P, primary system",
+   "file": "LogoPrimary.dc.html",
+   "kind": "spec",
+   "goesTo": [],
+   "reachedFrom": []
+  },
+  {
+   "title": "Staff · Orders & refunds",
+   "file": "StaffOrders.dc.html",
+   "kind": "staff-web",
+   "goesTo": [
+    "SecOverview.dc.html",
+    "StaffAppeals.dc.html",
+    "StaffEditorial.dc.html",
+    "StaffLegal.dc.html",
+    "StaffOverview.dc.html",
+    "StaffPerson.dc.html",
+    "StaffReports.dc.html",
+    "StaffSellers.dc.html",
+    "StaffTax.dc.html",
+    "StaffTeam.dc.html"
+   ],
+   "reachedFrom": [
+    "StaffAppeals.dc.html",
+    "StaffEditorial.dc.html",
+    "StaffLegal.dc.html",
+    "StaffOverview.dc.html",
+    "StaffPerson.dc.html",
+    "StaffReports.dc.html",
+    "StaffSellers.dc.html",
+    "StaffTax.dc.html",
+    "StaffTeam.dc.html"
+   ]
+  },
+  {
+   "title": "Staff · People (account lookup)",
+   "file": "StaffPerson.dc.html",
+   "kind": "staff-web",
+   "goesTo": [
+    "SecOverview.dc.html",
+    "StaffAppeals.dc.html",
+    "StaffEditorial.dc.html",
+    "StaffLegal.dc.html",
+    "StaffOrders.dc.html",
+    "StaffOverview.dc.html",
+    "StaffReports.dc.html",
+    "StaffSellers.dc.html",
+    "StaffTax.dc.html",
+    "StaffTeam.dc.html"
+   ],
+   "reachedFrom": [
+    "StaffAppeals.dc.html",
+    "StaffEditorial.dc.html",
+    "StaffLegal.dc.html",
+    "StaffOrders.dc.html",
+    "StaffOverview.dc.html",
+    "StaffReports.dc.html",
+    "StaffSellers.dc.html",
+    "StaffTax.dc.html",
+    "StaffTeam.dc.html"
+   ]
+  },
+  {
+   "title": "Staff · Editorial & drops",
+   "file": "StaffEditorial.dc.html",
+   "kind": "staff-web",
+   "goesTo": [
+    "SecOverview.dc.html",
+    "StaffAppeals.dc.html",
+    "StaffLegal.dc.html",
+    "StaffOrders.dc.html",
+    "StaffOverview.dc.html",
+    "StaffPerson.dc.html",
+    "StaffReports.dc.html",
+    "StaffSellers.dc.html",
+    "StaffTax.dc.html",
+    "StaffTeam.dc.html"
+   ],
+   "reachedFrom": [
+    "StaffAppeals.dc.html",
+    "StaffLegal.dc.html",
+    "StaffOrders.dc.html",
+    "StaffOverview.dc.html",
+    "StaffPerson.dc.html",
+    "StaffReports.dc.html",
+    "StaffSellers.dc.html",
+    "StaffTax.dc.html",
+    "StaffTeam.dc.html"
+   ]
+  },
+  {
+   "title": "Staff · Team, roles & audit log",
+   "file": "StaffTeam.dc.html",
+   "kind": "staff-web",
+   "goesTo": [
+    "SecOverview.dc.html",
+    "StaffAppeals.dc.html",
+    "StaffEditorial.dc.html",
+    "StaffLegal.dc.html",
+    "StaffOrders.dc.html",
+    "StaffOverview.dc.html",
+    "StaffPerson.dc.html",
+    "StaffReports.dc.html",
+    "StaffSellers.dc.html",
+    "StaffTax.dc.html"
+   ],
+   "reachedFrom": [
+    "StaffAppeals.dc.html",
+    "StaffEditorial.dc.html",
+    "StaffLegal.dc.html",
+    "StaffOrders.dc.html",
+    "StaffOverview.dc.html",
+    "StaffPerson.dc.html",
+    "StaffReports.dc.html",
+    "StaffSellers.dc.html",
+    "StaffTax.dc.html"
+   ]
+  },
+  {
+   "title": "Staff · Creator tax (W-9, W-8BEN, 1099s)",
+   "file": "StaffTax.dc.html",
+   "kind": "staff-web",
+   "goesTo": [
+    "SecOverview.dc.html",
+    "SecSensitive.dc.html",
+    "StaffAppeals.dc.html",
+    "StaffEditorial.dc.html",
+    "StaffLegal.dc.html",
+    "StaffOrders.dc.html",
+    "StaffOverview.dc.html",
+    "StaffPerson.dc.html",
+    "StaffReports.dc.html",
+    "StaffSellers.dc.html",
+    "StaffTeam.dc.html"
+   ],
+   "reachedFrom": [
+    "StaffAppeals.dc.html",
+    "StaffEditorial.dc.html",
+    "StaffLegal.dc.html",
+    "StaffOrders.dc.html",
+    "StaffOverview.dc.html",
+    "StaffPerson.dc.html",
+    "StaffReports.dc.html",
+    "StaffSellers.dc.html",
+    "StaffTeam.dc.html"
+   ]
+  },
+  {
+   "title": "Create 1 · The shoot · auto-angle capture",
+   "file": "Capture.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AngleProof.dc.html",
+    "Clips.dc.html",
+    "Main.dc.html"
+   ],
+   "reachedFrom": [
+    "AdultOnly.dc.html",
+    "AngleProof.dc.html",
+    "Angles.dc.html",
+    "AppStates.dc.html",
+    "Clips.dc.html",
+    "CoachCapture.dc.html",
+    "CoachFeed.dc.html",
+    "Confirmed.dc.html",
+    "DuoHighlightsInner.dc.html",
+    "DuoMainInner.dc.html",
+    "DuoProfileInner.dc.html",
+    "DuoRunwayInner.dc.html",
+    "Highlights.dc.html",
+    "Inbox.dc.html",
+    "Look.dc.html",
+    "Main.dc.html",
+    "Notifications.dc.html",
+    "PersonProfile.dc.html",
+    "Profile.dc.html",
+    "Runway.dc.html",
+    "Search.dc.html",
+    "TVHighlights.dc.html",
+    "TVMain.dc.html",
+    "TVProfile.dc.html",
+    "TVRunway.dc.html"
+   ]
+  },
+  {
+   "title": "Create 2 · Contact sheet",
+   "file": "Clips.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Capture.dc.html",
+    "VideoEdit.dc.html"
+   ],
+   "reachedFrom": [
+    "Capture.dc.html",
+    "VideoEdit.dc.html"
+   ]
+  },
+  {
+   "title": "Create 3 · The pieces",
+   "file": "Tag.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "FitTags.dc.html",
+    "VideoEdit.dc.html"
+   ],
+   "reachedFrom": [
+    "FitTags.dc.html",
+    "LookOptions.dc.html",
+    "VideoEdit.dc.html"
+   ]
+  },
+  {
+   "title": "Create 2b · Edit video · overlays (Outfit of the week, GRWM), text, trim, captions",
+   "file": "VideoEdit.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AddSound.dc.html",
+    "Clips.dc.html",
+    "Tag.dc.html"
+   ],
+   "reachedFrom": [
+    "Clips.dc.html",
+    "Tag.dc.html"
+   ]
+  },
+  {
+   "title": "App states · loading, empty, error, no results",
+   "file": "AppStates.dc.html",
+   "kind": "spec",
+   "goesTo": [
+    "AlertSettings.dc.html",
+    "Capture.dc.html",
+    "Help.dc.html",
+    "Main.dc.html",
+    "Search.dc.html"
+   ],
+   "reachedFrom": []
+  },
+  {
+   "title": "Logo · App icon & favicon",
+   "file": "LogoIcon.dc.html",
+   "kind": "spec",
+   "goesTo": [],
+   "reachedFrom": []
+  },
+  {
+   "title": "Profile · My lookbook",
+   "file": "Profile.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Angles.dc.html",
+    "Capture.dc.html",
+    "CreatorEarnings.dc.html",
+    "EditProfile.dc.html",
+    "Followers.dc.html",
+    "Highlights.dc.html",
+    "Inbox.dc.html",
+    "Main.dc.html",
+    "NewMessage.dc.html",
+    "Notifications.dc.html",
+    "Runway.dc.html",
+    "Settings.dc.html"
+   ],
+   "reachedFrom": [
+    "Angles.dc.html",
+    "CoachFeed.dc.html",
+    "Comments.dc.html",
+    "CreatorEarnings.dc.html",
+    "EditProfile.dc.html",
+    "Followers.dc.html",
+    "Highlights.dc.html",
+    "Inbox.dc.html",
+    "Look.dc.html",
+    "LookOptions.dc.html",
+    "Main.dc.html",
+    "Notifications.dc.html",
+    "Offline.dc.html",
+    "PersonProfile.dc.html",
+    "Runway.dc.html",
+    "Search.dc.html",
+    "Settings.dc.html"
+   ]
+  },
+  {
+   "title": "Designer profile",
+   "file": "Designer.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Chat.dc.html",
+    "LiveNow.dc.html",
+    "Main.dc.html",
+    "NewMessage.dc.html",
+    "Product.dc.html",
+    "Report.dc.html",
+    "Storefront.dc.html",
+    "Unfollow.dc.html"
+   ],
+   "reachedFrom": [
+    "Block.dc.html",
+    "Chat.dc.html",
+    "ChatOptions.dc.html",
+    "CoachFeed.dc.html",
+    "Comments.dc.html",
+    "Drops.dc.html",
+    "Followers.dc.html",
+    "Highlights.dc.html",
+    "LiveNow.dc.html",
+    "Main.dc.html",
+    "Notifications.dc.html",
+    "Product.dc.html",
+    "Runway.dc.html",
+    "Search.dc.html",
+    "Storefront.dc.html",
+    "Unfollow.dc.html"
+   ]
+  },
+  {
+   "title": "Search & discover",
+   "file": "Search.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "BuiltLikeMe.dc.html",
+    "Capture.dc.html",
+    "Designer.dc.html",
+    "Highlights.dc.html",
+    "Main.dc.html",
+    "Occasion.dc.html",
+    "Product.dc.html",
+    "Profile.dc.html",
+    "Runway.dc.html"
+   ],
+   "reachedFrom": [
+    "AppStates.dc.html",
+    "BuiltLikeMe.dc.html",
+    "CoachFeed.dc.html",
+    "Main.dc.html",
+    "Occasion.dc.html"
+   ]
+  },
+  {
+   "title": "Activity",
+   "file": "Notifications.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AccountStatus.dc.html",
+    "Capture.dc.html",
+    "Comments.dc.html",
+    "CreatorEarnings.dc.html",
+    "Designer.dc.html",
+    "DropLive.dc.html",
+    "Drops.dc.html",
+    "FollowRequests.dc.html",
+    "Highlights.dc.html",
+    "Main.dc.html",
+    "Profile.dc.html",
+    "Runway.dc.html",
+    "TrackPackage.dc.html",
+    "WelcomeOffer.dc.html"
+   ],
+   "reachedFrom": [
+    "Drops.dc.html",
+    "Profile.dc.html",
+    "Storefront.dc.html",
+    "WelcomeOffer.dc.html"
+   ]
+  },
+  {
+   "title": "Comments",
+   "file": "Comments.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Angles.dc.html",
+    "Block.dc.html",
+    "Designer.dc.html",
+    "Main.dc.html",
+    "PersonProfile.dc.html",
+    "Profile.dc.html",
+    "Report.dc.html"
+   ],
+   "reachedFrom": [
+    "Angles.dc.html",
+    "CoachFeed.dc.html",
+    "Highlights.dc.html",
+    "Look.dc.html",
+    "Main.dc.html",
+    "Notifications.dc.html",
+    "Runway.dc.html"
+   ]
+  },
+  {
+   "title": "Another person’s profile · follow, message, share, mute, restrict, report, block",
+   "file": "PersonProfile.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Angles.dc.html",
+    "Block.dc.html",
+    "Capture.dc.html",
+    "Chat.dc.html",
+    "Followers.dc.html",
+    "Highlights.dc.html",
+    "Main.dc.html",
+    "NewMessage.dc.html",
+    "Profile.dc.html",
+    "Report.dc.html",
+    "Runway.dc.html"
+   ],
+   "reachedFrom": [
+    "Comments.dc.html",
+    "FollowRequests.dc.html",
+    "Followers.dc.html"
+   ]
+  },
+  {
+   "title": "Spec · US compliance matrix",
+   "file": "ComplianceMatrix.dc.html",
+   "kind": "spec",
+   "goesTo": [],
+   "reachedFrom": []
+  },
+  {
+   "title": "Spec · POSECLIP contact directory",
+   "file": "ContactDirectory.dc.html",
+   "kind": "spec",
+   "goesTo": [],
+   "reachedFrom": []
+  },
+  {
+   "title": "Spec · Region rules (US, Canada, UK, EU)",
+   "file": "RegionRules.dc.html",
+   "kind": "spec",
+   "goesTo": [],
+   "reachedFrom": []
+  },
+  {
+   "title": "Logo · New clip & angle icons",
+   "file": "LogoClip.dc.html",
+   "kind": "spec",
+   "goesTo": [],
+   "reachedFrom": []
+  },
+  {
+   "title": "Security · Overview",
+   "file": "SecOverview.dc.html",
+   "kind": "staff-web",
+   "goesTo": [
+    "SecAccess.dc.html",
+    "SecAlerts.dc.html",
+    "SecFraud.dc.html",
+    "SecIncidents.dc.html",
+    "SecMonitor.dc.html",
+    "SecPrivacy.dc.html",
+    "SecSensitive.dc.html",
+    "SecVulns.dc.html",
+    "StaffOverview.dc.html"
+   ],
+   "reachedFrom": [
+    "SecAccess.dc.html",
+    "SecAlerts.dc.html",
+    "SecFraud.dc.html",
+    "SecIncidents.dc.html",
+    "SecMonitor.dc.html",
+    "SecPrivacy.dc.html",
+    "SecSensitive.dc.html",
+    "SecVulns.dc.html",
+    "StaffAppeals.dc.html",
+    "StaffEditorial.dc.html",
+    "StaffLegal.dc.html",
+    "StaffOrders.dc.html",
+    "StaffOverview.dc.html",
+    "StaffPerson.dc.html",
+    "StaffReports.dc.html",
+    "StaffSellers.dc.html",
+    "StaffTax.dc.html",
+    "StaffTeam.dc.html"
+   ]
+  },
+  {
+   "title": "Security · Threat alerts",
+   "file": "SecAlerts.dc.html",
+   "kind": "staff-web",
+   "goesTo": [
+    "SecAccess.dc.html",
+    "SecFraud.dc.html",
+    "SecIncidents.dc.html",
+    "SecMonitor.dc.html",
+    "SecOverview.dc.html",
+    "SecPrivacy.dc.html",
+    "SecSensitive.dc.html",
+    "SecVulns.dc.html",
+    "StaffOverview.dc.html"
+   ],
+   "reachedFrom": [
+    "SecAccess.dc.html",
+    "SecFraud.dc.html",
+    "SecIncidents.dc.html",
+    "SecMonitor.dc.html",
+    "SecOverview.dc.html",
+    "SecPrivacy.dc.html",
+    "SecSensitive.dc.html",
+    "SecVulns.dc.html"
+   ]
+  },
+  {
+   "title": "Security · Incidents",
+   "file": "SecIncidents.dc.html",
+   "kind": "staff-web",
+   "goesTo": [
+    "SecAccess.dc.html",
+    "SecAlerts.dc.html",
+    "SecFraud.dc.html",
+    "SecMonitor.dc.html",
+    "SecOverview.dc.html",
+    "SecPrivacy.dc.html",
+    "SecSensitive.dc.html",
+    "SecVulns.dc.html",
+    "StaffOverview.dc.html"
+   ],
+   "reachedFrom": [
+    "SecAccess.dc.html",
+    "SecAlerts.dc.html",
+    "SecFraud.dc.html",
+    "SecMonitor.dc.html",
+    "SecOverview.dc.html",
+    "SecPrivacy.dc.html",
+    "SecSensitive.dc.html",
+    "SecVulns.dc.html"
+   ]
+  },
+  {
+   "title": "Security · Vulnerabilities",
+   "file": "SecVulns.dc.html",
+   "kind": "staff-web",
+   "goesTo": [
+    "SecAccess.dc.html",
+    "SecAlerts.dc.html",
+    "SecFraud.dc.html",
+    "SecIncidents.dc.html",
+    "SecMonitor.dc.html",
+    "SecOverview.dc.html",
+    "SecPrivacy.dc.html",
+    "SecSensitive.dc.html",
+    "StaffOverview.dc.html"
+   ],
+   "reachedFrom": [
+    "SecAccess.dc.html",
+    "SecAlerts.dc.html",
+    "SecFraud.dc.html",
+    "SecIncidents.dc.html",
+    "SecMonitor.dc.html",
+    "SecOverview.dc.html",
+    "SecPrivacy.dc.html",
+    "SecSensitive.dc.html"
+   ]
+  },
+  {
+   "title": "Shop 1 · Piece, ratings & reviews",
+   "file": "Product.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Bag.dc.html",
+    "BuiltLikeMe.dc.html",
+    "Chat.dc.html",
+    "Compare.dc.html",
+    "Designer.dc.html",
+    "FitTwins.dc.html",
+    "FitVerified.dc.html",
+    "Look.dc.html",
+    "Main.dc.html",
+    "NewMessage.dc.html",
+    "Report.dc.html",
+    "ReviewVideo.dc.html",
+    "SizeGuide.dc.html"
+   ],
+   "reachedFrom": [
+    "Bag.dc.html",
+    "BuiltLikeMe.dc.html",
+    "CoachFeed.dc.html",
+    "CoachSeller.dc.html",
+    "Compare.dc.html",
+    "Designer.dc.html",
+    "DropLive.dc.html",
+    "Drops.dc.html",
+    "FeedAd.dc.html",
+    "FitTwins.dc.html",
+    "FitVerified.dc.html",
+    "LockScreen.dc.html",
+    "Look.dc.html",
+    "Main.dc.html",
+    "ReviewVideo.dc.html",
+    "Runway.dc.html",
+    "Search.dc.html",
+    "Sellers.dc.html",
+    "SizeGuide.dc.html",
+    "Storefront.dc.html"
+   ]
+  },
+  {
+   "title": "Shop 2 · Bag",
+   "file": "Bag.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Checkout.dc.html",
+    "Product.dc.html"
+   ],
+   "reachedFrom": [
+    "Chat.dc.html",
+    "Checkout.dc.html",
+    "CompleteLook.dc.html",
+    "Main.dc.html",
+    "ParentApproval.dc.html",
+    "Product.dc.html",
+    "ReviewVideo.dc.html",
+    "Storefront.dc.html"
+   ]
+  },
+  {
+   "title": "Shop 3 · Order confirmed",
+   "file": "Confirmed.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Capture.dc.html",
+    "Main.dc.html",
+    "Orders.dc.html"
+   ],
+   "reachedFrom": [
+    "Checkout.dc.html",
+    "ParentApproval.dc.html",
+    "PaymentDeclined.dc.html"
+   ]
+  },
+  {
+   "title": "Shop 4 · Video review",
+   "file": "ReviewVideo.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Bag.dc.html",
+    "NewMessage.dc.html",
+    "Product.dc.html"
+   ],
+   "reachedFrom": [
+    "Orders.dc.html",
+    "Product.dc.html"
+   ]
+  },
+  {
+   "title": "Shop · Size guide",
+   "file": "SizeGuide.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Angles.dc.html",
+    "Product.dc.html"
+   ],
+   "reachedFrom": [
+    "Product.dc.html"
+   ]
+  },
+  {
+   "title": "Shop 1b · Complete the look · every piece in your size, one tap",
+   "file": "CompleteLook.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Bag.dc.html",
+    "Look.dc.html"
+   ],
+   "reachedFrom": [
+    "Look.dc.html"
+   ]
+  },
+  {
+   "title": "Logo · Clip-P system",
+   "file": "LogoClipSystem.dc.html",
+   "kind": "spec",
+   "goesTo": [],
+   "reachedFrom": []
+  },
+  {
+   "title": "Security · Access & secrets",
+   "file": "SecAccess.dc.html",
+   "kind": "staff-web",
+   "goesTo": [
+    "SecAlerts.dc.html",
+    "SecFraud.dc.html",
+    "SecIncidents.dc.html",
+    "SecMonitor.dc.html",
+    "SecOverview.dc.html",
+    "SecPrivacy.dc.html",
+    "SecSensitive.dc.html",
+    "SecVulns.dc.html",
+    "StaffOverview.dc.html"
+   ],
+   "reachedFrom": [
+    "SecAlerts.dc.html",
+    "SecFraud.dc.html",
+    "SecIncidents.dc.html",
+    "SecMonitor.dc.html",
+    "SecOverview.dc.html",
+    "SecPrivacy.dc.html",
+    "SecSensitive.dc.html",
+    "SecVulns.dc.html"
+   ]
+  },
+  {
+   "title": "Security · Payment fraud",
+   "file": "SecFraud.dc.html",
+   "kind": "staff-web",
+   "goesTo": [
+    "SecAccess.dc.html",
+    "SecAlerts.dc.html",
+    "SecIncidents.dc.html",
+    "SecMonitor.dc.html",
+    "SecOverview.dc.html",
+    "SecPrivacy.dc.html",
+    "SecSensitive.dc.html",
+    "SecVulns.dc.html",
+    "StaffOverview.dc.html"
+   ],
+   "reachedFrom": [
+    "SecAccess.dc.html",
+    "SecAlerts.dc.html",
+    "SecIncidents.dc.html",
+    "SecMonitor.dc.html",
+    "SecOverview.dc.html",
+    "SecPrivacy.dc.html",
+    "SecSensitive.dc.html",
+    "SecVulns.dc.html"
+   ]
+  },
+  {
+   "title": "Security · Privacy requests",
+   "file": "SecPrivacy.dc.html",
+   "kind": "staff-web",
+   "goesTo": [
+    "SecAccess.dc.html",
+    "SecAlerts.dc.html",
+    "SecFraud.dc.html",
+    "SecIncidents.dc.html",
+    "SecMonitor.dc.html",
+    "SecOverview.dc.html",
+    "SecSensitive.dc.html",
+    "SecVulns.dc.html",
+    "StaffOverview.dc.html"
+   ],
+   "reachedFrom": [
+    "SecAccess.dc.html",
+    "SecAlerts.dc.html",
+    "SecFraud.dc.html",
+    "SecIncidents.dc.html",
+    "SecMonitor.dc.html",
+    "SecOverview.dc.html",
+    "SecSensitive.dc.html",
+    "SecVulns.dc.html"
+   ]
+  },
+  {
+   "title": "Security · Sensitive data access",
+   "file": "SecSensitive.dc.html",
+   "kind": "staff-web",
+   "goesTo": [
+    "SecAccess.dc.html",
+    "SecAlerts.dc.html",
+    "SecFraud.dc.html",
+    "SecIncidents.dc.html",
+    "SecMonitor.dc.html",
+    "SecOverview.dc.html",
+    "SecPrivacy.dc.html",
+    "SecVulns.dc.html",
+    "StaffOverview.dc.html"
+   ],
+   "reachedFrom": [
+    "SecAccess.dc.html",
+    "SecAlerts.dc.html",
+    "SecFraud.dc.html",
+    "SecIncidents.dc.html",
+    "SecMonitor.dc.html",
+    "SecOverview.dc.html",
+    "SecPrivacy.dc.html",
+    "SecVulns.dc.html",
+    "StaffTax.dc.html"
+   ]
+  },
+  {
+   "title": "Logo · FINAL — Angle-Clip",
+   "file": "LogoAngleClip.dc.html",
+   "kind": "spec",
+   "goesTo": [],
+   "reachedFrom": []
+  },
+  {
+   "title": "Start 1 · Welcome",
+   "file": "Welcome.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Login.dc.html",
+    "Main.dc.html",
+    "SignUp.dc.html"
+   ],
+   "reachedFrom": [
+    "ConsentAppeal.dc.html",
+    "DeleteAccount.dc.html",
+    "Invites.dc.html",
+    "Login.dc.html",
+    "Settings.dc.html",
+    "SignUp.dc.html",
+    "Splash.dc.html",
+    "Waitlist.dc.html"
+   ]
+  },
+  {
+   "title": "Start 2 · Create account",
+   "file": "SignUp.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Interests.dc.html",
+    "ParentConsent.dc.html",
+    "PrivacyChoices.dc.html",
+    "ProVerify.dc.html",
+    "Terms.dc.html",
+    "Welcome.dc.html"
+   ],
+   "reachedFrom": [
+    "AccessCode.dc.html",
+    "Interests.dc.html",
+    "Login.dc.html",
+    "ParentConsent.dc.html",
+    "ProVerify.dc.html",
+    "Welcome.dc.html"
+   ]
+  },
+  {
+   "title": "Start 3 · Build your book",
+   "file": "Interests.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Permissions.dc.html",
+    "SignUp.dc.html"
+   ],
+   "reachedFrom": [
+    "PrivacyChoices.dc.html",
+    "ProVerify.dc.html",
+    "SignUp.dc.html",
+    "Terms.dc.html"
+   ]
+  },
+  {
+   "title": "Start 0 · Splash",
+   "file": "Splash.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Welcome.dc.html"
+   ],
+   "reachedFrom": []
+  },
+  {
+   "title": "Onboarding · Privacy choices (Canada, UK, EU)",
+   "file": "PrivacyChoices.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Interests.dc.html",
+    "PrivacyPolicy.dc.html",
+    "Settings.dc.html"
+   ],
+   "reachedFrom": [
+    "FeedAd.dc.html",
+    "ProVerify.dc.html",
+    "Settings.dc.html",
+    "SignUp.dc.html"
+   ]
+  },
+  {
+   "title": "Start 2b · Ask a parent (16–17)",
+   "file": "ParentConsent.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "ConsentAppeal.dc.html",
+    "ParentApprove.dc.html",
+    "SignUp.dc.html"
+   ],
+   "reachedFrom": [
+    "ParentApprove.dc.html",
+    "SignUp.dc.html"
+   ]
+  },
+  {
+   "title": "Parent · approve account",
+   "file": "ParentApprove.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "ParentConsent.dc.html",
+    "ParentTools.dc.html",
+    "PrivacyPolicy.dc.html",
+    "Terms.dc.html"
+   ],
+   "reachedFrom": [
+    "ParentConsent.dc.html",
+    "ParentTools.dc.html"
+   ]
+  },
+  {
+   "title": "Parent · Parent tools",
+   "file": "ParentTools.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "ParentApprove.dc.html"
+   ],
+   "reachedFrom": [
+    "ParentApprove.dc.html"
+   ]
+  },
+  {
+   "title": "Account blocked · appeal with documents",
+   "file": "ConsentAppeal.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Help.dc.html",
+    "Welcome.dc.html"
+   ],
+   "reachedFrom": [
+    "ParentConsent.dc.html"
+   ]
+  },
+  {
+   "title": "Start 2c · Verify pro account · creator, designer, brand, manufacturer, business",
+   "file": "ProVerify.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Interests.dc.html",
+    "PrivacyChoices.dc.html",
+    "SignUp.dc.html"
+   ],
+   "reachedFrom": [
+    "SignUp.dc.html"
+   ]
+  },
+  {
+   "title": "Security · Account monitoring",
+   "file": "SecMonitor.dc.html",
+   "kind": "staff-web",
+   "goesTo": [
+    "SecAccess.dc.html",
+    "SecAlerts.dc.html",
+    "SecFraud.dc.html",
+    "SecIncidents.dc.html",
+    "SecOverview.dc.html",
+    "SecPrivacy.dc.html",
+    "SecSensitive.dc.html",
+    "SecVulns.dc.html",
+    "StaffOverview.dc.html"
+   ],
+   "reachedFrom": [
+    "SecAccess.dc.html",
+    "SecAlerts.dc.html",
+    "SecFraud.dc.html",
+    "SecIncidents.dc.html",
+    "SecOverview.dc.html",
+    "SecPrivacy.dc.html",
+    "SecSensitive.dc.html",
+    "SecVulns.dc.html"
+   ]
+  },
+  {
+   "title": "Inbox",
+   "file": "Inbox.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Capture.dc.html",
+    "Chat.dc.html",
+    "Highlights.dc.html",
+    "Main.dc.html",
+    "NewMessage.dc.html",
+    "Profile.dc.html",
+    "Runway.dc.html"
+   ],
+   "reachedFrom": [
+    "Chat.dc.html",
+    "ChatOptions.dc.html",
+    "CoachSeller.dc.html",
+    "Help.dc.html",
+    "NewMessage.dc.html",
+    "Profile.dc.html",
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Message thread",
+   "file": "Chat.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Bag.dc.html",
+    "ChatOptions.dc.html",
+    "Designer.dc.html",
+    "Inbox.dc.html",
+    "Main.dc.html"
+   ],
+   "reachedFrom": [
+    "ChatOptions.dc.html",
+    "Designer.dc.html",
+    "Inbox.dc.html",
+    "NewMessage.dc.html",
+    "Orders.dc.html",
+    "PersonProfile.dc.html",
+    "Product.dc.html",
+    "Storefront.dc.html",
+    "TrackPackage.dc.html"
+   ]
+  },
+  {
+   "title": "Unfollow",
+   "file": "Unfollow.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Designer.dc.html"
+   ],
+   "reachedFrom": [
+    "Designer.dc.html"
+   ]
+  },
+  {
+   "title": "Block",
+   "file": "Block.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Designer.dc.html",
+    "Main.dc.html"
+   ],
+   "reachedFrom": [
+    "Comments.dc.html",
+    "Contact.dc.html",
+    "LookOptions.dc.html",
+    "PersonProfile.dc.html",
+    "Report.dc.html"
+   ]
+  },
+  {
+   "title": "Inbox · new message, pick who",
+   "file": "NewMessage.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Chat.dc.html",
+    "Inbox.dc.html"
+   ],
+   "reachedFrom": [
+    "Designer.dc.html",
+    "Drops.dc.html",
+    "FitTwins.dc.html",
+    "Highlights.dc.html",
+    "Inbox.dc.html",
+    "Look.dc.html",
+    "MadeToDemand.dc.html",
+    "Main.dc.html",
+    "PersonProfile.dc.html",
+    "Posting.dc.html",
+    "Product.dc.html",
+    "Profile.dc.html",
+    "ReviewVideo.dc.html",
+    "Runway.dc.html",
+    "RunwayWeek.dc.html",
+    "Storefront.dc.html"
+   ]
+  },
+  {
+   "title": "Message thread · options",
+   "file": "ChatOptions.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "BlockedAccounts.dc.html",
+    "Chat.dc.html",
+    "Designer.dc.html",
+    "Inbox.dc.html",
+    "Report.dc.html"
+   ],
+   "reachedFrom": [
+    "Chat.dc.html"
+   ]
+  },
+  {
+   "title": "Seller hub",
+   "file": "Sellers.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AddPiece.dc.html",
+    "BrandCollabs.dc.html",
+    "CreatorCommission.dc.html",
+    "DemandStudio.dc.html",
+    "FitCasting.dc.html",
+    "FitLab.dc.html",
+    "FitPassport.dc.html",
+    "FitReport.dc.html",
+    "GoLive.dc.html",
+    "Help.dc.html",
+    "Inbox.dc.html",
+    "IndieLabels.dc.html",
+    "LiveSummary.dc.html",
+    "Payouts.dc.html",
+    "Placements.dc.html",
+    "ProAnalytics.dc.html",
+    "ProFeatureDrop.dc.html",
+    "ProInsights.dc.html",
+    "ProPlans.dc.html",
+    "ProPromote.dc.html",
+    "ProSizeRun.dc.html",
+    "ProStorefront.dc.html",
+    "Product.dc.html",
+    "SellerFulfill.dc.html",
+    "SellerVerify.dc.html",
+    "ShopifyImport.dc.html",
+    "SponsorPose.dc.html",
+    "Storefront.dc.html"
+   ],
+   "reachedFrom": [
+    "BrandCollabs.dc.html",
+    "CoachSeller.dc.html",
+    "CreatorCommission.dc.html",
+    "DemandStudio.dc.html",
+    "FitCasting.dc.html",
+    "FitLab.dc.html",
+    "FitPassport.dc.html",
+    "FitReport.dc.html",
+    "GoLive.dc.html",
+    "Help.dc.html",
+    "IndieLabels.dc.html",
+    "LiveSummary.dc.html",
+    "Payouts.dc.html",
+    "Placements.dc.html",
+    "ProAnalytics.dc.html",
+    "ProCheckout.dc.html",
+    "ProFeatureDrop.dc.html",
+    "ProInsights.dc.html",
+    "ProPlans.dc.html",
+    "ProPromote.dc.html",
+    "ProSizeRun.dc.html",
+    "ProStorefront.dc.html",
+    "SellerFulfill.dc.html",
+    "SellerVerify.dc.html",
+    "Settings.dc.html",
+    "SponsorPose.dc.html"
+   ]
+  },
+  {
+   "title": "Get verified",
+   "file": "Verified.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Help.dc.html"
+   ],
+   "reachedFrom": [
+    "Help.dc.html",
+    "SellerSetup.dc.html"
+   ]
+  },
+  {
+   "title": "Seller storefront · magazine slideshow",
+   "file": "Storefront.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Bag.dc.html",
+    "Chat.dc.html",
+    "Designer.dc.html",
+    "Main.dc.html",
+    "NewMessage.dc.html",
+    "Notifications.dc.html",
+    "Product.dc.html"
+   ],
+   "reachedFrom": [
+    "AddPiece.dc.html",
+    "CoachSeller.dc.html",
+    "Designer.dc.html",
+    "DropLive.dc.html",
+    "Drops.dc.html",
+    "ProStorefront.dc.html",
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Seller · confirm business details (INFORM Act)",
+   "file": "SellerVerify.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Help center",
+   "file": "Help.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AccountStatus.dc.html",
+    "BlockedAccounts.dc.html",
+    "CoachCapture.dc.html",
+    "CoachFeed.dc.html",
+    "CoachSeller.dc.html",
+    "CommunityGuidelines.dc.html",
+    "Contact.dc.html",
+    "FAQ.dc.html",
+    "Inbox.dc.html",
+    "Offline.dc.html",
+    "PrivacyPolicy.dc.html",
+    "Sellers.dc.html",
+    "Settings.dc.html",
+    "TakeItDown.dc.html",
+    "Terms.dc.html",
+    "Verified.dc.html"
+   ],
+   "reachedFrom": [
+    "AccessCode.dc.html",
+    "AppStates.dc.html",
+    "CoachSeller.dc.html",
+    "CommunityGuidelines.dc.html",
+    "ConsentAppeal.dc.html",
+    "Contact.dc.html",
+    "FAQ.dc.html",
+    "Orders.dc.html",
+    "Sellers.dc.html",
+    "Settings.dc.html",
+    "TakeItDown.dc.html",
+    "Terms.dc.html",
+    "Verified.dc.html"
+   ]
+  },
+  {
+   "title": "FAQ",
+   "file": "FAQ.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Contact.dc.html",
+    "Help.dc.html"
+   ],
+   "reachedFrom": [
+    "Contact.dc.html",
+    "Help.dc.html"
+   ]
+  },
+  {
+   "title": "Contact us",
+   "file": "Contact.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Block.dc.html",
+    "FAQ.dc.html",
+    "Help.dc.html"
+   ],
+   "reachedFrom": [
+    "FAQ.dc.html",
+    "Help.dc.html"
+   ]
+  },
+  {
+   "title": "Terms & conditions",
+   "file": "Terms.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "CommunityGuidelines.dc.html",
+    "Help.dc.html",
+    "Interests.dc.html",
+    "PrivacyPolicy.dc.html"
+   ],
+   "reachedFrom": [
+    "CreatorPayTerms.dc.html",
+    "Help.dc.html",
+    "ParentApprove.dc.html",
+    "Settings.dc.html",
+    "SignUp.dc.html"
+   ]
+  },
+  {
+   "title": "Start 4 · Log in",
+   "file": "Login.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AppLock.dc.html",
+    "Main.dc.html",
+    "SignUp.dc.html",
+    "Welcome.dc.html"
+   ],
+   "reachedFrom": [
+    "AppLock.dc.html",
+    "Welcome.dc.html"
+   ]
+  },
+  {
+   "title": "Start 5 · Camera & alerts",
+   "file": "Permissions.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Waitlist.dc.html"
+   ],
+   "reachedFrom": [
+    "Interests.dc.html"
+   ]
+  },
+  {
+   "title": "Settings",
+   "file": "Settings.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AccountStatus.dc.html",
+    "AlertSettings.dc.html",
+    "BlockedAccounts.dc.html",
+    "CommunityGuidelines.dc.html",
+    "CreatorEarnings.dc.html",
+    "DataExport.dc.html",
+    "DeleteAccount.dc.html",
+    "EditProfile.dc.html",
+    "FitPassport.dc.html",
+    "FitProfile.dc.html",
+    "FollowRequests.dc.html",
+    "Help.dc.html",
+    "Insider.dc.html",
+    "MessagePrivacy.dc.html",
+    "Orders.dc.html",
+    "Payouts.dc.html",
+    "PrivacyChoices.dc.html",
+    "PrivacyPolicy.dc.html",
+    "ProBilling.dc.html",
+    "Profile.dc.html",
+    "Report.dc.html",
+    "SecuritySettings.dc.html",
+    "SellerSetup.dc.html",
+    "Sellers.dc.html",
+    "TaxInfo.dc.html",
+    "Terms.dc.html",
+    "Wallet.dc.html",
+    "Welcome.dc.html"
+   ],
+   "reachedFrom": [
+    "AccountStatus.dc.html",
+    "AlertSettings.dc.html",
+    "BlockedAccounts.dc.html",
+    "DataExport.dc.html",
+    "DeleteAccount.dc.html",
+    "FitProfile.dc.html",
+    "Help.dc.html",
+    "Insider.dc.html",
+    "MessagePrivacy.dc.html",
+    "MessagePrivacyTeen.dc.html",
+    "Orders.dc.html",
+    "PrivacyChoices.dc.html",
+    "PrivacyPolicy.dc.html",
+    "ProBilling.dc.html",
+    "Profile.dc.html",
+    "SecuritySettings.dc.html",
+    "SellerSetup.dc.html",
+    "Wallet.dc.html"
+   ]
+  },
+  {
+   "title": "Edit profile",
+   "file": "EditProfile.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Profile.dc.html"
+   ],
+   "reachedFrom": [
+    "Profile.dc.html",
+    "SetPassword.dc.html",
+    "Settings.dc.html"
+   ]
+  },
+  {
+   "title": "Followers & following",
+   "file": "Followers.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Designer.dc.html",
+    "FollowRequests.dc.html",
+    "PersonProfile.dc.html",
+    "Profile.dc.html"
+   ],
+   "reachedFrom": [
+    "FollowRequests.dc.html",
+    "PersonProfile.dc.html",
+    "Profile.dc.html"
+   ]
+  },
+  {
+   "title": "Report a look",
+   "file": "Report.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Block.dc.html",
+    "Look.dc.html",
+    "Main.dc.html",
+    "TakeItDown.dc.html"
+   ],
+   "reachedFrom": [
+    "ChatOptions.dc.html",
+    "Comments.dc.html",
+    "CommunityGuidelines.dc.html",
+    "Designer.dc.html",
+    "LiveNow.dc.html",
+    "LookOptions.dc.html",
+    "PersonProfile.dc.html",
+    "Product.dc.html",
+    "Settings.dc.html"
+   ]
+  },
+  {
+   "title": "Delete account",
+   "file": "DeleteAccount.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Settings.dc.html",
+    "Welcome.dc.html"
+   ],
+   "reachedFrom": [
+    "DataExport.dc.html",
+    "PrivacyPolicy.dc.html",
+    "Settings.dc.html"
+   ]
+  },
+  {
+   "title": "Settings · download your data",
+   "file": "DataExport.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "DeleteAccount.dc.html",
+    "PrivacyPolicy.dc.html",
+    "Settings.dc.html"
+   ],
+   "reachedFrom": [
+    "PrivacyPolicy.dc.html",
+    "Settings.dc.html"
+   ]
+  },
+  {
+   "title": "Safety · Take It Down removal request (48 h)",
+   "file": "TakeItDown.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Help.dc.html"
+   ],
+   "reachedFrom": [
+    "Help.dc.html",
+    "Report.dc.html"
+   ]
+  },
+  {
+   "title": "Settings · who can message you",
+   "file": "MessagePrivacy.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "BlockedAccounts.dc.html",
+    "MessagePrivacyTeen.dc.html",
+    "Settings.dc.html"
+   ],
+   "reachedFrom": [
+    "Settings.dc.html"
+   ]
+  },
+  {
+   "title": "Settings · who can message you (under 18, locked)",
+   "file": "MessagePrivacyTeen.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "BlockedAccounts.dc.html",
+    "Settings.dc.html"
+   ],
+   "reachedFrom": [
+    "MessagePrivacy.dc.html"
+   ]
+  },
+  {
+   "title": "Waitlist · maximum capacity, 4 invites when open",
+   "file": "Waitlist.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AccessEmail.dc.html",
+    "CoachFeed.dc.html",
+    "Welcome.dc.html"
+   ],
+   "reachedFrom": [
+    "AccessEmail.dc.html",
+    "Permissions.dc.html"
+   ]
+  },
+  {
+   "title": "Waitlist · Spot open · email with code",
+   "file": "AccessEmail.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AccessCode.dc.html",
+    "Waitlist.dc.html"
+   ],
+   "reachedFrom": [
+    "AccessCode.dc.html",
+    "Waitlist.dc.html"
+   ]
+  },
+  {
+   "title": "Waitlist · Enter access or referral code",
+   "file": "AccessCode.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AccessEmail.dc.html",
+    "Help.dc.html",
+    "SetPassword.dc.html",
+    "SignUp.dc.html"
+   ],
+   "reachedFrom": [
+    "AccessEmail.dc.html",
+    "SetPassword.dc.html"
+   ]
+  },
+  {
+   "title": "Waitlist · New password · username kept",
+   "file": "SetPassword.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AccessCode.dc.html",
+    "EditProfile.dc.html",
+    "Invites.dc.html"
+   ],
+   "reachedFrom": [
+    "AccessCode.dc.html"
+   ]
+  },
+  {
+   "title": "Waitlist · In · 4 invites with their own codes",
+   "file": "Invites.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "CoachFeed.dc.html",
+    "Welcome.dc.html"
+   ],
+   "reachedFrom": [
+    "SetPassword.dc.html"
+   ]
+  },
+  {
+   "title": "Shop 2b · Checkout",
+   "file": "Checkout.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Bag.dc.html",
+    "Confirmed.dc.html",
+    "ParentApproval.dc.html",
+    "PaymentDeclined.dc.html",
+    "Wallet.dc.html"
+   ],
+   "reachedFrom": [
+    "Bag.dc.html",
+    "LiveNow.dc.html",
+    "ParentApproval.dc.html",
+    "PaymentDeclined.dc.html"
+   ]
+  },
+  {
+   "title": "Orders & tracking",
+   "file": "Orders.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "CancelOrder.dc.html",
+    "Chat.dc.html",
+    "Help.dc.html",
+    "Resell.dc.html",
+    "ReturnRequest.dc.html",
+    "ReviewVideo.dc.html",
+    "Settings.dc.html",
+    "TrackPackage.dc.html",
+    "Withdraw.dc.html"
+   ],
+   "reachedFrom": [
+    "CancelOrder.dc.html",
+    "Confirmed.dc.html",
+    "Resell.dc.html",
+    "ReturnRequest.dc.html",
+    "Settings.dc.html",
+    "TrackPackage.dc.html",
+    "Withdraw.dc.html"
+   ]
+  },
+  {
+   "title": "Sell on POSECLIP · setup",
+   "file": "SellerSetup.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AddPiece.dc.html",
+    "AdultOnly.dc.html",
+    "CoachSeller.dc.html",
+    "CreatorCommission.dc.html",
+    "ProPlans.dc.html",
+    "Settings.dc.html",
+    "ShopifyImport.dc.html",
+    "Verified.dc.html"
+   ],
+   "reachedFrom": [
+    "AddPiece.dc.html",
+    "AdultOnly.dc.html",
+    "Settings.dc.html",
+    "ShopifyImport.dc.html"
+   ]
+  },
+  {
+   "title": "Add a piece",
+   "file": "AddPiece.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "CreatorCommission.dc.html",
+    "SellerSetup.dc.html",
+    "Storefront.dc.html"
+   ],
+   "reachedFrom": [
+    "CoachSeller.dc.html",
+    "SellerSetup.dc.html",
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Drops calendar",
+   "file": "Drops.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AlertSettings.dc.html",
+    "Designer.dc.html",
+    "DropLive.dc.html",
+    "LiveNow.dc.html",
+    "MadeToDemand.dc.html",
+    "NewMessage.dc.html",
+    "Notifications.dc.html",
+    "Product.dc.html",
+    "Runway.dc.html",
+    "RunwayWeek.dc.html",
+    "Storefront.dc.html"
+   ],
+   "reachedFrom": [
+    "DropLive.dc.html",
+    "LockScreen.dc.html",
+    "MadeToDemand.dc.html",
+    "Notifications.dc.html",
+    "RunwayWeek.dc.html"
+   ]
+  },
+  {
+   "title": "Create 4 · Posting",
+   "file": "Posting.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AddSound.dc.html",
+    "Angles.dc.html",
+    "NewMessage.dc.html"
+   ],
+   "reachedFrom": [
+    "AddSound.dc.html"
+   ]
+  },
+  {
+   "title": "Offline",
+   "file": "Offline.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Main.dc.html",
+    "Profile.dc.html"
+   ],
+   "reachedFrom": [
+    "Help.dc.html"
+   ]
+  },
+  {
+   "title": "Shop · card declined at checkout",
+   "file": "PaymentDeclined.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Checkout.dc.html",
+    "Confirmed.dc.html",
+    "WalletAddCard.dc.html"
+   ],
+   "reachedFrom": [
+    "Checkout.dc.html"
+   ]
+  },
+  {
+   "title": "Orders · cancel before it ships",
+   "file": "CancelOrder.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Orders.dc.html"
+   ],
+   "reachedFrom": [
+    "Orders.dc.html"
+   ]
+  },
+  {
+   "title": "Shop 2c · Parent approval · under-18 orders",
+   "file": "ParentApproval.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Bag.dc.html",
+    "Checkout.dc.html",
+    "Confirmed.dc.html",
+    "Main.dc.html"
+   ],
+   "reachedFrom": [
+    "Checkout.dc.html"
+   ]
+  },
+  {
+   "title": "Sell on POSECLIP · Selling is 18+ · what under-18s see",
+   "file": "AdultOnly.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Capture.dc.html",
+    "SellerSetup.dc.html"
+   ],
+   "reachedFrom": [
+    "CreatorEarnings.dc.html",
+    "SellerSetup.dc.html"
+   ]
+  },
+  {
+   "title": "Orders · Withdraw from contract (EU, UK)",
+   "file": "Withdraw.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Orders.dc.html"
+   ],
+   "reachedFrom": [
+    "Orders.dc.html"
+   ]
+  },
+  {
+   "title": "Track package",
+   "file": "TrackPackage.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Chat.dc.html",
+    "Orders.dc.html"
+   ],
+   "reachedFrom": [
+    "LockScreen.dc.html",
+    "Notifications.dc.html",
+    "Orders.dc.html"
+   ]
+  },
+  {
+   "title": "Alerts on the lock screen",
+   "file": "LockScreen.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "DropLive.dc.html",
+    "Drops.dc.html",
+    "Product.dc.html",
+    "Runway.dc.html",
+    "TrackPackage.dc.html"
+   ],
+   "reachedFrom": [
+    "AlertSettings.dc.html"
+   ]
+  },
+  {
+   "title": "Drop is live",
+   "file": "DropLive.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Drops.dc.html",
+    "Product.dc.html",
+    "Storefront.dc.html"
+   ],
+   "reachedFrom": [
+    "Drops.dc.html",
+    "LockScreen.dc.html",
+    "Notifications.dc.html"
+   ]
+  },
+  {
+   "title": "Notification settings",
+   "file": "AlertSettings.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "LockScreen.dc.html",
+    "Settings.dc.html"
+   ],
+   "reachedFrom": [
+    "AppStates.dc.html",
+    "Drops.dc.html",
+    "Settings.dc.html"
+   ]
+  },
+  {
+   "title": "Community guidelines",
+   "file": "CommunityGuidelines.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AccountStatus.dc.html",
+    "Help.dc.html",
+    "Report.dc.html"
+   ],
+   "reachedFrom": [
+    "AccountStatus.dc.html",
+    "Help.dc.html",
+    "Settings.dc.html",
+    "Terms.dc.html"
+   ]
+  },
+  {
+   "title": "Privacy policy",
+   "file": "PrivacyPolicy.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "DataExport.dc.html",
+    "DeleteAccount.dc.html",
+    "Settings.dc.html"
+   ],
+   "reachedFrom": [
+    "DataExport.dc.html",
+    "Help.dc.html",
+    "ParentApprove.dc.html",
+    "PrivacyChoices.dc.html",
+    "Settings.dc.html",
+    "Terms.dc.html"
+   ]
+  },
+  {
+   "title": "Account status",
+   "file": "AccountStatus.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Appeal.dc.html",
+    "CommunityGuidelines.dc.html",
+    "Settings.dc.html"
+   ],
+   "reachedFrom": [
+    "Appeal.dc.html",
+    "CommunityGuidelines.dc.html",
+    "Help.dc.html",
+    "Notifications.dc.html",
+    "Settings.dc.html"
+   ]
+  },
+  {
+   "title": "Appeal a decision",
+   "file": "Appeal.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AccountStatus.dc.html"
+   ],
+   "reachedFrom": [
+    "AccountStatus.dc.html"
+   ]
+  },
+  {
+   "title": "Blocked & muted",
+   "file": "BlockedAccounts.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Settings.dc.html"
+   ],
+   "reachedFrom": [
+    "ChatOptions.dc.html",
+    "Help.dc.html",
+    "LookOptions.dc.html",
+    "MessagePrivacy.dc.html",
+    "MessagePrivacyTeen.dc.html",
+    "Settings.dc.html"
+   ]
+  },
+  {
+   "title": "Follow requests & suggestions",
+   "file": "FollowRequests.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Followers.dc.html",
+    "PersonProfile.dc.html"
+   ],
+   "reachedFrom": [
+    "Followers.dc.html",
+    "Notifications.dc.html",
+    "Settings.dc.html"
+   ]
+  },
+  {
+   "title": "Look options (•••)",
+   "file": "LookOptions.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Block.dc.html",
+    "BlockedAccounts.dc.html",
+    "Look.dc.html",
+    "Main.dc.html",
+    "Profile.dc.html",
+    "Report.dc.html",
+    "Tag.dc.html"
+   ],
+   "reachedFrom": [
+    "Angles.dc.html",
+    "Look.dc.html"
+   ]
+  },
+  {
+   "title": "Start a return",
+   "file": "ReturnRequest.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Orders.dc.html"
+   ],
+   "reachedFrom": [
+    "Orders.dc.html"
+   ]
+  },
+  {
+   "title": "Seller · ship an order",
+   "file": "SellerFulfill.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "CoachSeller.dc.html",
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Coach marks · feed tour",
+   "file": "CoachFeed.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Angles.dc.html",
+    "Capture.dc.html",
+    "CoachCapture.dc.html",
+    "Comments.dc.html",
+    "Designer.dc.html",
+    "Highlights.dc.html",
+    "Look.dc.html",
+    "Main.dc.html",
+    "Product.dc.html",
+    "Profile.dc.html",
+    "Runway.dc.html",
+    "Search.dc.html"
+   ],
+   "reachedFrom": [
+    "Help.dc.html",
+    "Invites.dc.html",
+    "Waitlist.dc.html"
+   ]
+  },
+  {
+   "title": "Coach marks · camera tour",
+   "file": "CoachCapture.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Capture.dc.html",
+    "Main.dc.html"
+   ],
+   "reachedFrom": [
+    "CoachFeed.dc.html",
+    "Help.dc.html"
+   ]
+  },
+  {
+   "title": "Coach marks · seller tour",
+   "file": "CoachSeller.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AddPiece.dc.html",
+    "Help.dc.html",
+    "Inbox.dc.html",
+    "Payouts.dc.html",
+    "Product.dc.html",
+    "SellerFulfill.dc.html",
+    "Sellers.dc.html",
+    "Storefront.dc.html"
+   ],
+   "reachedFrom": [
+    "Help.dc.html",
+    "SellerSetup.dc.html"
+   ]
+  },
+  {
+   "title": "Sign-in & security",
+   "file": "SecuritySettings.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AppLock.dc.html",
+    "PasscodeSetup.dc.html",
+    "PasskeySetup.dc.html",
+    "Settings.dc.html",
+    "TwoStep.dc.html"
+   ],
+   "reachedFrom": [
+    "PasscodeSetup.dc.html",
+    "PasskeySetup.dc.html",
+    "Settings.dc.html",
+    "TwoStep.dc.html"
+   ]
+  },
+  {
+   "title": "Passkey setup · Face ID",
+   "file": "PasskeySetup.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "SecuritySettings.dc.html"
+   ],
+   "reachedFrom": [
+    "SecuritySettings.dc.html"
+   ]
+  },
+  {
+   "title": "App passcode setup",
+   "file": "PasscodeSetup.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "SecuritySettings.dc.html"
+   ],
+   "reachedFrom": [
+    "SecuritySettings.dc.html"
+   ]
+  },
+  {
+   "title": "Locked · Face ID or passcode",
+   "file": "AppLock.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Login.dc.html",
+    "Main.dc.html"
+   ],
+   "reachedFrom": [
+    "Login.dc.html",
+    "SecuritySettings.dc.html"
+   ]
+  },
+  {
+   "title": "Two-step verification",
+   "file": "TwoStep.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "SecuritySettings.dc.html"
+   ],
+   "reachedFrom": [
+    "SecuritySettings.dc.html"
+   ]
+  },
+  {
+   "title": "Creator credit",
+   "file": "CreatorEarnings.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AdultOnly.dc.html",
+    "Angles.dc.html",
+    "CashOut.dc.html",
+    "Collabs.dc.html",
+    "CreatorPayTerms.dc.html",
+    "FitScore.dc.html",
+    "Main.dc.html",
+    "PayoutTimeline.dc.html",
+    "Profile.dc.html",
+    "TaxInfo.dc.html",
+    "Wallet.dc.html"
+   ],
+   "reachedFrom": [
+    "CashOut.dc.html",
+    "Collabs.dc.html",
+    "CreatorPayTerms.dc.html",
+    "FitScore.dc.html",
+    "Notifications.dc.html",
+    "PayoutTimeline.dc.html",
+    "Profile.dc.html",
+    "Settings.dc.html",
+    "TaxInfo.dc.html",
+    "Wallet.dc.html"
+   ]
+  },
+  {
+   "title": "Wallet · payment & addresses",
+   "file": "Wallet.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "CreatorEarnings.dc.html",
+    "Settings.dc.html",
+    "WalletAddAddress.dc.html",
+    "WalletAddCard.dc.html"
+   ],
+   "reachedFrom": [
+    "Checkout.dc.html",
+    "CreatorEarnings.dc.html",
+    "ProBilling.dc.html",
+    "Settings.dc.html",
+    "WalletAddAddress.dc.html",
+    "WalletAddCard.dc.html"
+   ]
+  },
+  {
+   "title": "Seller payouts",
+   "file": "Payouts.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "CreatorCommission.dc.html",
+    "PayoutBank.dc.html",
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "CoachSeller.dc.html",
+    "PayoutBank.dc.html",
+    "Sellers.dc.html",
+    "Settings.dc.html"
+   ]
+  },
+  {
+   "title": "Money · change bank account (Stripe)",
+   "file": "PayoutBank.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Payouts.dc.html"
+   ],
+   "reachedFrom": [
+    "Payouts.dc.html"
+   ]
+  },
+  {
+   "title": "Money · add a card",
+   "file": "WalletAddCard.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Wallet.dc.html"
+   ],
+   "reachedFrom": [
+    "PaymentDeclined.dc.html",
+    "Wallet.dc.html"
+   ]
+  },
+  {
+   "title": "Money · add an address",
+   "file": "WalletAddAddress.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Wallet.dc.html"
+   ],
+   "reachedFrom": [
+    "Wallet.dc.html"
+   ]
+  },
+  {
+   "title": "Money · creator cash-out ($100 min, W-9 first)",
+   "file": "CashOut.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "CreatorEarnings.dc.html",
+    "CreatorPayTerms.dc.html",
+    "TaxInfo.dc.html"
+   ],
+   "reachedFrom": [
+    "CreatorEarnings.dc.html",
+    "TaxW8BEN.dc.html",
+    "TaxW9.dc.html"
+   ]
+  },
+  {
+   "title": "Tax · creator tax information",
+   "file": "TaxInfo.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "CreatorEarnings.dc.html",
+    "TaxW8BEN.dc.html",
+    "TaxW9.dc.html"
+   ],
+   "reachedFrom": [
+    "CashOut.dc.html",
+    "CreatorEarnings.dc.html",
+    "Settings.dc.html",
+    "TaxW8BEN.dc.html",
+    "TaxW9.dc.html"
+   ]
+  },
+  {
+   "title": "Tax · Form W-9 (US)",
+   "file": "TaxW9.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "CashOut.dc.html",
+    "TaxInfo.dc.html"
+   ],
+   "reachedFrom": [
+    "TaxInfo.dc.html"
+   ]
+  },
+  {
+   "title": "Tax · Form W-8BEN (outside US)",
+   "file": "TaxW8BEN.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "CashOut.dc.html",
+    "TaxInfo.dc.html"
+   ],
+   "reachedFrom": [
+    "TaxInfo.dc.html"
+   ]
+  },
+  {
+   "title": "Pro · free numbers + upsell",
+   "file": "ProInsights.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "ProPlans.dc.html",
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Pro · plans: Free vs Pro · $29/mo",
+   "file": "ProPlans.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "ProCheckout.dc.html",
+    "ProFounding.dc.html",
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "GoLive.dc.html",
+    "ProAnalytics.dc.html",
+    "ProBilling.dc.html",
+    "ProCheckout.dc.html",
+    "ProFeatureDrop.dc.html",
+    "ProFounding.dc.html",
+    "ProInsights.dc.html",
+    "ProPromote.dc.html",
+    "ProStorefront.dc.html",
+    "SellerSetup.dc.html",
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Pro · checkout with free trial",
+   "file": "ProCheckout.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "ProAnalytics.dc.html",
+    "ProBilling.dc.html",
+    "ProFeatureDrop.dc.html",
+    "ProPlans.dc.html",
+    "ProPromote.dc.html",
+    "ProStorefront.dc.html",
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "ProPlans.dc.html"
+   ]
+  },
+  {
+   "title": "Seller Hub fee · 20% + card fee; creator 10% when their look sold it, else POSECLIP keeps 20%",
+   "file": "CreatorCommission.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "AddPiece.dc.html",
+    "FitReport.dc.html",
+    "Payouts.dc.html",
+    "SellerSetup.dc.html",
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Pro · plan & billing, pause before cancel",
+   "file": "ProBilling.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "ProPaymentFailed.dc.html",
+    "ProPlans.dc.html",
+    "Settings.dc.html",
+    "Wallet.dc.html"
+   ],
+   "reachedFrom": [
+    "ProCheckout.dc.html",
+    "ProPaymentFailed.dc.html",
+    "Settings.dc.html"
+   ]
+  },
+  {
+   "title": "Pro · founding brand offer",
+   "file": "ProFounding.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "ProAnalytics.dc.html",
+    "ProPlans.dc.html"
+   ],
+   "reachedFrom": [
+    "ProPlans.dc.html"
+   ]
+  },
+  {
+   "title": "Pro · which looks and angles sell",
+   "file": "ProAnalytics.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Angles.dc.html",
+    "ProPlans.dc.html",
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "ProCheckout.dc.html",
+    "ProFounding.dc.html",
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Pro · magazine storefront (gated)",
+   "file": "ProStorefront.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "ProPlans.dc.html",
+    "Sellers.dc.html",
+    "Storefront.dc.html"
+   ],
+   "reachedFrom": [
+    "ProCheckout.dc.html",
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Pro · featured drop (gated)",
+   "file": "ProFeatureDrop.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "ProPlans.dc.html",
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "ProCheckout.dc.html",
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Pro · promoted looks (gated)",
+   "file": "ProPromote.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "ProPlans.dc.html",
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "LiveSummary.dc.html",
+    "ProCheckout.dc.html",
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Pro · Size-Run demand by size (Seller Hub Pro, $29/mo)",
+   "file": "ProSizeRun.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "MadeToDemand.dc.html",
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Later · shopper Insider tier",
+   "file": "Insider.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Settings.dc.html"
+   ],
+   "reachedFrom": [
+    "Settings.dc.html"
+   ]
+  },
+  {
+   "title": "Pro · payment failed, retries and 7-day grace",
+   "file": "ProPaymentFailed.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "ProBilling.dc.html"
+   ],
+   "reachedFrom": [
+    "ProBilling.dc.html"
+   ]
+  },
+  {
+   "title": "Live · watch and shop",
+   "file": "LiveNow.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Checkout.dc.html",
+    "Designer.dc.html",
+    "Main.dc.html",
+    "Report.dc.html"
+   ],
+   "reachedFrom": [
+    "Designer.dc.html",
+    "Drops.dc.html",
+    "Main.dc.html"
+   ]
+  },
+  {
+   "title": "Go live · seller setup",
+   "file": "GoLive.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "LiveHost.dc.html",
+    "ProPlans.dc.html",
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "LiveSummary.dc.html",
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Live · host console",
+   "file": "LiveHost.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "LiveSummary.dc.html"
+   ],
+   "reachedFrom": [
+    "GoLive.dc.html"
+   ]
+  },
+  {
+   "title": "Live summary & replay",
+   "file": "LiveSummary.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "GoLive.dc.html",
+    "ProPromote.dc.html",
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "LiveHost.dc.html",
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Collabs · paid briefs and gifts (creator)",
+   "file": "Collabs.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "CreatorEarnings.dc.html",
+    "CreatorPayTerms.dc.html"
+   ],
+   "reachedFrom": [
+    "CreatorEarnings.dc.html"
+   ]
+  },
+  {
+   "title": "Post a collab (brand)",
+   "file": "BrandCollabs.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AngleProofBrief.dc.html",
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "AngleProofBrief.dc.html",
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "How you get paid · all creator money terms",
+   "file": "CreatorPayTerms.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "CreatorEarnings.dc.html",
+    "Terms.dc.html"
+   ],
+   "reachedFrom": [
+    "CashOut.dc.html",
+    "Collabs.dc.html",
+    "CreatorEarnings.dc.html"
+   ]
+  },
+  {
+   "title": "Import from Shopify",
+   "file": "ShopifyImport.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "SellerSetup.dc.html"
+   ],
+   "reachedFrom": [
+    "SellerSetup.dc.html",
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Angle Proof · guided four-shot camera",
+   "file": "AngleProof.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AngleProofInfo.dc.html",
+    "AngleProofReview.dc.html",
+    "Capture.dc.html"
+   ],
+   "reachedFrom": [
+    "AngleProofInfo.dc.html",
+    "AngleProofReview.dc.html",
+    "Capture.dc.html"
+   ]
+  },
+  {
+   "title": "Angle Proof · review and badge",
+   "file": "AngleProofReview.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AngleProof.dc.html",
+    "Compare.dc.html"
+   ],
+   "reachedFrom": [
+    "AngleProof.dc.html"
+   ]
+  },
+  {
+   "title": "Angle Proof · how it works",
+   "file": "AngleProofInfo.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AngleProof.dc.html",
+    "AngleProofBrief.dc.html"
+   ],
+   "reachedFrom": [
+    "AngleProof.dc.html"
+   ]
+  },
+  {
+   "title": "Angle Proof brief (brand pays)",
+   "file": "AngleProofBrief.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "BrandCollabs.dc.html"
+   ],
+   "reachedFrom": [
+    "AngleProofInfo.dc.html",
+    "BrandCollabs.dc.html"
+   ]
+  },
+  {
+   "title": "Compare two Angle Proof looks",
+   "file": "Compare.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Product.dc.html"
+   ],
+   "reachedFrom": [
+    "AngleProofReview.dc.html",
+    "Product.dc.html"
+   ]
+  },
+  {
+   "title": "Fit Twins · your fit, once",
+   "file": "FitProfile.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "FitTwins.dc.html",
+    "Settings.dc.html"
+   ],
+   "reachedFrom": [
+    "BuiltLikeMe.dc.html",
+    "FitTwins.dc.html",
+    "Settings.dc.html"
+   ]
+  },
+  {
+   "title": "Fit Twins · feed",
+   "file": "FitTwins.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "FitProfile.dc.html",
+    "NewMessage.dc.html",
+    "Product.dc.html"
+   ],
+   "reachedFrom": [
+    "FitProfile.dc.html",
+    "Product.dc.html"
+   ]
+  },
+  {
+   "title": "Fit Score · return rate sets the split",
+   "file": "FitScore.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "CreatorEarnings.dc.html"
+   ],
+   "reachedFrom": [
+    "CreatorEarnings.dc.html"
+   ]
+  },
+  {
+   "title": "Made to Demand · pre-order",
+   "file": "MadeToDemand.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Drops.dc.html",
+    "NewMessage.dc.html"
+   ],
+   "reachedFrom": [
+    "Drops.dc.html",
+    "ProSizeRun.dc.html"
+   ]
+  },
+  {
+   "title": "Made to Demand · designer setup",
+   "file": "DemandStudio.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Wearing it to… · occasion, city, weather",
+   "file": "Occasion.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Highlights.dc.html",
+    "Look.dc.html",
+    "Search.dc.html"
+   ],
+   "reachedFrom": [
+    "Search.dc.html"
+   ]
+  },
+  {
+   "title": "Resell · original clips go with it",
+   "file": "Resell.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Orders.dc.html"
+   ],
+   "reachedFrom": [
+    "Orders.dc.html"
+   ]
+  },
+  {
+   "title": "Create 3b · How it fits (height, size worn, fit)",
+   "file": "FitTags.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "AddSound.dc.html",
+    "Tag.dc.html"
+   ],
+   "reachedFrom": [
+    "AddSound.dc.html",
+    "Tag.dc.html"
+   ]
+  },
+  {
+   "title": "Search · People built like me",
+   "file": "BuiltLikeMe.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "FitProfile.dc.html",
+    "Product.dc.html",
+    "Search.dc.html"
+   ],
+   "reachedFrom": [
+    "Product.dc.html",
+    "Search.dc.html"
+   ]
+  },
+  {
+   "title": "Seller · Fit report",
+   "file": "FitReport.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "CreatorCommission.dc.html",
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Creator · paid per order",
+   "file": "PayoutTimeline.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "CreatorEarnings.dc.html"
+   ],
+   "reachedFrom": [
+    "CreatorEarnings.dc.html"
+   ]
+  },
+  {
+   "title": "Seller · Small labels, featured drops, Runway Week",
+   "file": "IndieLabels.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Runway Week · independent labels",
+   "file": "RunwayWeek.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Drops.dc.html",
+    "NewMessage.dc.html"
+   ],
+   "reachedFrom": [
+    "Drops.dc.html"
+   ]
+  },
+  {
+   "title": "Create 3c · Add a sound · licensed library only",
+   "file": "AddSound.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "FitTags.dc.html",
+    "Posting.dc.html"
+   ],
+   "reachedFrom": [
+    "FitTags.dc.html",
+    "Posting.dc.html",
+    "VideoEdit.dc.html"
+   ]
+  },
+  {
+   "title": "iPhone Duo · outer · Feed",
+   "file": "DuoMainOuter.dc.html",
+   "kind": "iphone-duo",
+   "goesTo": [],
+   "reachedFrom": []
+  },
+  {
+   "title": "iPhone Duo · inner · Feed",
+   "file": "DuoMainInner.dc.html",
+   "kind": "iphone-duo",
+   "goesTo": [
+    "Capture.dc.html",
+    "DuoHighlightsInner.dc.html",
+    "DuoProfileInner.dc.html",
+    "DuoRunwayInner.dc.html"
+   ],
+   "reachedFrom": [
+    "DuoHighlightsInner.dc.html",
+    "DuoProfileInner.dc.html",
+    "DuoRunwayInner.dc.html"
+   ]
+  },
+  {
+   "title": "iPhone Duo · outer · Runway",
+   "file": "DuoRunwayOuter.dc.html",
+   "kind": "iphone-duo",
+   "goesTo": [],
+   "reachedFrom": []
+  },
+  {
+   "title": "iPhone Duo · inner · Runway",
+   "file": "DuoRunwayInner.dc.html",
+   "kind": "iphone-duo",
+   "goesTo": [
+    "Capture.dc.html",
+    "DuoHighlightsInner.dc.html",
+    "DuoMainInner.dc.html",
+    "DuoProfileInner.dc.html"
+   ],
+   "reachedFrom": [
+    "DuoHighlightsInner.dc.html",
+    "DuoMainInner.dc.html",
+    "DuoProfileInner.dc.html"
+   ]
+  },
+  {
+   "title": "iPhone Duo · outer · Editorial",
+   "file": "DuoHighlightsOuter.dc.html",
+   "kind": "iphone-duo",
+   "goesTo": [],
+   "reachedFrom": []
+  },
+  {
+   "title": "iPhone Duo · inner · Editorial",
+   "file": "DuoHighlightsInner.dc.html",
+   "kind": "iphone-duo",
+   "goesTo": [
+    "Capture.dc.html",
+    "DuoMainInner.dc.html",
+    "DuoProfileInner.dc.html",
+    "DuoRunwayInner.dc.html"
+   ],
+   "reachedFrom": [
+    "DuoMainInner.dc.html",
+    "DuoProfileInner.dc.html",
+    "DuoRunwayInner.dc.html"
+   ]
+  },
+  {
+   "title": "iPhone Duo · outer · Me",
+   "file": "DuoProfileOuter.dc.html",
+   "kind": "iphone-duo",
+   "goesTo": [],
+   "reachedFrom": []
+  },
+  {
+   "title": "iPhone Duo · inner · Me",
+   "file": "DuoProfileInner.dc.html",
+   "kind": "iphone-duo",
+   "goesTo": [
+    "Capture.dc.html",
+    "DuoHighlightsInner.dc.html",
+    "DuoMainInner.dc.html",
+    "DuoRunwayInner.dc.html"
+   ],
+   "reachedFrom": [
+    "DuoHighlightsInner.dc.html",
+    "DuoMainInner.dc.html",
+    "DuoRunwayInner.dc.html"
+   ]
+  },
+  {
+   "title": "4K display · Feed",
+   "file": "TVMain.dc.html",
+   "kind": "tv-4k",
+   "goesTo": [
+    "Capture.dc.html",
+    "TVHighlights.dc.html",
+    "TVProfile.dc.html",
+    "TVRunway.dc.html"
+   ],
+   "reachedFrom": [
+    "TVHighlights.dc.html",
+    "TVProfile.dc.html",
+    "TVRunway.dc.html"
+   ]
+  },
+  {
+   "title": "4K display · Runway",
+   "file": "TVRunway.dc.html",
+   "kind": "tv-4k",
+   "goesTo": [
+    "Capture.dc.html",
+    "TVHighlights.dc.html",
+    "TVMain.dc.html",
+    "TVProfile.dc.html"
+   ],
+   "reachedFrom": [
+    "TVHighlights.dc.html",
+    "TVMain.dc.html",
+    "TVProfile.dc.html"
+   ]
+  },
+  {
+   "title": "4K display · Editorial",
+   "file": "TVHighlights.dc.html",
+   "kind": "tv-4k",
+   "goesTo": [
+    "Capture.dc.html",
+    "TVMain.dc.html",
+    "TVProfile.dc.html",
+    "TVRunway.dc.html"
+   ],
+   "reachedFrom": [
+    "TVMain.dc.html",
+    "TVProfile.dc.html",
+    "TVRunway.dc.html"
+   ]
+  },
+  {
+   "title": "4K display · Me",
+   "file": "TVProfile.dc.html",
+   "kind": "tv-4k",
+   "goesTo": [
+    "Capture.dc.html",
+    "TVHighlights.dc.html",
+    "TVMain.dc.html",
+    "TVRunway.dc.html"
+   ],
+   "reachedFrom": [
+    "TVHighlights.dc.html",
+    "TVMain.dc.html",
+    "TVRunway.dc.html"
+   ]
+  },
+  {
+   "title": "Brand · sponsored pose or listing, matched to shopper filters, per click",
+   "file": "SponsorPose.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Brand · Fit Casting, PoseClip takes 25%",
+   "file": "FitCasting.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Brand · Fit Lab sample panel",
+   "file": "FitLab.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "Sellers.dc.html"
+   ]
+  },
+  {
+   "title": "Brand site · Sign in with PoseClip Fit",
+   "file": "FitPassport.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "Sellers.dc.html",
+    "Settings.dc.html"
+   ]
+  },
+  {
+   "title": "Fit-verified badge and 25% tier",
+   "file": "FitVerified.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Product.dc.html"
+   ],
+   "reachedFrom": [
+    "Product.dc.html"
+   ]
+  },
+  {
+   "title": "Brand-funded welcome offer · brand pays per claim",
+   "file": "WelcomeOffer.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Notifications.dc.html"
+   ],
+   "reachedFrom": [
+    "Notifications.dc.html"
+   ]
+  },
+  {
+   "title": "In-feed shoppable clip · free accounts only",
+   "file": "FeedAd.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "PrivacyChoices.dc.html",
+    "Product.dc.html"
+   ],
+   "reachedFrom": [
+    "Highlights.dc.html"
+   ]
+  },
+  {
+   "title": "Featured drops and Runway Week · flat fees",
+   "file": "Placements.dc.html",
+   "kind": "iphone",
+   "goesTo": [
+    "Sellers.dc.html"
+   ],
+   "reachedFrom": [
+    "Sellers.dc.html"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>POSECLIP · The Shoot</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;display=swap">
+<style>.hit{position:relative}.hit::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}[role="tab"],[role="radio"]{position:relative}[role="tab"]::after,[role="radio"]::after{content:"";position:absolute;left:0;right:0;top:50%;height:max(100%,44px);transform:translateY(-50%)}
+body{margin:0}
+a{color:#FFFFFF;text-decoration:none}
+button{font-family:inherit}
+
+:root{--snappy:linear(0, 0.022, 0.078, 0.154, 0.24, 0.331, 0.42, 0.505, 0.583, 0.654, 0.716, 0.77, 0.817, 0.856, 0.888, 0.915, 0.937, 0.954, 0.968, 0.979, 0.987, 0.993, 0.997, 1.001, 1.003, 1.004, 1.005, 1.005, 1.004, 1.003, 1.002, 1);--smooth:linear(0, 0.024, 0.082, 0.159, 0.245, 0.331, 0.415, 0.493, 0.564, 0.628, 0.684, 0.733, 0.775, 0.812, 0.843, 0.869, 0.891, 0.91, 0.926, 0.939, 0.949, 0.958, 0.966, 0.972, 0.977, 0.981, 0.985, 0.988, 0.99, 0.993, 0.996, 1);--bouncy:linear(0, 0.032, 0.111, 0.219, 0.341, 0.465, 0.582, 0.689, 0.782, 0.859, 0.922, 0.97, 1.005, 1.029, 1.044, 1.052, 1.054, 1.053, 1.048, 1.043, 1.036, 1.029, 1.023, 1.017, 1.012, 1.008, 1.004, 1.002, 1, 0.998, 0.998, 0.997, 0.997, 0.998, 1)}
+@keyframes iosRise{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+@keyframes iosSheet{from{translate:0 100%}to{translate:0 0}}@keyframes iosFade{from{opacity:0}to{opacity:1}}
+.ios-in>*{animation:iosRise 610ms var(--smooth) 40ms both}.ios-in>*:nth-child(2){animation-delay:85ms}.ios-in>*:nth-child(3){animation-delay:130ms}.ios-in>*:nth-child(4){animation-delay:175ms}.ios-in>*:nth-child(5){animation-delay:220ms}.ios-in>*:nth-child(6){animation-delay:265ms}.ios-in>*:nth-child(7){animation-delay:310ms}.ios-in>*:nth-child(8){animation-delay:355ms}.ios-in>*:nth-child(9){animation-delay:400ms}.ios-in>*:nth-child(n+10){animation-delay:400ms}
+.ios-sheet{animation:iosSheet 610ms var(--smooth) both}.ios-scrim{animation:iosFade 380ms ease-out both}
+a,button,[role=button]{transition:scale 380ms var(--snappy),opacity 200ms,background-color 250ms,color 250ms;-webkit-tap-highlight-color:transparent}
+a:not(.ios-scrim):active,button:active{scale:.97}.ios-tab:active{scale:.9}
+[role=switch],[role=radio],[role=tab],[aria-pressed]{transition:background-color 250ms,color 250ms,border-color 250ms,scale 380ms var(--snappy)}[role=switch]>span{transition:transform 380ms var(--bouncy),translate 380ms var(--bouncy),left 380ms var(--bouncy),margin 380ms var(--bouncy)}
+*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+@media (prefers-reduced-motion: reduce){.ios-in>*,.ios-sheet,.ios-scrim{animation:none}a,button{transition:none}}
+/*GLOBALHIT*/:where(a[href],button):not([style*="position"]):not(:has([style*="position: absolute"])){position:relative}:where(a[href],button):is([style*="position"],:not(:has([style*="position: absolute"])))::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+</style>
+</helmet>
+<div style="width: var(--dw, 390px); height: var(--dh, 844px); box-sizing: border-box; background: #111111; color: #FFFFFF; font-family: Jost, system-ui, sans-serif; display: flex; flex-direction: column; overflow: hidden">
+  <header style="display: flex; align-items: center; justify-content: space-between; padding: 59px 8px 6px">
+    <a href="Main.dc.html" aria-label="Close" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.4" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></a>
+    <span style="font-size: 11px; letter-spacing: 3px; text-transform: uppercase">Look 08 · Shoot</span>
+    <button type="button" aria-label="Flip camera" onClick="{{flipCam}}" aria-pressed="{{camFront}}" style="width: 44px; height: 44px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.4" aria-hidden="true"><path d="M4 9a8 8 0 0114-3l2 2"></path><path d="M20 4v4h-4"></path><path d="M20 15a8 8 0 01-14 3l-2-2"></path><path d="M4 20v-4h4"></path></svg></button>
+  </header>
+
+  <div style="position: relative; margin: 4px 10px 0; height: 540px; border-radius: 18px; background: #CBCBC7; overflow: hidden">
+    <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 17%; background: #2B2A28"></div>
+    <div style="{{figBox}}"><svg viewBox="0 0 200 480" aria-hidden="true" style="height: 100%; transition: transform 610ms var(--smooth); {{turn}}"><path d="M62 240 L100 240 L94 452 L62 452 Z M100 240 L138 240 L138 452 L106 452 Z" fill="#E4DDCD"></path><path d="M58 452 h38 v8 h-40 Z M104 452 h38 v8 h-38 Z" fill="#161616"></path><rect x="93" y="48" width="14" height="20" fill="#5A3B2B"></rect><path d="M66 76 Q100 64 134 76 L144 252 L56 252 Z" fill="#E4DDCD"></path><path d="M84 58 Q100 52 116 58 L118 92 L82 92 Z" fill="#F6F4EE"></path><path d="M66 78 L52 232 L64 236 L80 120 Z M134 78 L148 232 L136 236 L120 120 Z" fill="#E4DDCD"></path><circle cx="100" cy="32" r="22" fill="#5A3B2B"></circle></svg></div>
+    <div aria-hidden="true" style="{{trackBox}}">
+      <span style="position: absolute; left: 0; top: 0; border-left-width: 2px; border-top-width: 2px; width: 22px; height: 22px; border-color: {{trackColor}}; border-style: solid; border-width: 0"></span><span style="position: absolute; right: 0; top: 0; border-right-width: 2px; border-top-width: 2px; width: 22px; height: 22px; border-color: {{trackColor}}; border-style: solid; border-width: 0"></span><span style="position: absolute; left: 0; bottom: 0; border-left-width: 2px; border-bottom-width: 2px; width: 22px; height: 22px; border-color: {{trackColor}}; border-style: solid; border-width: 0"></span><span style="position: absolute; right: 0; bottom: 0; border-right-width: 2px; border-bottom-width: 2px; width: 22px; height: 22px; border-color: {{trackColor}}; border-style: solid; border-width: 0"></span>
+    </div>
+    <div style="position: absolute; top: 14px; left: 14px; right: 14px; display: flex; justify-content: space-between; align-items: center; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #1A1A1A">
+      <span>{{counter}} · Auto</span>
+      <span style="height: 24px; padding: 0 10px; border-radius: 12px; display: flex; align-items: center; gap: 6px; background: {{seenBg}}; color: {{seenFg}}"><span style="width: 7px; height: 7px; border-radius: 50%; background: {{seenDot}}"></span>{{seen}}</span>
+    </div>
+    <sc-if value="{{recording}}" hint-placeholder-val="{{ false }}">
+      <span style="position: absolute; top: 46px; left: 14px; height: 22px; padding: 0 8px; border-radius: 11px; background: #8E2A22; color: #FFFFFF; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; display: flex; align-items: center">● Rec {{secs}}</span>
+    </sc-if>
+    <div aria-live="polite" style="position: absolute; left: 16px; right: 110px; bottom: 16px; display: flex; flex-direction: column; gap: 2px; color: #FFFFFF">
+      <span style="font-size: 30px; font-weight: 300; letter-spacing: .5px">{{angle}}</span>
+      <span style="font-size: 13px; color: #E6E6E3">{{line}}</span>
+    </div>
+    <svg aria-hidden="true" width="80" height="80" viewBox="0 0 80 80" style="position: absolute; right: 14px; bottom: 14px">
+      <circle cx="40" cy="40" r="34" stroke="rgba(255,255,255,.35)" stroke-width="4" fill="none"></circle>
+      <circle cx="40" cy="40" r="34" stroke="{{ringColor}}" stroke-width="4" fill="none" stroke-linecap="round" stroke-dasharray="{{ringDash}}" transform="rotate(-90 40 40)"></circle>
+      <text x="40" y="45" text-anchor="middle" font-size="13" fill="#FFFFFF" font-family="Jost, sans-serif">{{ringText}}</text>
+    </svg>
+  </div>
+
+  <ol aria-label="Shot list" style="list-style: none; margin: 14px 10px 0; padding: 0; display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 5px">
+    <sc-for list="{{shots}}" as="a" hint-placeholder-count="6">
+      <li style="display: flex; flex-direction: column; gap: 6px">
+        <span style="{{a.bar}}"></span>
+        <span style="{{a.text}}">{{a.label}}</span>
+      </li>
+    </sc-for>
+  </ol>
+
+  <div role="radiogroup" aria-label="Capture mode" style="display: flex; justify-content: center; gap: 26px; margin-top: 10px">
+    <sc-for list="{{modes}}" as="m" hint-placeholder-count="3">
+      <button role="radio" aria-checked="{{m.on}}" onClick="{{m.pick}}" style="{{m.style}}">{{m.label}}</button>
+    </sc-for>
+  </div><a href="AngleProof.dc.html" style="align-self: center; margin-top: 2px; height: 44px; padding: 0 16px; border-radius: 22px; border: 1px solid #5A5A55; color: #FFFFFF; display: flex; align-items: center; gap: 6px; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase"><span style="color: #E8957A">✓</span> Angle Proof · 4 set shots</a>
+
+  <div style="flex: 1; display: flex; align-items: center; justify-content: space-between; padding: 0 28px 34px">
+    <button onClick="{{toggleVoice}}" aria-pressed="{{voiceOn}}" style="min-width: 64px; height: 44px; border-radius: 22px; border: 1px solid #5A5A55; background: transparent; color: #FFFFFF; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; cursor: pointer">{{voiceLabel}}</button>
+    <sc-if value="{{notDone}}" hint-placeholder-val="{{ true }}">
+      <button onClick="{{shutter}}" aria-label="Record this angle now" style="width: 74px; height: 74px; border-radius: 50%; border: 2px solid #FFFFFF; background: transparent; display: flex; align-items: center; justify-content: center; box-sizing: border-box; cursor: pointer; padding: 0">
+        <span style="{{shutterInner}}"></span>
+      </button>
+    </sc-if>
+    <sc-if value="{{done}}" hint-placeholder-val="{{ false }}">
+      <a href="Clips.dc.html" style="width: 74px; height: 74px; border-radius: 50%; background: #FFFFFF; color: #1A1A1A; display: flex; align-items: center; justify-content: center; font-size: 11px; letter-spacing: 2px; text-transform: uppercase">Next</a>
+    </sc-if>
+    <button onClick="{{skip}}" style="min-width: 64px; height: 44px; border-radius: 22px; border: 1px solid #5A5A55; background: transparent; color: #FFFFFF; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; cursor: pointer">Skip</button>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+const ORDER = ['Front', 'Walk', 'Sit', '3/4', 'Back', 'Detail'];
+const PROMPT = { Front: 'Face the camera, arms relaxed', Walk: 'Walk toward the camera', Sit: 'Take a seat, lean back', '3/4': 'Turn halfway, look over your shoulder', Back: 'Turn your back to the camera', Detail: 'Bring the phone close to one piece' };
+const HINT = { Front: 'Step back a little', Walk: 'Start walking when ready', Sit: 'Find a seat in the frame', '3/4': 'A little further round', Back: 'Keep turning', Detail: 'Closer to the piece' };
+const TURN = { Front: '', Walk: 'transform-origin: 50% 90%; transform: translateX(-5%) rotate(-3deg) scale(1.06)', Sit: 'transform-origin: 50% 100%; transform: scaleY(.88)', '3/4': 'transform-origin: 50% 90%; transform: scaleX(0.72)', Back: 'transform-origin: 50% 90%; transform: scaleX(-1)', Detail: 'transform-origin: 50% 16%; transform: scale(2.4)' };
+// one cycle per angle: aim 1.4s → hold 0.8s → record 2.5s (ticks of 100ms)
+const AIM = 14, HOLD = 8, REC = 25, STEP = AIM + HOLD + REC;
+const C = 2 * Math.PI * 34;
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { t: 0, mode: 'Auto', voice: true, skipped: [] }; }
+  componentDidMount() { this.timer = setInterval(() => { if (this.state.mode === 'Auto') this.setState({ t: Math.min(this.state.t + 1, STEP * 6) }); }, 100); }
+  componentWillUnmount() { clearInterval(this.timer); }
+  _up() {
+    const s = this.state;
+    const i = Math.min(5, Math.floor(s.t / STEP)), k = s.t - i * STEP, done = s.t >= STEP * 6;
+    const a = ORDER[i];
+    const phase = done ? 'done' : k < AIM ? 'aim' : k < AIM + HOLD ? 'hold' : 'record';
+    const p = phase === 'hold' ? (k - AIM) / HOLD : phase === 'record' ? (k - AIM - HOLD) / REC : phase === 'done' ? 1 : 0;
+    const seenAngle = phase === 'aim' ? (k < AIM / 2 ? null : a) : a;
+    const shots = ORDER.map((label, j) => {
+      const st = j < i || done ? 'done' : j === i ? 'now' : 'next';
+      return { label, bar: 'display: block; height: 2px; background: ' + (st === 'done' ? '#FFFFFF' : st === 'now' ? '#8E2A22' : '#3E3E3A'),
+        text: 'font-size: 11px; letter-spacing: 1px; text-transform: uppercase; color: ' + (st === 'next' ? '#9A9A94' : '#FFFFFF') + (st === 'now' ? '; font-weight: 600' : '') };
+    });
+    const btn = 'height: 40px; padding: 0 2px; border: 0; background: transparent; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; ';
+    const modes = ['Auto', 'Manual', '360° Clip'].map((label) => ({ label, on: String(s.mode === label), pick: () => this.setState(label === 'Auto' && done ? { mode: label, t: 0 } : { mode: label }),
+      style: btn + (s.mode === label ? 'color: #FFFFFF; border-bottom: 1px solid #FFFFFF' : 'color: #9A9A94; border-bottom: 1px solid transparent') }));
+    const close = a === 'Detail' && phase !== 'aim';
+    const tracking = !!seenAngle && !done;
+    return {
+      counter: (done ? 6 : i + 1) + ' / 6', angle: done ? 'All six' : a,
+      line: done ? 'Every angle captured. Tap Next to review.' : phase === 'aim' ? (k < AIM / 2 ? HINT[a] : PROMPT[a]) : phase === 'hold' ? 'Hold it\u2026' : 'Recording ' + a,
+      seen: done ? 'Done' : seenAngle ? 'Seeing ' + seenAngle : 'Looking for you',
+      seenBg: seenAngle ? '#1A1A1A' : 'rgba(255,255,255,.8)', seenFg: seenAngle ? '#FFFFFF' : '#1A1A1A', seenDot: seenAngle ? '#E8957A' : '#9A9A94',
+      recording: phase === 'record', secs: (p * 2.5).toFixed(1) + 's',
+      ringColor: phase === 'record' ? '#8E2A22' : '#FFFFFF', ringDash: (C * p).toFixed(1) + ' ' + C.toFixed(1),
+      ringText: phase === 'hold' ? 'Hold' : phase === 'record' ? Math.ceil(2.5 - p * 2.5) + 's' : phase === 'done' ? '\u2713' : 'Auto',
+      turn: done ? '' : TURN[a],
+      figBox: 'position: absolute; inset: 9% 0 5% 0; display: flex; justify-content: center; align-items: flex-end',
+      trackBox: 'position: absolute; transition: all 380ms var(--snappy); ' + (close ? 'left: 8%; right: 8%; top: 4%; bottom: 40%' : 'left: 30%; right: 30%; top: 7%; bottom: 4%') + '; opacity: ' + (tracking ? 1 : 0),
+      trackColor: phase === 'record' ? '#8E2A22' : '#FFFFFF',
+      shots, modes,
+      voiceOn: String(s.voice), voiceLabel: s.voice ? 'Voice on' : 'Voice off', toggleVoice: () => this.setState({ voice: !s.voice }),
+      done, notDone: !done,
+      shutterInner: 'width: 60px; height: 60px; border-radius: ' + (phase === 'record' ? '10px; transform: scale(.55)' : '50%') + '; background: ' + (phase === 'record' ? '#8E2A22' : '#FFFFFF') + '; display: block; transition: all 380ms var(--snappy)',
+      shutter: () => this.setState({ t: i * STEP + AIM + HOLD }),
+      skip: () => this.setState({ t: Math.min((i + 1) * STEP, STEP * 6) })
+    };
+  }
+  renderVals() {
+    const st = this.state || {};
+    return Object.assign({}, this._up(), { flipCam: () => this.setState({ front: !st.front }), camFront: st.front ? 'true' : 'false' });
+  }
+}
+</script>
+</body>
+</html>

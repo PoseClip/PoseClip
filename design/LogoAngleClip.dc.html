@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>POSECLIP · Angle-Clip animated mark</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+button{font-family:inherit}
+/*GLOBALHIT*/:where(a[href],button):not([style*="position"]):not(:has([style*="position: absolute"])){position:relative}:where(a[href],button):is([style*="position"],:not(:has([style*="position: absolute"])))::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+</style>
+</helmet>
+<div style="width: 1200px; height: 760px; box-sizing: border-box; background: #FFFFFF; color: #1A1A1A; font-family: Jost, system-ui, sans-serif; display: grid; grid-template-columns: 1.1fr 1fr; grid-template-rows: 1fr 230px">
+
+  <div style="position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 26px; background: #F2F2EF">
+    <span style="position: absolute; top: 24px; left: 28px; font-size: 10px; letter-spacing: 2.4px; text-transform: uppercase; color: #5F5F5B">Angle-Clip · one line, one motion</span>
+    <svg width="340" height="340" viewBox="0 0 96 96" role="img" aria-label="Angle-Clip mark, the angle opening and closing with the clip">
+      <path d="{{big.d}}" fill="none" stroke="#1A1A1A" stroke-width="{{w}}" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="{{big.arc}}" fill="none" stroke="{{arcColor}}" stroke-width="{{arcW}}" stroke-linecap="round"/>
+    </svg>
+    <div style="display: flex; align-items: center; gap: 16px">
+      <button onClick="{{toggle}}" aria-label="{{playLabel}}" style="width: 44px; height: 44px; border-radius: 50%; border: 1px solid #1A1A1A; background: #FFFFFF; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="14" height="14" viewBox="0 0 24 24" fill="#1A1A1A" aria-hidden="true"><path d="{{playIcon}}"/></svg></button>
+      <span style="font-size: 13px; color: #3A3A37; min-width: 150px">Angle {{deg}}° · {{phase}}</span>
+    </div>
+  </div>
+
+  <div style="display: grid; grid-template-rows: 1fr 1fr">
+    <div style="position: relative; display: flex; align-items: center; justify-content: center; gap: 20px; border-bottom: 1px solid #E6E6E3">
+      <span style="position: absolute; top: 24px; left: 24px; font-size: 10px; letter-spacing: 2.4px; text-transform: uppercase; color: #5F5F5B">Lockup</span>
+      <svg width="60" height="60" viewBox="0 0 96 96" aria-hidden="true"><path d="{{rest.d}}" fill="none" stroke="#1A1A1A" stroke-width="{{w}}" stroke-linecap="round" stroke-linejoin="round"/><path d="{{rest.arc}}" fill="none" stroke="{{arcColor}}" stroke-width="{{arcW}}" stroke-linecap="round"/></svg>
+      <span style="font-size: 38px; font-weight: 500; letter-spacing: 8px">POSECLIP</span>
+    </div>
+    <div style="position: relative; display: flex; align-items: center; justify-content: center; gap: 22px">
+      <span style="position: absolute; top: 24px; left: 24px; font-size: 10px; letter-spacing: 2.4px; text-transform: uppercase; color: #5F5F5B">App icon · live</span>
+      <span style="width: 120px; height: 120px; border-radius: 27px; background: #1A1A1A; display: flex; align-items: center; justify-content: center"><svg width="84" height="84" viewBox="0 0 96 96" role="img" aria-label="App icon, animated"><path d="{{big.d}}" fill="none" stroke="#FFFFFF" stroke-width="{{w}}" stroke-linecap="round" stroke-linejoin="round"/><path d="{{big.arc}}" fill="none" stroke="#C9726A" stroke-width="{{arcW}}" stroke-linecap="round"/></svg></span>
+      <span style="width: 120px; height: 120px; border-radius: 27px; background: #FFFFFF; box-shadow: inset 0 0 0 1px #D0D0CC; display: flex; align-items: center; justify-content: center"><svg width="84" height="84" viewBox="0 0 96 96" role="img" aria-label="App icon, light, at rest"><path d="{{rest.d}}" fill="none" stroke="#1A1A1A" stroke-width="{{w}}" stroke-linecap="round" stroke-linejoin="round"/><path d="{{rest.arc}}" fill="none" stroke="{{arcColor}}" stroke-width="{{arcW}}" stroke-linecap="round"/></svg></span>
+      <span style="width: 32px; height: 32px; border-radius: 7px; background: #1A1A1A; display: flex; align-items: center; justify-content: center"><svg width="26" height="26" viewBox="0 0 96 96" role="img" aria-label="Favicon"><path d="{{rest.d}}" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    </div>
+  </div>
+
+  <div style="grid-column: span 2; border-top: 1px solid #1A1A1A; display: grid; grid-template-columns: 200px repeat(5, minmax(0, 1fr))">
+    <div style="padding: 22px 24px; display: flex; flex-direction: column; gap: 8px; border-right: 1px solid #E6E6E3">
+      <span style="font-size: 10px; letter-spacing: 2.4px; text-transform: uppercase; color: #5F5F5B">The motion</span>
+      <span style="font-size: 13px; line-height: 1.5; color: #3A3A37">The arm swings 36°–64°. The clip loop rides the tip and the arc measures the opening, all in step.</span>
+    </div>
+    <sc-for list="{{frames}}" as="f" hint-placeholder-count="5">
+      <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 8px; border-right: 1px solid #E6E6E3">
+        <svg width="110" height="110" viewBox="0 0 96 96" aria-hidden="true"><path d="{{f.d}}" fill="none" stroke="#1A1A1A" stroke-width="{{w}}" stroke-linecap="round" stroke-linejoin="round"/><path d="{{f.arc}}" fill="none" stroke="{{arcColor}}" stroke-width="{{arcW}}" stroke-linecap="round"/></svg>
+        <span style="font-size: 11px; letter-spacing: 1.6px; text-transform: uppercase; color: #5F5F5B">{{f.label}}</span>
+      </div>
+    </sc-for>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"weight":{"editor":"range","min":6,"max":11,"step":1,"default":8,"section":"Mark"},"arcColor":{"editor":"color","default":"#8E2A22","options":["#8E2A22","#1A1A1A","#5F5F5B"],"section":"Mark"},"speed":{"editor":"range","min":0.5,"max":2,"step":0.1,"default":1,"section":"Motion"},"$preview":{"width":1200,"height":760}}'>
+const V = { x: 22, y: 74 };
+const geom = (deg) => {
+  const a = deg * Math.PI / 180, L = 58, r = 7, R = 22, back = 26;
+  const u = { x: Math.cos(a), y: -Math.sin(a) }, n = { x: Math.sin(a), y: Math.cos(a) };
+  const T = { x: V.x + L * u.x, y: V.y + L * u.y };
+  const T2 = { x: T.x + 2 * r * n.x, y: T.y + 2 * r * n.y };
+  const P = { x: V.x + 2 * r * n.x + back * u.x, y: V.y + 2 * r * n.y + back * u.y };
+  const f = (v) => v.toFixed(2);
+  return {
+    d: 'M80 74 H22 L' + f(T.x) + ' ' + f(T.y) + ' A' + r + ' ' + r + ' 0 0 1 ' + f(T2.x) + ' ' + f(T2.y) + ' L' + f(P.x) + ' ' + f(P.y),
+    arc: 'M' + (V.x + R) + ' ' + V.y + ' A' + R + ' ' + R + ' 0 0 0 ' + f(V.x + R * u.x) + ' ' + f(V.y + R * u.y)
+  };
+};
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { t: 0, playing: true }; }
+  componentDidMount() {
+    this.timer = setInterval(() => { if (this.state.playing) this.setState({ t: this.state.t + 0.04 * (this.props.speed ?? 1) }); }, 40);
+  }
+  componentWillUnmount() { clearInterval(this.timer); }
+  renderVals() {
+    const s = this.state;
+    const wave = Math.sin(s.t * 2.1);
+    const deg = 50 + 14 * wave;
+    const w = this.props.weight ?? 8;
+    const frames = [36, 43, 50, 57, 64].map((d, i) => ({ ...geom(d), label: ['Closed', '', 'Rest', '', 'Open'][i] || d + '°' }));
+    return {
+      big: geom(deg), rest: geom(50), frames, w,
+      arcW: Math.max(w - 3, 4), arcColor: this.props.arcColor ?? '#8E2A22',
+      deg: Math.round(deg), phase: Math.cos(s.t * 2.1) > 0 ? 'opening' : 'closing',
+      playLabel: s.playing ? 'Pause motion' : 'Play motion',
+      playIcon: s.playing ? 'M5 4h5v16H5z M14 4h5v16h-5z' : 'M6 4l14 8-14 8z',
+      toggle: () => this.setState({ playing: !s.playing })
+    };
+  }
+}
+</script>
+</body>
+</html>

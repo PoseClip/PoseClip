@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>POSECLIP Staff · Incidents</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font-family:inherit}
+/*GLOBALHIT*/:where(a[href],button):not([style*="position"]):not(:has([style*="position: absolute"])){position:relative}:where(a[href],button):is([style*="position"],:not(:has([style*="position: absolute"])))::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+</style>
+</helmet>
+<div style="position: relative; width: 1440px; height: 900px; overflow: hidden; background: #F6F5F2; color: #1A1A1A; font-family: Jost, system-ui, sans-serif; display: grid; grid-template-columns: 240px minmax(0, 1fr)">
+  <nav aria-label="Staff" style="background: #161615; color: #FFFFFF; padding: 20px 14px; display: flex; flex-direction: column; gap: 4px">
+    <div style="display: flex; align-items: center; gap: 8px; padding: 0 8px 18px"><svg width="26" height="26" viewBox="0 0 96 96" aria-hidden="true"><path d="M80 74 H22 L59.28 29.57 A7 7 0 0 1 70.01 38.57 L49.44 63.08" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 74 A22 22 0 0 0 36.14 57.15" fill="none" stroke="#E8957A" stroke-width="6" stroke-linecap="round"/></svg><span style="font-size: 12px; font-weight: 500; letter-spacing: 4px">POSECLIP</span><span style="margin-left: 4px; font-size: 9px; letter-spacing: 1.6px; text-transform: uppercase; padding: 3px 6px; border: 1px solid #5A5A55; border-radius: 4px; color: #CBCBC7">Security</span></div>
+    <a href="SecOverview.dc.html" aria-current="false" style="display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; color: #B9B9B5; background: transparent"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/></svg>Security overview</a><a href="SecAlerts.dc.html" aria-current="false" style="display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; color: #B9B9B5; background: transparent"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3l10 18H2z M12 10v5 M12 18h.01"/></svg>Threat alerts<span style="margin-left: auto; min-width: 22px; height: 20px; padding: 0 6px; border-radius: 10px; background: #8E2A22; color: #FFFFFF; font-size: 11px; display: flex; align-items: center; justify-content: center; box-sizing: border-box">5</span></a><a href="SecIncidents.dc.html" aria-current="page" style="display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; color: #FFFFFF; background: #2E2D2A"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4h16v12H8l-4 4z M12 7v4 M12 13h.01"/></svg>Incidents<span style="margin-left: auto; min-width: 22px; height: 20px; padding: 0 6px; border-radius: 10px; background: #D4512A; color: #FFFFFF; font-size: 11px; display: flex; align-items: center; justify-content: center; box-sizing: border-box">1</span></a><a href="SecVulns.dc.html" aria-current="false" style="display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; color: #B9B9B5; background: transparent"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 6a4 4 0 018 0v2H8z M6 8h12v4a6 6 0 01-12 0z M3 12h3 M18 12h3 M4 18l3-2 M20 18l-3-2"/></svg>Vulnerabilities<span style="margin-left: auto; min-width: 22px; height: 20px; padding: 0 6px; border-radius: 10px; background: #3E3E3A; color: #FFFFFF; font-size: 11px; display: flex; align-items: center; justify-content: center; box-sizing: border-box">7</span></a><a href="SecAccess.dc.html" aria-current="false" style="display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; color: #B9B9B5; background: transparent"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 12a4 4 0 100-8 4 4 0 000 8z M11 10h10 M17 10v3 M20 10v2 M3 20a5 5 0 0110 0"/></svg>Access & secrets<span style="margin-left: auto; min-width: 22px; height: 20px; padding: 0 6px; border-radius: 10px; background: #3E3E3A; color: #FFFFFF; font-size: 11px; display: flex; align-items: center; justify-content: center; box-sizing: border-box">2</span></a><a href="SecFraud.dc.html" aria-current="false" style="display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; color: #B9B9B5; background: transparent"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 6h18v12H3z M3 10h18 M7 15h4"/></svg>Payment fraud<span style="margin-left: auto; min-width: 22px; height: 20px; padding: 0 6px; border-radius: 10px; background: #3E3E3A; color: #FFFFFF; font-size: 11px; display: flex; align-items: center; justify-content: center; box-sizing: border-box">4</span></a><a href="SecPrivacy.dc.html" aria-current="false" style="display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; color: #B9B9B5; background: transparent"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 10V8a6 6 0 0112 0v2 M5 10h14v11H5z M12 14v3"/></svg>Privacy requests<span style="margin-left: auto; min-width: 22px; height: 20px; padding: 0 6px; border-radius: 10px; background: #3E3E3A; color: #FFFFFF; font-size: 11px; display: flex; align-items: center; justify-content: center; box-sizing: border-box">3</span></a><a href="SecSensitive.dc.html" aria-current="false" style="display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; color: #B9B9B5; background: transparent"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z M12 15a3 3 0 100-6 3 3 0 000 6z"/></svg>Sensitive data<span style="margin-left: auto; min-width: 22px; height: 20px; padding: 0 6px; border-radius: 10px; background: #D4512A; color: #FFFFFF; font-size: 11px; display: flex; align-items: center; justify-content: center; box-sizing: border-box">2</span></a><a href="SecMonitor.dc.html" aria-current="false" style="display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; color: #B9B9B5; background: transparent"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 4h18v12H3z M8 20h8 M12 16v4 M6 12l3-3 3 2 5-5"/></svg>Account monitoring<span style="margin-left: auto; min-width: 22px; height: 20px; padding: 0 6px; border-radius: 10px; background: #3E3E3A; color: #FFFFFF; font-size: 11px; display: flex; align-items: center; justify-content: center; box-sizing: border-box">9</span></a><a href="StaffOverview.dc.html" aria-current="false" style="display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; color: #B9B9B5; background: transparent"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 13h6V4H4z M14 20h6v-9h-6z M14 4v4h6V4z M4 20h6v-4H4z"/></svg>← Staff dashboard</a>
+    <div style="margin-top: auto; padding: 12px; border-top: 1px solid #2E2D2A; display: flex; align-items: center; gap: 10px">
+      <span aria-hidden="true" style="width: 32px; height: 32px; border-radius: 50%; background: #8E2A22; display: flex; align-items: center; justify-content: center; font-size: 12px">AK</span>
+      <span style="display: flex; flex-direction: column; font-size: 13px"><span>Alex Kim</span><span style="font-size: 11px; color: #9A9A94">Security lead · on call</span></span>
+    </div>
+  </nav>
+  <main style="display: flex; flex-direction: column; min-width: 0; overflow: hidden">
+    <header style="height: 64px; display: flex; align-items: center; gap: 16px; padding: 0 28px; background: #FFFFFF; border-bottom: 1px solid #E6E6E3">
+      <label style="flex: 1; max-width: 520px; height: 38px; border-radius: 19px; background: #F2F1EE; display: flex; align-items: center; gap: 10px; padding: 0 14px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5F5F5B" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input aria-label="Search people, orders and looks" placeholder="Search people, orders, looks…" style="flex: 1; border: 0; background: transparent; font-size: 14px; outline-offset: 4px"><span style="font-size: 11px; color: #8F8F8A; border: 1px solid #D0D0CC; border-radius: 4px; padding: 1px 5px">⌘K</span></label>
+      <span style="margin-left: auto; display: flex; align-items: center; gap: 8px; font-size: 13px; color: #3A3A37"><span style="width: 8px; height: 8px; border-radius: 50%; background: #D4512A"></span>Threat level: elevated</span>
+      <span style="height: 30px; padding: 0 12px; border-radius: 15px; background: #8E2A22; color: #FFFFFF; font-size: 12px; display: flex; align-items: center">Incident SEC-014 open</span>
+    </header>
+    <div style="padding: 22px 28px 0; display: flex; align-items: flex-end; justify-content: space-between; gap: 16px">
+      <div><h1 style="margin: 0; font-weight: 300; font-size: 32px">Incidents</h1><p style="margin: 4px 0 0; font-size: 14px; color: #5F5F5B">One owner, one checklist per stage, and a timeline anyone can follow.</p></div>
+      <div style="display: flex; gap: 8px"><button style="height: 36px; padding: 0 16px; border-radius: 18px; font-size: 13px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 0; background: #8E2A22; color: #FFFFFF" onClick="{{ pcA0 }}">Declare incident</button></div>
+    </div>
+    <div style="flex: 1; min-height: 0; padding: 18px 28px 24px; overflow: hidden"><div style="display: grid; grid-template-columns: minmax(0, 1fr) 360px; gap: 16px; height: 100%">
+  <section style="background: #FFFFFF; border: 1px solid #E6E6E3; border-radius: 12px; padding: 20px 24px; display: flex; flex-direction: column; gap: 14px; overflow: auto">
+    <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 12px">
+      <div><span style="font-size: 10px; letter-spacing: 1.8px; text-transform: uppercase; color: #5F5F5B">SEC-014 · opened 8:42 AM · owner Alex Kim</span><h2 style="margin: 4px 0 0; font-size: 24px; font-weight: 400">Credential stuffing on email-link sign-in</h2></div>
+      <span style="display: flex; gap: 6px"><span style="height: 22px; padding: 0 8px; border-radius: 11px; background: #FBEDE8; color: #8E2A22; font-size: 11px; display: inline-flex; align-items: center; white-space: nowrap">High</span><span style="{{phaseChip}}">{{phase}}</span></span>
+    </div>
+    <div role="list" aria-label="Response stages" style="display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px">
+      <sc-for list="{{stages}}" as="s" hint-placeholder-count="5"><span role="listitem" style="{{s.style}}">{{s.label}}</span></sc-for>
+    </div>
+    <div><span style="font-size: 10px; letter-spacing: 1.8px; text-transform: uppercase; color: #5F5F5B">Checklist for this stage</span>
+      <ul style="list-style: none; margin: 8px 0 0; padding: 0">
+        <sc-for list="{{tasks}}" as="t" hint-placeholder-count="4">
+          <li><button onClick="{{t.flip}}" aria-pressed="{{t.on}}" style="width: 100%; display: flex; align-items: center; gap: 10px; min-height: 40px; border: 0; border-bottom: 1px solid #F0EFEC; background: transparent; cursor: pointer; text-align: left; font-size: 14px; color: #1A1A1A"><span aria-hidden="true" style="{{t.box}}">{{t.mark}}</span><span style="flex: 1">{{t.label}}</span><span style="font-size: 12px; color: #5F5F5B">{{t.who}}</span></button></li>
+        </sc-for>
+      </ul>
+    </div>
+    <div style="display: flex; gap: 8px"><button onClick="{{advance}}" style="height: 36px; padding: 0 16px; border-radius: 18px; font-size: 13px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 0; background: #1A1A1A; color: #FFFFFF">{{advanceLabel}}</button><button style="height: 36px; padding: 0 16px; border-radius: 18px; font-size: 13px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid #D0D0CC; background: #FFFFFF; color: #1A1A1A" onClick="{{ pcA1 }}">Post update to #security</button></div>
+    <div style="background: #F6F5F2; border-radius: 10px; padding: 12px 14px; font-size: 13px; line-height: 1.5"><strong style="font-weight: 500">Do we need to tell anyone?</strong> No accounts were taken over and no data left the system, so users and regulators don’t need a breach notice. If that changes, check the notice deadlines with your lawyer (some laws give as little as 72 hours).</div>
+  </section>
+  <section style="background: #FFFFFF; border: 1px solid #E6E6E3; border-radius: 12px; padding: 16px 18px; overflow: auto">
+    <h2 style="margin: 0 0 10px; font-size: 16px; font-weight: 500">Timeline</h2>
+    <ol style="list-style: none; margin: 0; padding: 0 0 0 14px; border-left: 1.5px solid #D0D0CC">
+      <sc-for list="{{timeline}}" as="e" hint-placeholder-count="6"><li style="position: relative; padding-bottom: 12px; font-size: 13px"><span style="position: absolute; left: -20px; top: 4px; width: 10px; height: 10px; border-radius: 50%; background: #1A1A1A"></span><span style="display: block; color: #5F5F5B; font-size: 12px">{{e.t}}</span>{{e.m}}</li></sc-for>
+    </ol>
+    <h2 style="margin: 16px 0 8px; font-size: 16px; font-weight: 500">Past incidents</h2>
+    <div style="font-size: 13px; display: flex; flex-direction: column; gap: 8px">
+      <span style="display: flex; justify-content: space-between"><span>SEC-013 · Leaked test key in a pull request</span><span style="color: #2E7D4F">Closed</span></span>
+      <span style="display: flex; justify-content: space-between"><span>SEC-012 · Scraper on storefronts</span><span style="color: #2E7D4F">Closed</span></span>
+    </div>
+  </section>
+</div></div>
+  </main>
+<sc-if value="{{ pcTOn }}" hint-placeholder-val="{{ false }}"><div role="status" aria-live="polite" style="position: fixed; left: 50%; bottom: 32px; transform: translateX(-50%); z-index: 200; padding: 12px 20px; border-radius: 999px; background: #1A1A1A; color: #FFFFFF; font: 500 14px/1.2 Jost, system-ui, sans-serif; white-space: nowrap; box-shadow: 0 8px 24px rgba(0,0,0,0.22)">{{ pcTMsg }}</div></sc-if></div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+const SEV = { Critical: ['#8E2A22', '#FFFFFF'], High: ['#FBEDE8', '#8E2A22'], Medium: ['#FFF4DD', '#8A5A00'], Low: ['#F2F1EE', '#3A3A37'] };
+const sev = (s) => 'justify-self: start; height: 22px; padding: 0 9px; border-radius: 11px; font-size: 11px; display: inline-flex; align-items: center; white-space: nowrap; background: ' + SEV[s][0] + '; color: ' + SEV[s][1];
+const STAGES = ['Detect', 'Contain', 'Fix', 'Recover', 'Review'];
+const TASKS = {
+  Contain: [['Block the 3 IP ranges for 72 h', 'Alex', true], ['Turn on captcha for email-link requests', 'Alex', true], ['Check no attempts succeeded', 'Priya', false], ['Lock any account that signed in from these ranges', 'Priya', false]],
+  Fix: [['Lower email-link attempts to 5 per hour per email', 'Dev', false], ['Alert when failed sign-ins pass 3\u00d7 normal', 'Dev', false]],
+  Recover: [['Remove the captcha after 24 h quiet', 'Alex', false], ['Email affected users to switch to a passkey', 'Support', false]],
+  Review: [['Write up what happened (no blame)', 'Alex', false], ['Add follow-ups to the next sprint', 'Moe', false]] };
+const TL = [['8:42 AM', 'Alert: failed sign-ins at 6\u00d7 normal'], ['8:47 AM', 'Alex paged, incident opened'], ['8:55 AM', 'Rate limits confirmed blocking'], ['9:10 AM', '3 IP ranges blocked'], ['9:20 AM', 'Captcha on for email links'], ['11:05 AM', 'Traffic back to normal']];
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { stage: 1, done: {} }; }
+  __pcShow(m) { this.setState({ __pcT: m }); clearTimeout(this.__pcTo); this.__pcTo = setTimeout(() => this.setState({ __pcT: '' }), 2200); }
+  renderVals() { const s = this.state || {}; return Object.assign({}, this.__pcRv(), { pcTOn: !!s.__pcT, pcTMsg: s.__pcT || '', pcA0: () => this.__pcShow('Incident declared · on-call paged'), pcA1: () => this.__pcShow('Update posted to #security') }); }
+  __pcRv() { const s = this.state, name = STAGES[s.stage];
+    const list = (TASKS[name] || []).map(([label, who, d0]) => { const key = name + label, on = s.done[key] ?? d0;
+      return { label, who, on: String(on), mark: on ? '\u2713' : '', flip: () => this.setState({ done: { ...s.done, [key]: !on } }),
+        box: 'flex: none; width: 20px; height: 20px; border-radius: 5px; display: flex; align-items: center; justify-content: center; font-size: 12px; box-sizing: border-box; ' + (on ? 'background: #1A1A1A; color: #FFFFFF' : 'border: 1.5px solid #8F8F8A') }; });
+    return {
+      phase: s.stage >= 4 ? 'Closed after review' : name + 'ing'.replace('eing', 'ing'), phaseChip: 'height: 22px; padding: 0 9px; border-radius: 11px; font-size: 11px; display: inline-flex; align-items: center; background: #1A1A1A; color: #FFFFFF',
+      stages: STAGES.map((label, i) => ({ label, style: 'height: 34px; border-radius: 8px; display: flex; align-items: center; justify-content: center; font-size: 13px; ' + (i < s.stage ? 'background: #EAF4EE; color: #2E7D4F' : i === s.stage ? 'background: #1A1A1A; color: #FFFFFF' : 'background: #F2F1EE; color: #8F8F8A') })),
+      tasks: list, timeline: TL.map(([t, m]) => ({ t, m })),
+      advance: () => this.setState({ stage: Math.min(4, s.stage + 1) }), advanceLabel: s.stage >= 4 ? 'Review done' : 'Move to ' + STAGES[s.stage + 1] };
+  }
+}
+</script>
+</body>
+</html>

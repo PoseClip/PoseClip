@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>POSECLIP · Activity</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+
+:root{--snappy:linear(0, 0.022, 0.078, 0.154, 0.24, 0.331, 0.42, 0.505, 0.583, 0.654, 0.716, 0.77, 0.817, 0.856, 0.888, 0.915, 0.937, 0.954, 0.968, 0.979, 0.987, 0.993, 0.997, 1.001, 1.003, 1.004, 1.005, 1.005, 1.004, 1.003, 1.002, 1);--smooth:linear(0, 0.024, 0.082, 0.159, 0.245, 0.331, 0.415, 0.493, 0.564, 0.628, 0.684, 0.733, 0.775, 0.812, 0.843, 0.869, 0.891, 0.91, 0.926, 0.939, 0.949, 0.958, 0.966, 0.972, 0.977, 0.981, 0.985, 0.988, 0.99, 0.993, 0.996, 1);--bouncy:linear(0, 0.032, 0.111, 0.219, 0.341, 0.465, 0.582, 0.689, 0.782, 0.859, 0.922, 0.97, 1.005, 1.029, 1.044, 1.052, 1.054, 1.053, 1.048, 1.043, 1.036, 1.029, 1.023, 1.017, 1.012, 1.008, 1.004, 1.002, 1, 0.998, 0.998, 0.997, 0.997, 0.998, 1)}
+@keyframes iosRise{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+@keyframes iosSheet{from{translate:0 100%}to{translate:0 0}}@keyframes iosFade{from{opacity:0}to{opacity:1}}
+.ios-in>*{animation:iosRise 610ms var(--smooth) 40ms both}.ios-in>*:nth-child(2){animation-delay:85ms}.ios-in>*:nth-child(3){animation-delay:130ms}.ios-in>*:nth-child(4){animation-delay:175ms}.ios-in>*:nth-child(5){animation-delay:220ms}.ios-in>*:nth-child(6){animation-delay:265ms}.ios-in>*:nth-child(7){animation-delay:310ms}.ios-in>*:nth-child(8){animation-delay:355ms}.ios-in>*:nth-child(9){animation-delay:400ms}.ios-in>*:nth-child(n+10){animation-delay:400ms}
+.ios-sheet{animation:iosSheet 610ms var(--smooth) both}.ios-scrim{animation:iosFade 380ms ease-out both}
+a,button,[role=button]{transition:scale 380ms var(--snappy),opacity 200ms,background-color 250ms,color 250ms;-webkit-tap-highlight-color:transparent}
+a:not(.ios-scrim):active,button:active{scale:.97}.ios-tab:active{scale:.9}
+[role=switch],[role=radio],[role=tab],[aria-pressed]{transition:background-color 250ms,color 250ms,border-color 250ms,scale 380ms var(--snappy)}[role=switch]>span{transition:transform 380ms var(--bouncy),translate 380ms var(--bouncy),left 380ms var(--bouncy),margin 380ms var(--bouncy)}
+*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+@media (prefers-reduced-motion: reduce){.ios-in>*,.ios-sheet,.ios-scrim{animation:none}a,button{transition:none}}
+/*GLOBALHIT*/:where(a[href],button):not([style*="position"]):not(:has([style*="position: absolute"])){position:relative}:where(a[href],button):is([style*="position"],:not(:has([style*="position: absolute"])))::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+</style>
+</helmet>
+<div style="position: relative; width: var(--dw, 390px); height: var(--dh, 844px); overflow: hidden; background: #FFFFFF; color: #1A1A1A; font-family: Jost, system-ui, sans-serif">
+  <div class="ios-in" style="position: absolute; inset: 0 0 84px 0; overflow-y: auto; overflow-x: hidden">
+    <header style="display: flex; align-items: center; justify-content: space-between; padding: 59px 16px 0 4px">
+      <a href="Profile.dc.html" aria-label="Back to profile" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.5" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
+      <span style="display: flex; align-items: center"><a href="Drops.dc.html" style="height: 44px; padding: 0 10px; display: flex; align-items: center; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #8E2A22">Drops</a><button onClick="{{markAll}}" style="height: 44px; border: 0; background: transparent; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; cursor: pointer; color: #1A1A1A">Mark all read</button></span>
+    </header>
+    <h1 style="margin: 0; padding: 0 16px; font-weight: 300; font-size: 34px">Activity</h1>
+
+    <div role="group" aria-label="Filter activity" style="display: flex; gap: 8px; padding: 14px 16px 6px">
+      <sc-for list="{{filters}}" as="c" hint-placeholder-count="4">
+        <button onClick="{{c.pick}}" aria-pressed="{{c.pressed}}" style="{{c.style}}">{{c.label}}</button>
+      </sc-for>
+    </div>
+
+    <sc-for list="{{groups}}" as="g" hint-placeholder-count="2">
+      <section style="padding: 14px 16px 0">
+        <h2 style="margin: 0; padding-bottom: 6px; border-bottom: 1px solid #1A1A1A; font-size: 11px; font-weight: 500; letter-spacing: 1.5px; text-transform: uppercase">{{g.title}}</h2>
+        <sc-for list="{{g.items}}" as="n" hint-placeholder-count="3">
+          <a href="{{n.href}}" style="display: grid; grid-template-columns: 40px minmax(0, 1fr) 46px; gap: 12px; align-items: center; padding: 12px 0; border-bottom: 1px solid #E6E6E3">
+            <span aria-hidden="true" style="position: relative; width: 40px; height: 40px; border-radius: 50%; background: {{n.avBg}}; color: {{n.avFg}}; font-size: 11px; display: flex; align-items: center; justify-content: center">{{n.mono}}<sc-if value="{{n.unread}}" hint-placeholder-val="{{ false }}"><span style="position: absolute; top: 0; right: 0; width: 9px; height: 9px; border-radius: 50%; background: #8E2A22; border: 2px solid #FFFFFF"></span></sc-if></span>
+            <span style="display: flex; flex-direction: column; gap: 2px">
+              <span style="font-size: 14px; line-height: 1.35"><strong style="font-weight: 600">{{n.who}}</strong> {{n.text}}</span>
+              <span style="font-size: 11px; color: #5F5F5B">{{n.kind}} · {{n.when}}</span>
+            </span>
+            <span style="position: relative; width: 46px; height: 60px; background: {{n.bg}}; overflow: hidden; display: block">
+              <span style="position: absolute; left: 0; right: 0; bottom: 0; height: 17%; background: {{n.floor}}"></span><span style="position: absolute; inset: 9% 0 5% 0; display: flex; justify-content: center; align-items: flex-end"><svg viewBox="0 0 200 480" aria-hidden="true" style="height: 100%"><path d="M62 240 L100 240 L94 452 L62 452 Z M100 240 L138 240 L138 452 L106 452 Z" fill="{{n.p}}"></path><path d="M66 76 Q100 64 134 76 L144 252 L56 252 Z" fill="{{n.j}}"></path><path d="M66 78 L52 232 L64 236 L80 120 Z M134 78 L148 232 L136 236 L120 120 Z" fill="{{n.j}}"></path><ellipse cx="100" cy="34" rx="14" ry="17" fill="{{n.skin}}"></ellipse></svg></span>
+            </span>
+          </a>
+        </sc-for>
+      </section>
+    </sc-for>
+    <div style="height: 24px"></div>
+  </div>
+
+  <nav aria-label="Main" style="position: absolute; left: 0; right: 0; bottom: 0; height: 84px; background: rgba(17,17,17,.96); border-top: 1px solid #262624; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); align-items: start; padding: 0 8px 0; box-sizing: border-box; font-size: 11px; letter-spacing: 1px; text-transform: uppercase"><a href="Main.dc.html" class="ios-tab" style="height: 48px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #A8A8A2; font-weight: 500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="9" rx="1.5"></rect><rect x="13" y="4" width="7" height="5" rx="1.5"></rect><rect x="13" y="11" width="7" height="9" rx="1.5"></rect><rect x="4" y="15" width="7" height="5" rx="1.5"></rect></svg>Feed</a><a href="Runway.dc.html" class="ios-tab" style="height: 48px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #A8A8A2; font-weight: 500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21l3-18 3 18"></path><path d="M7.5 14h9"></path><circle cx="12" cy="3.5" r=".5"></circle></svg>Runway</a><a href="Capture.dc.html" aria-label="Shoot a new look" class="ios-tab" style="justify-self: center; width: 48px; height: 48px; margin-top: -8px; border-radius: 50%; background: #FFFFFF; box-shadow: 0 0 0 4px #111111; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></a><a href="Highlights.dc.html" class="ios-tab" style="height: 48px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #A8A8A2; font-weight: 500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h10l4 4v12H5z"></path><path d="M9 11h6M9 15h6"></path></svg>Editorial</a><a href="Profile.dc.html" aria-current="page" class="ios-tab" style="height: 48px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #FFFFFF; font-weight: 600"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg>Me</a></nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+const PAL = {
+  cream: { j: '#E4DDCD', p: '#E4DDCD', skin: '#5A3B2B', bg: '#CBCBC7', floor: '#2B2A28' },
+  oxblood: { j: '#6E1E24', p: '#1E1E1E', skin: '#D9AE90', bg: '#D6D1C8', floor: '#2B2A28' },
+  black: { j: '#1A1A1A', p: '#1A1A1A', skin: '#D9AE90', bg: '#EDEDEA', floor: '#E1E1DD' },
+  leather: { j: '#5E3D2B', p: '#3B2C24', skin: '#5A3B2B', bg: '#CBCBC7', floor: '#2B2A28' }
+};
+const N = [
+  { g: 'Today', type: 'Tags', unread: true, mono: 'MV', avBg: '#1A1A1A', avFg: '#FFFFFF', who: 'Maison Verre', text: 'verified your tag on the soft-shoulder blazer in Look 01.', kind: 'Designer tag', when: '12m', look: 'cream', href: 'Designer.dc.html' },
+  { g: 'Today', type: 'Shop', unread: true, mono: '$', avBg: '#E4DDCD', avFg: '#1A1A1A', who: '14 people', text: 'shopped pieces from Cream Tailoring. You earned $620 in creator credit.', kind: 'Shop', when: '1h', look: 'cream', href: 'CreatorEarnings.dc.html' },
+  { g: 'Today', type: 'Shop', unread: true, mono: 'UPS', avBg: '#1A1A1A', avFg: '#FFFFFF', who: 'Your order', text: 'from Maison Verre is out for delivery. Arrives by 8 PM.', kind: 'Delivery', when: '2h', look: 'cream', href: 'TrackPackage.dc.html' },
+  { g: 'Today', type: 'Shop', unread: true, mono: 'MV', avBg: '#8E2A22', avFg: '#FFFFFF', who: 'Maison Verre', text: 'Winter tailoring, part 2 is live now. You set a reminder.', kind: 'Drop', when: '3h', look: 'oxblood', href: 'DropLive.dc.html' },
+  { g: 'Today', type: 'Social', unread: true, mono: '+3', avBg: '#EDEDEA', avFg: '#1A1A1A', who: 'mira.c and 2 others', text: 'asked to follow your private lookbook.', kind: 'Follow request', when: '4h', look: 'black', href: 'FollowRequests.dc.html' },
+  { g: 'Today', type: 'Social', unread: true, mono: 'AL', avBg: '#EDEDEA', avFg: '#1A1A1A', who: 'ava.lune', text: 'tagged you as stylist in her runway reel.', kind: 'Mention', when: '3h', look: 'oxblood', href: 'Runway.dc.html' },
+  { g: 'This week', type: 'Social', unread: false, mono: 'KM', avBg: '#5E3D2B', avFg: '#FFFFFF', who: 'kofi.m', text: 'commented: “The 3/4 angle sells the drape.”', kind: 'Comment', when: 'Tue', look: 'leather', href: 'Comments.dc.html' },
+  { g: 'This week', type: 'Shop', unread: false, mono: 'H', avBg: '#1A1A1A', avFg: '#FFFFFF', who: 'Halden', text: 'sent you a welcome offer: 20% off your first order. Halden pays for it.', kind: 'Offer · paid by Halden', when: 'Mon', look: 'stone', href: 'WelcomeOffer.dc.html' },
+  { g: 'This week', type: 'Social', unread: false, mono: '10k', avBg: '#1A1A1A', avFg: '#FFFFFF', who: 'Cream Tailoring', text: 'passed 10,000 likes.', kind: 'Milestone', when: 'Mon', look: 'cream', href: 'Main.dc.html' },
+  { g: 'This week', type: 'Tags', unread: false, mono: 'LA', avBg: '#E4DDCD', avFg: '#1A1A1A', who: 'Lune Atelier', text: 'added your look to their Winter lookbook.', kind: 'Designer', when: 'Sun', look: 'black', href: 'Designer.dc.html' },
+  { g: 'This week', type: 'Tags', unread: false, mono: '!', avBg: '#F2F1EE', avFg: '#8E2A22', who: 'POSECLIP', text: 'removed Look 31 for a tag that didn\u2019t match. You can appeal.', kind: 'Account', when: 'Fri', look: 'stone', href: 'AccountStatus.dc.html' }
+];
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { filter: 'All', read: false }; }
+  renderVals() {
+    const s = this.state;
+    const filters = ['All', 'Tags', 'Shop', 'Social'].map((label) => ({
+      label, pressed: s.filter === label ? 'true' : 'false',
+      pick: () => this.setState({ filter: label }),
+      style: 'height: 34px; padding: 0 14px; border-radius: 17px; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; cursor: pointer; ' + (s.filter === label ? 'border: 1px solid #1A1A1A; background: #1A1A1A; color: #FFFFFF' : 'border: 1px solid #D0D0CC; background: transparent; color: #1A1A1A')
+    }));
+    const items = N.filter((n) => s.filter === 'All' || n.type === s.filter).map((n) => ({ ...n, ...PAL[n.look], unread: n.unread && !s.read }));
+    const groups = ['Today', 'This week'].map((title) => ({ title, items: items.filter((n) => n.g === title) })).filter((g) => g.items.length);
+    return { filters, groups, markAll: () => this.setState({ read: true }) };
+  }
+}
+</script>
+</body>
+</html>

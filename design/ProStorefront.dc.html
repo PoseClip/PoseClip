@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>POSECLIP · Storefront style</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;display=swap">
+<style>[role="tab"],[role="radio"]{position:relative}[role="tab"]::after,[role="radio"]::after{content:"";position:absolute;left:0;right:0;top:50%;height:max(100%,44px);transform:translateY(-50%)}
+body{margin:0}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+input,textarea{font-family:inherit}
+
+:root{--snappy:linear(0, 0.022, 0.078, 0.154, 0.24, 0.331, 0.42, 0.505, 0.583, 0.654, 0.716, 0.77, 0.817, 0.856, 0.888, 0.915, 0.937, 0.954, 0.968, 0.979, 0.987, 0.993, 0.997, 1.001, 1.003, 1.004, 1.005, 1.005, 1.004, 1.003, 1.002, 1);--smooth:linear(0, 0.024, 0.082, 0.159, 0.245, 0.331, 0.415, 0.493, 0.564, 0.628, 0.684, 0.733, 0.775, 0.812, 0.843, 0.869, 0.891, 0.91, 0.926, 0.939, 0.949, 0.958, 0.966, 0.972, 0.977, 0.981, 0.985, 0.988, 0.99, 0.993, 0.996, 1);--bouncy:linear(0, 0.032, 0.111, 0.219, 0.341, 0.465, 0.582, 0.689, 0.782, 0.859, 0.922, 0.97, 1.005, 1.029, 1.044, 1.052, 1.054, 1.053, 1.048, 1.043, 1.036, 1.029, 1.023, 1.017, 1.012, 1.008, 1.004, 1.002, 1, 0.998, 0.998, 0.997, 0.997, 0.998, 1)}
+@keyframes iosRise{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+@keyframes iosSheet{from{translate:0 100%}to{translate:0 0}}@keyframes iosFade{from{opacity:0}to{opacity:1}}
+.ios-in>*{animation:iosRise 610ms var(--smooth) 40ms both}.ios-in>*:nth-child(2){animation-delay:85ms}.ios-in>*:nth-child(3){animation-delay:130ms}.ios-in>*:nth-child(4){animation-delay:175ms}.ios-in>*:nth-child(5){animation-delay:220ms}.ios-in>*:nth-child(6){animation-delay:265ms}.ios-in>*:nth-child(7){animation-delay:310ms}.ios-in>*:nth-child(8){animation-delay:355ms}.ios-in>*:nth-child(9){animation-delay:400ms}.ios-in>*:nth-child(n+10){animation-delay:400ms}
+.ios-sheet{animation:iosSheet 610ms var(--smooth) both}.ios-scrim{animation:iosFade 380ms ease-out both}
+a,button,[role=button]{transition:scale 380ms var(--snappy),opacity 200ms,background-color 250ms,color 250ms;-webkit-tap-highlight-color:transparent}
+a:not(.ios-scrim):active,button:active{scale:.97}.ios-tab:active{scale:.9}
+[role=switch],[role=radio],[role=tab],[aria-pressed]{transition:background-color 250ms,color 250ms,border-color 250ms,scale 380ms var(--snappy)}[role=switch]>span{transition:transform 380ms var(--bouncy),translate 380ms var(--bouncy),left 380ms var(--bouncy),margin 380ms var(--bouncy)}
+*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+@media (prefers-reduced-motion: reduce){.ios-in>*,.ios-sheet,.ios-scrim{animation:none}a,button{transition:none}}
+/*GLOBALHIT*/:where(a[href],button):not([style*="position"]):not(:has([style*="position: absolute"])){position:relative}:where(a[href],button):is([style*="position"],:not(:has([style*="position: absolute"])))::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+</style>
+</helmet>
+<div style="position: relative; width: var(--dw, 390px); height: var(--dh, 844px); overflow: hidden; background: #FFFFFF; color: #1A1A1A; font-family: Jost, system-ui, sans-serif">
+<div class="ios-in" style="position: absolute; inset: 0 0 108px 0; overflow-y: auto; overflow-x: hidden"><header style="display: flex; align-items: center; justify-content: space-between; padding: 59px 4px 0">
+      <a href="Sellers.dc.html" aria-label="Back" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.5" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
+      <span style="display: flex; align-items: center; gap: 6px; font-size: 11px; font-weight: 500; letter-spacing: 5px"><svg width="20" height="20" viewBox="0 0 96 96" aria-hidden="true"><path d="M80 74 H22 L59.28 29.57 A7 7 0 0 1 70.01 38.57 L49.44 63.08" fill="none" stroke="#1A1A1A" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"></path><path d="M44 74 A22 22 0 0 0 36.14 57.15" fill="none" stroke="#8E2A22" stroke-width="7" stroke-linecap="round"></path></svg>POSECLIP</span>
+      <span style="width: 44px"></span>
+    </header><div style="padding: 4px 16px 14px"><span style="font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #5F5F5B">Seller hub</span><h1 style="margin: 4px 0 0; font-weight: 300; font-size: 32px; line-height: 1.05">Storefront style</h1><p style="margin: 8px 0 0; font-size: 14px; line-height: 1.45; color: #3A3A37">How shoppers see your shop when they tap your name.</p></div><sc-if value="{{locked}}" hint-placeholder-val="{{ true }}"><a href="ProPlans.dc.html" style="margin: 0 16px 14px; padding: 12px 14px; border-radius: 14px; background: #FBEDE8; color: #8E2A22; display: flex; align-items: center; gap: 10px; font-size: 13px; line-height: 1.4"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"></rect><path d="M8 11V8a4 4 0 0 1 8 0v3"></path></svg><span style="flex: 1">The magazine storefront is part of Pro.</span><span style="font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; white-space: nowrap">Try Pro ›</span></a></sc-if>
+<div role="radiogroup" aria-label="Storefront style" style="display: grid; grid-template-columns: 1fr 1fr; gap: 10px; padding: 0 16px">
+  <button role="radio" aria-checked="{{classicOn}}" onClick="{{pickClassic}}" style="{{classicStyle}}"><span aria-hidden="true" style="display: grid; grid-template-columns: 1fr 1fr; gap: 4px; width: 100%; height: 150px; padding: 8px; box-sizing: border-box; background: #F2F1EE; border-radius: 10px"><span style="background: #CBCBC7"></span><span style="background: #D6D1C8"></span><span style="background: #D6D1C8"></span><span style="background: #CBCBC7"></span></span><span style="font-size: 15px">Classic</span><span style="font-size: 12px; color: #5F5F5B">A clean grid of pieces</span></button>
+  <button role="radio" aria-checked="{{magOn}}" onClick="{{pickMag}}" style="{{magStyle}}"><span aria-hidden="true" style="position: relative; display: flex; flex-direction: column; justify-content: flex-end; width: 100%; height: 150px; padding: 10px; box-sizing: border-box; background: #2B2A28; color: #FFFFFF; border-radius: 10px; text-align: left"><span style="position: absolute; top: 10px; left: 10px; font-size: 11px; letter-spacing: 1px">ISSUE 04</span><span style="font-size: 15px; font-weight: 300; line-height: 1">LUNE<br>ATELIER</span><span style="font-size: 11px; letter-spacing: 1px; margin-top: 4px; color: #E8957A">THE WINTER EDIT</span></span><span style="display: flex; align-items: center; gap: 6px; font-size: 15px">Magazine <span style="height: 20px; padding: 0 8px; border-radius: 10px; background: #8E2A22; color: #FFFFFF; font-size: 11px; font-weight: 500; letter-spacing: 1.2px; display: inline-flex; align-items: center; flex: none">PRO</span></span><span style="font-size: 12px; color: #5F5F5B">Cover, the piece, the maker, looks</span></button>
+</div>
+<sc-if value="{{showMag}}" hint-placeholder-val="{{ true }}">
+  <div style="padding: 18px 16px 0; display: flex; flex-direction: column; gap: 14px">
+    <label style="display: flex; flex-direction: column; gap: 2px; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #5F5F5B">Issue title<input value="{{issue}}" onInput="{{setIssue}}" style="height: 48px; border: 0; border-bottom: 1px solid #1A1A1A; background: transparent; font-size: 16px; color: #1A1A1A; padding: 0; outline-offset: 4px; width: 100%; box-sizing: border-box"></label>
+    <span style="font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #5F5F5B">Cover piece</span>
+    <div role="radiogroup" aria-label="Cover piece" style="display: flex; gap: 6px; flex-wrap: wrap"><sc-for list="{{covers}}" as="c" hint-placeholder-count="3"><button role="radio" aria-checked="{{c.on}}" onClick="{{c.pick}}" style="{{c.style}}">{{c.label}}</button></sc-for></div>
+    <a href="Storefront.dc.html" style="font-size: 14px; text-decoration: underline; text-underline-offset: 3px">Preview the magazine storefront</a>
+  </div>
+</sc-if>
+<sc-if value="{{upsell}}" hint-placeholder-val="{{ false }}">
+  <div role="status" style="margin: 16px; padding: 14px 16px; border-radius: 16px; background: #F2F1EE; font-size: 14px; line-height: 1.45">Brands with a magazine storefront get a cover, a maker’s story and a page of the looks that wear their pieces. <a href="ProPlans.dc.html" style="color: #8E2A22; text-decoration: underline">Try it free for 14 days</a></div>
+</sc-if></div><div style="position: absolute; left: 0; right: 0; bottom: 0; height: 108px; background: #FFFFFF; border-top: 1px solid #E6E6E3; padding: 12px 16px 0; box-sizing: border-box"><button onClick="{{publish}}" style="height: 54px; border-radius: 27px; border: 0; background: #1A1A1A; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; width: 100%">{{pubLabel}}</button></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"plan": {"editor": "enum", "default": "Free", "options": ["Free", "Pro"], "section": "Seller plan"},"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { style: null, issue: 'Issue 04 · The winter edit', cover: 'Square-toe loafer', upsell: false, pub: false }; }
+  renderVals() { const s = this.state, free = (this.props.plan ?? 'Free') === 'Free', cur = s.style || (free ? 'classic' : 'mag');
+    const card = (on) => 'display: flex; flex-direction: column; gap: 6px; align-items: flex-start; padding: 8px; border-radius: 16px; background: #FFFFFF; cursor: pointer; color: #1A1A1A; text-align: left; border: ' + (on ? '2px solid #1A1A1A' : '1px solid #D0D0CC');
+    return { locked: free, classicOn: String(cur === 'classic'), magOn: String(cur === 'mag'), classicStyle: card(cur === 'classic'), magStyle: card(cur === 'mag'),
+      pickClassic: () => this.setState({ style: 'classic', upsell: false, pub: false }),
+      pickMag: () => free ? this.setState({ upsell: true }) : this.setState({ style: 'mag', pub: false }),
+      upsell: free && s.upsell, showMag: !free && cur === 'mag',
+      issue: s.issue, setIssue: (e) => this.setState({ issue: e.target.value, pub: false }),
+      covers: ['Square-toe loafer', 'Slingback', 'Penny loafer'].map((label) => ({ label, on: String(s.cover === label), pick: () => this.setState({ cover: label, pub: false }),
+        style: 'height: 34px; padding: 0 14px; border-radius: 17px; font-size: 12px; cursor: pointer; ' + (s.cover === label ? 'border: 1px solid #1A1A1A; background: #1A1A1A; color: #FFFFFF' : 'border: 1px solid #D0D0CC; background: transparent; color: #1A1A1A') })),
+      publish: () => this.setState({ pub: true }), pubLabel: s.pub ? 'Published ✓' : 'Publish storefront' };
+  }
+}
+</script>
+</body>
+</html>

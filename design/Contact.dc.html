@@ -1,0 +1,101 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>POSECLIP · Contact us</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+button,textarea{font-family:inherit}
+textarea::placeholder{color:#6B6B66}
+
+:root{--snappy:linear(0, 0.022, 0.078, 0.154, 0.24, 0.331, 0.42, 0.505, 0.583, 0.654, 0.716, 0.77, 0.817, 0.856, 0.888, 0.915, 0.937, 0.954, 0.968, 0.979, 0.987, 0.993, 0.997, 1.001, 1.003, 1.004, 1.005, 1.005, 1.004, 1.003, 1.002, 1);--smooth:linear(0, 0.024, 0.082, 0.159, 0.245, 0.331, 0.415, 0.493, 0.564, 0.628, 0.684, 0.733, 0.775, 0.812, 0.843, 0.869, 0.891, 0.91, 0.926, 0.939, 0.949, 0.958, 0.966, 0.972, 0.977, 0.981, 0.985, 0.988, 0.99, 0.993, 0.996, 1);--bouncy:linear(0, 0.032, 0.111, 0.219, 0.341, 0.465, 0.582, 0.689, 0.782, 0.859, 0.922, 0.97, 1.005, 1.029, 1.044, 1.052, 1.054, 1.053, 1.048, 1.043, 1.036, 1.029, 1.023, 1.017, 1.012, 1.008, 1.004, 1.002, 1, 0.998, 0.998, 0.997, 0.997, 0.998, 1)}
+@keyframes iosRise{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+@keyframes iosSheet{from{translate:0 100%}to{translate:0 0}}@keyframes iosFade{from{opacity:0}to{opacity:1}}
+.ios-in>*{animation:iosRise 610ms var(--smooth) 40ms both}.ios-in>*:nth-child(2){animation-delay:85ms}.ios-in>*:nth-child(3){animation-delay:130ms}.ios-in>*:nth-child(4){animation-delay:175ms}.ios-in>*:nth-child(5){animation-delay:220ms}.ios-in>*:nth-child(6){animation-delay:265ms}.ios-in>*:nth-child(7){animation-delay:310ms}.ios-in>*:nth-child(8){animation-delay:355ms}.ios-in>*:nth-child(9){animation-delay:400ms}.ios-in>*:nth-child(n+10){animation-delay:400ms}
+.ios-sheet{animation:iosSheet 610ms var(--smooth) both}.ios-scrim{animation:iosFade 380ms ease-out both}
+a,button,[role=button]{transition:scale 380ms var(--snappy),opacity 200ms,background-color 250ms,color 250ms;-webkit-tap-highlight-color:transparent}
+a:not(.ios-scrim):active,button:active{scale:.97}.ios-tab:active{scale:.9}
+[role=switch],[role=radio],[role=tab],[aria-pressed]{transition:background-color 250ms,color 250ms,border-color 250ms,scale 380ms var(--snappy)}[role=switch]>span{transition:transform 380ms var(--bouncy),translate 380ms var(--bouncy),left 380ms var(--bouncy),margin 380ms var(--bouncy)}
+*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+@media (prefers-reduced-motion: reduce){.ios-in>*,.ios-sheet,.ios-scrim{animation:none}a,button{transition:none}}
+/*GLOBALHIT*/:where(a[href],button):not([style*="position"]):not(:has([style*="position: absolute"])){position:relative}:where(a[href],button):is([style*="position"],:not(:has([style*="position: absolute"])))::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+</style>
+</helmet>
+<div style="position: relative; width: var(--dw, 390px); height: var(--dh, 844px); overflow: hidden; background: #FFFFFF; color: #1A1A1A; font-family: Jost, system-ui, sans-serif">
+  <div class="ios-in" style="position: absolute; inset: 0 0 118px 0; overflow-y: auto">
+    <header style="display: flex; align-items: center; padding: 59px 16px 0 4px">
+      <a href="Help.dc.html" aria-label="Back to help" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.5" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
+    </header>
+    <div style="padding: 4px 16px 0">
+      <h1 style="margin: 0; font-weight: 300; font-size: 36px; line-height: 1.05">Contact us</h1>
+      <p style="margin: 6px 0 0; font-size: 14px; color: #3A3A37">A real person on the POSECLIP team will reply in your inbox.</p>
+    </div>
+
+    <fieldset style="border: 0; margin: 20px 16px 0; padding: 0">
+      <legend style="padding: 0; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase">What’s it about?</legend>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px">
+        <sc-for list="{{topics}}" as="t" hint-placeholder-count="6">
+          <button type="button" onClick="{{t.pick}}" aria-pressed="{{t.pressed}}" style="{{t.style}}">{{t.label}}</button>
+        </sc-for>
+      </div>
+    </fieldset>
+
+    <sc-if value="{{isOrder}}" hint-placeholder-val="{{ true }}">
+      <section aria-label="Pick an order" style="margin: 20px 16px 0">
+        <span style="font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase">Which order?</span>
+        <div style="margin-top: 10px; display: flex; align-items: center; gap: 12px; padding: 12px; border: 1px solid #1A1A1A; border-radius: 12px">
+          <span style="width: 48px; height: 48px; background: #F2F2EF; display: flex; align-items: center; justify-content: center"><svg width="36" height="28" viewBox="0 0 64 48" fill="none" stroke="#1A1A1A" stroke-width="1.4" aria-hidden="true"><path d="M22 8 L32 13 L42 8 L54 16 L50 40 L43 38 L43 44 L21 44 L21 38 L14 40 L10 16 Z"></path></svg></span>
+          <span style="flex: 1; display: flex; flex-direction: column"><span style="font-size: 14px">PC-48213 · Blazer + trouser</span><span style="font-size: 12px; color: #5F5F5B">Maison Verre · In transit</span></span>
+          <span style="font-size: 11px; color: #5F5F5B">Change</span>
+        </div>
+      </section>
+    </sc-if>
+
+    <form style="margin: 20px 16px 0; display: flex; flex-direction: column; gap: 12px">
+      <label style="display: flex; flex-direction: column; gap: 8px; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase">Tell us more
+        <textarea rows="5" placeholder="What happened, and what would make it right?" style="min-height: 130px; border: 1px solid #D0D0CC; border-radius: 12px; padding: 12px; font-size: 15px; letter-spacing: 0; text-transform: none; line-height: 1.45; color: #1A1A1A; resize: none"></textarea>
+      </label>
+      <button type="button" onClick="{{upPick}}" aria-pressed="{{upPressed}}" style="height: 48px; border: 1.5px dashed #8E8E88; border-radius: 12px; background: #F7F7F5; display: flex; align-items: center; justify-content: center; gap: 8px; font-size: 13px; cursor: pointer; color: #1A1A1A"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.5" aria-hidden="true"><path d="M21 11l-9 9a5 5 0 01-7-7l9-9a3.5 3.5 0 015 5l-9 9a2 2 0 01-3-3l8-8"></path></svg>{{upLabel}}</button>
+    </form>
+
+    <section aria-label="Email us directly" style="margin: 22px 16px 0; border-top: 1px solid #1A1A1A"><span style="display: block; padding: 10px 0 4px; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #5F5F5B">Or email the right team</span><a href="mailto:support@poseclip.com" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 48px; border-bottom: 1px solid #E6E6E3; font-size: 14px"><span>Orders, returns and your account</span><span style="font-size: 13px; color: #5F5F5B">support@poseclip.com</span></a><a href="mailto:sellers@poseclip.com" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 48px; border-bottom: 1px solid #E6E6E3; font-size: 14px"><span>Selling and creator payouts</span><span style="font-size: 13px; color: #5F5F5B">sellers@poseclip.com</span></a><a href="mailto:billing@poseclip.com" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 48px; border-bottom: 1px solid #E6E6E3; font-size: 14px"><span>Seller Hub Pro billing</span><span style="font-size: 13px; color: #5F5F5B">billing@poseclip.com</span></a><a href="mailto:tax@poseclip.com" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 48px; border-bottom: 1px solid #E6E6E3; font-size: 14px"><span>Creator tax forms</span><span style="font-size: 13px; color: #5F5F5B">tax@poseclip.com</span></a><a href="mailto:safety@poseclip.com" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 48px; border-bottom: 1px solid #E6E6E3; font-size: 14px"><span>Safety and Take It Down</span><span style="font-size: 13px; color: #5F5F5B">safety@poseclip.com</span></a><a href="mailto:privacy@poseclip.com" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 48px; border-bottom: 1px solid #E6E6E3; font-size: 14px"><span>Privacy and your data</span><span style="font-size: 13px; color: #5F5F5B">privacy@poseclip.com</span></a><a href="mailto:security@poseclip.com" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 48px; border-bottom: 1px solid #E6E6E3; font-size: 14px"><span>Report a security issue</span><span style="font-size: 13px; color: #5F5F5B">security@poseclip.com</span></a><a href="mailto:legal@poseclip.com" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 48px; border-bottom: 1px solid #E6E6E3; font-size: 14px"><span>Legal notices</span><span style="font-size: 13px; color: #5F5F5B">legal@poseclip.com</span></a><a href="mailto:copyright@poseclip.com" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 48px; border-bottom: 1px solid #E6E6E3; font-size: 14px"><span>Copyright (DMCA)</span><span style="font-size: 13px; color: #5F5F5B">copyright@poseclip.com</span></a><a href="mailto:business@poseclip.com" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 48px; border-bottom: 1px solid #E6E6E3; font-size: 14px"><span>Brands, partnerships and advertising</span><span style="font-size: 13px; color: #5F5F5B">business@poseclip.com</span></a><a href="mailto:press@poseclip.com" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 48px; border-bottom: 1px solid #E6E6E3; font-size: 14px"><span>Press</span><span style="font-size: 13px; color: #5F5F5B">press@poseclip.com</span></a><a href="mailto:hello@poseclip.com" style="display: flex; justify-content: space-between; align-items: center; gap: 10px; min-height: 48px; border-bottom: 1px solid #E6E6E3; font-size: 14px"><span>Anything else</span><span style="font-size: 13px; color: #5F5F5B">hello@poseclip.com</span></a><p style="margin: 12px 0 0; font-size: 12px; line-height: 1.5; color: #5F5F5B">Phone: <a href="tel:+18444569624" style="text-decoration: underline; text-underline-offset: 2px">844-456-9624</a> · POSECLIP LLC, a Monexiom Holdings Inc. company, 618 East South Street, Suite 500, Orlando, FL 32801. Receipts come from receipts@poseclip.com and account messages from notifications@poseclip.com. Those addresses can’t receive replies, so write to support instead.</p></section>
+    <section style="margin: 24px 16px 28px; border-top: 1px solid #1A1A1A">
+      <a href="FAQ.dc.html" style="display: flex; justify-content: space-between; align-items: center; min-height: 52px; border-bottom: 1px solid #E6E6E3; font-size: 15px">Check the FAQ first<span aria-hidden="true">›</span></a>
+      <a href="Block.dc.html" style="display: flex; justify-content: space-between; align-items: center; min-height: 52px; border-bottom: 1px solid #E6E6E3; font-size: 15px">Report or block an account<span aria-hidden="true">›</span></a>
+    </section>
+  </div>
+
+  <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 118px; padding: 12px 16px 0; box-sizing: border-box; border-top: 1px solid #E6E6E3; background: #FFFFFF; display: flex; flex-direction: column; gap: 6px">
+    <button onClick="{{send}}" style="{{ctaStyle}}">{{ctaLabel}}</button>
+    <span style="font-size: 11px; color: #5F5F5B; text-align: center">{{note}}</span>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { topic: 'An order', sent: false }; }
+  _up() {
+    const s = this.state;
+    const topics = ['An order', 'Returns', 'My account', 'Tagging', 'Selling', 'Safety'].map((label) => ({ label, pressed: s.topic === label ? 'true' : 'false', pick: () => this.setState({ topic: label }),
+      style: 'height: 38px; padding: 0 14px; border-radius: 19px; font-size: 13px; cursor: pointer; ' + (s.topic === label ? 'border: 1px solid #1A1A1A; background: #1A1A1A; color: #FFFFFF' : 'border: 1px solid #D0D0CC; background: transparent; color: #1A1A1A') }));
+    return { topics, isOrder: s.topic === 'An order' || s.topic === 'Returns',
+      send: () => this.setState({ sent: !s.sent }),
+      ctaLabel: s.sent ? 'Sent ✓' : 'Send message',
+      note: s.sent ? 'We’ll reply in your inbox, usually within a day.' : 'Replies arrive in your POSECLIP inbox.',
+      ctaStyle: 'height: 50px; border-radius: 25px; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; ' + (s.sent ? 'border: 1px solid #1A1A1A; background: #FFFFFF; color: #1A1A1A' : 'border: 0; background: #1A1A1A; color: #FFFFFF') };
+  }
+  renderVals() {
+    const st = this.state || {};
+    return Object.assign({}, this._up(), { upPick: () => this.setState({ up: !st.up }), upPressed: st.up ? 'true' : 'false', upLabel: st.up ? 'screenshot.png attached ✓' : 'Attach a screenshot' });
+  }
+}
+</script>
+</body>
+</html>

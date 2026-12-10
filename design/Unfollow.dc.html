@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>POSECLIP · Unfollow</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+
+:root{--snappy:linear(0, 0.022, 0.078, 0.154, 0.24, 0.331, 0.42, 0.505, 0.583, 0.654, 0.716, 0.77, 0.817, 0.856, 0.888, 0.915, 0.937, 0.954, 0.968, 0.979, 0.987, 0.993, 0.997, 1.001, 1.003, 1.004, 1.005, 1.005, 1.004, 1.003, 1.002, 1);--smooth:linear(0, 0.024, 0.082, 0.159, 0.245, 0.331, 0.415, 0.493, 0.564, 0.628, 0.684, 0.733, 0.775, 0.812, 0.843, 0.869, 0.891, 0.91, 0.926, 0.939, 0.949, 0.958, 0.966, 0.972, 0.977, 0.981, 0.985, 0.988, 0.99, 0.993, 0.996, 1);--bouncy:linear(0, 0.032, 0.111, 0.219, 0.341, 0.465, 0.582, 0.689, 0.782, 0.859, 0.922, 0.97, 1.005, 1.029, 1.044, 1.052, 1.054, 1.053, 1.048, 1.043, 1.036, 1.029, 1.023, 1.017, 1.012, 1.008, 1.004, 1.002, 1, 0.998, 0.998, 0.997, 0.997, 0.998, 1)}
+@keyframes iosRise{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+@keyframes iosSheet{from{translate:0 100%}to{translate:0 0}}@keyframes iosFade{from{opacity:0}to{opacity:1}}
+.ios-in>*{animation:iosRise 610ms var(--smooth) 40ms both}.ios-in>*:nth-child(2){animation-delay:85ms}.ios-in>*:nth-child(3){animation-delay:130ms}.ios-in>*:nth-child(4){animation-delay:175ms}.ios-in>*:nth-child(5){animation-delay:220ms}.ios-in>*:nth-child(6){animation-delay:265ms}.ios-in>*:nth-child(7){animation-delay:310ms}.ios-in>*:nth-child(8){animation-delay:355ms}.ios-in>*:nth-child(9){animation-delay:400ms}.ios-in>*:nth-child(n+10){animation-delay:400ms}
+.ios-sheet{animation:iosSheet 610ms var(--smooth) both}.ios-scrim{animation:iosFade 380ms ease-out both}
+a,button,[role=button]{transition:scale 380ms var(--snappy),opacity 200ms,background-color 250ms,color 250ms;-webkit-tap-highlight-color:transparent}
+a:not(.ios-scrim):active,button:active{scale:.97}.ios-tab:active{scale:.9}
+[role=switch],[role=radio],[role=tab],[aria-pressed]{transition:background-color 250ms,color 250ms,border-color 250ms,scale 380ms var(--snappy)}[role=switch]>span{transition:transform 380ms var(--bouncy),translate 380ms var(--bouncy),left 380ms var(--bouncy),margin 380ms var(--bouncy)}
+*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+@media (prefers-reduced-motion: reduce){.ios-in>*,.ios-sheet,.ios-scrim{animation:none}a,button{transition:none}}
+/*GLOBALHIT*/:where(a[href],button):not([style*="position"]):not(:has([style*="position: absolute"])){position:relative}:where(a[href],button):is([style*="position"],:not(:has([style*="position: absolute"])))::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+</style>
+</helmet>
+<div style="position: relative; width: var(--dw, 390px); height: var(--dh, 844px); overflow: hidden; background: #FFFFFF; color: #1A1A1A; font-family: Jost, system-ui, sans-serif">
+  <div aria-hidden="true" style="position: absolute; inset: 0">
+    <div style="position: relative; height: 360px; background: #D6D1C8"><span style="position: absolute; left: 0; right: 0; bottom: 0; height: 22%; background: #2B2A28"></span><span style="position: absolute; left: 16px; top: 70px; font-size: 42px; font-weight: 300; line-height: .95">Maison<br>Verre</span></div>
+    <div style="padding: 16px; font-size: 14px; color: #3A3A37">Soft tailoring cut in Italian wool.</div>
+  </div>
+  <a class="ios-scrim" href="Designer.dc.html" aria-label="Cancel" style="position: absolute; inset: 0; background: rgba(17,17,17,.5); display: block"></a>
+
+  <sc-if value="{{ask}}" hint-placeholder-val="{{ true }}">
+    <section class="ios-sheet" role="dialog" aria-label="Unfollow Maison Verre" style="position: absolute; left: 0; right: 0; bottom: 0; background: #FFFFFF; border-radius: 22px 22px 0 0; padding: 10px 20px 40px; display: flex; flex-direction: column; gap: 14px">
+      <div style="display: flex; justify-content: center"><span style="width: 40px; height: 4px; border-radius: 2px; background: #D0D0CC"></span></div>
+      <div style="display: flex; align-items: center; gap: 12px">
+        <span aria-hidden="true" style="width: 52px; height: 52px; border-radius: 50%; background: #1A1A1A; color: #FFFFFF; font-size: 14px; display: flex; align-items: center; justify-content: center">MV</span>
+        <span style="display: flex; flex-direction: column"><span style="font-size: 20px; font-weight: 300">Unfollow Maison Verre?</span><span style="font-size: 12px; color: #5F5F5B">Following since March · 3 pieces saved</span></span>
+      </div>
+      <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #3A3A37">Their runway clips and new pieces will stop showing in your feed. Looks you’ve saved stay in your lookbooks.</p>
+
+      <div style="border-top: 1px solid #1A1A1A">
+        <span style="display: block; padding: 12px 0 4px; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #5F5F5B">Or keep following, but quieter</span>
+        <label style="display: flex; align-items: center; justify-content: space-between; min-height: 50px; border-bottom: 1px solid #E6E6E3; font-size: 15px">
+          <span style="display: flex; flex-direction: column"><span>Mute in feed</span><span style="font-size: 12px; color: #5F5F5B">Hide their posts, keep the follow</span></span>
+          <input type="checkbox" checked="{{mute}}" onChange="{{toggleMute}}" style="width: 20px; height: 20px; accent-color: #1A1A1A">
+        </label>
+        <label style="display: flex; align-items: center; justify-content: space-between; min-height: 50px; border-bottom: 1px solid #E6E6E3; font-size: 15px">
+          <span style="display: flex; flex-direction: column"><span>Runway alerts</span><span style="font-size: 12px; color: #5F5F5B">Notify me when a show goes live</span></span>
+          <input type="checkbox" checked="{{alerts}}" onChange="{{toggleAlerts}}" style="width: 20px; height: 20px; accent-color: #1A1A1A">
+        </label>
+      </div>
+
+      <button onClick="{{unfollow}}" style="height: 52px; border-radius: 26px; border: 1px solid #1A1A1A; background: #1A1A1A; color: #FFFFFF; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer">Unfollow</button>
+      <a href="Designer.dc.html" style="height: 48px; display: flex; align-items: center; justify-content: center; font-size: 11px; letter-spacing: 2px; text-transform: uppercase">{{keepLabel}}</a>
+    </section>
+  </sc-if>
+
+  <sc-if value="{{done}}" hint-placeholder-val="{{ false }}">
+    <div role="status" style="position: absolute; left: 16px; right: 16px; bottom: 34px; padding: 14px 16px; border-radius: 14px; background: #111111; color: #FFFFFF; display: flex; align-items: center; justify-content: space-between; gap: 10px">
+      <span style="font-size: 14px">You unfollowed Maison Verre</span>
+      <button onClick="{{undo}}" style="height: 40px; padding: 0 12px; border: 0; background: transparent; color: #FFFFFF; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; text-decoration: underline; cursor: pointer">Undo</button>
+    </div>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { gone: false, mute: false, alerts: true }; }
+  renderVals() {
+    const s = this.state;
+    return {
+      ask: !s.gone, done: s.gone, mute: s.mute, alerts: s.alerts,
+      toggleMute: () => this.setState({ mute: !s.mute }),
+      toggleAlerts: () => this.setState({ alerts: !s.alerts }),
+      keepLabel: s.mute ? 'Save and keep following' : 'Keep following',
+      unfollow: () => this.setState({ gone: true }),
+      undo: () => this.setState({ gone: false })
+    };
+  }
+}
+</script>
+</body>
+</html>

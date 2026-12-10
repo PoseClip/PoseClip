@@ -1,0 +1,87 @@
+{
+  "expo": {
+    "name": "POSECLIP",
+    "slug": "poseclip",
+    "version": "1.0.0",
+    "scheme": "poseclip",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "backgroundColor": "#111111",
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#111111"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.poseclip.app",
+      "requireFullScreen": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "POSECLIP uses the camera to shoot your look from six angles.",
+        "NSMicrophoneUsageDescription": "POSECLIP records sound with your clips so you can add your own audio.",
+        "NSPhotoLibraryUsageDescription": "POSECLIP opens your photo library so you can post looks you already shot.",
+        "NSPhotoLibraryAddUsageDescription": "POSECLIP saves your edited clips to your photo library when you ask it to.",
+        "NSFaceIDUsageDescription": "POSECLIP uses Face ID to unlock the app and to confirm sign-in with your passkey.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "com.poseclip.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#111111",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static",
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-secure-store",
+      "expo-web-browser",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 150,
+          "resizeMode": "contain",
+          "backgroundColor": "#111111"
+        }
+      ],
+      [
+        "react-native-vision-camera",
+        {
+          "cameraPermissionText": "POSECLIP uses the camera to shoot your look from six angles.",
+          "enableMicrophonePermission": true,
+          "microphonePermissionText": "POSECLIP records sound with your clips so you can add your own audio."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "POSECLIP opens your photo library so you can post looks you already shot."
+        }
+      ],
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "POSECLIP uses Face ID to unlock the app and to confirm sign-in with your passkey."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#111111"
+        }
+      ]
+    ]
+  }
+}

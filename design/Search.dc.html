@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>POSECLIP · Search</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+button,input{font-family:inherit}
+input::placeholder{color:#6B6B66}
+
+:root{--snappy:linear(0, 0.022, 0.078, 0.154, 0.24, 0.331, 0.42, 0.505, 0.583, 0.654, 0.716, 0.77, 0.817, 0.856, 0.888, 0.915, 0.937, 0.954, 0.968, 0.979, 0.987, 0.993, 0.997, 1.001, 1.003, 1.004, 1.005, 1.005, 1.004, 1.003, 1.002, 1);--smooth:linear(0, 0.024, 0.082, 0.159, 0.245, 0.331, 0.415, 0.493, 0.564, 0.628, 0.684, 0.733, 0.775, 0.812, 0.843, 0.869, 0.891, 0.91, 0.926, 0.939, 0.949, 0.958, 0.966, 0.972, 0.977, 0.981, 0.985, 0.988, 0.99, 0.993, 0.996, 1);--bouncy:linear(0, 0.032, 0.111, 0.219, 0.341, 0.465, 0.582, 0.689, 0.782, 0.859, 0.922, 0.97, 1.005, 1.029, 1.044, 1.052, 1.054, 1.053, 1.048, 1.043, 1.036, 1.029, 1.023, 1.017, 1.012, 1.008, 1.004, 1.002, 1, 0.998, 0.998, 0.997, 0.997, 0.998, 1)}
+@keyframes iosRise{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+@keyframes iosSheet{from{translate:0 100%}to{translate:0 0}}@keyframes iosFade{from{opacity:0}to{opacity:1}}
+.ios-in>*{animation:iosRise 610ms var(--smooth) 40ms both}.ios-in>*:nth-child(2){animation-delay:85ms}.ios-in>*:nth-child(3){animation-delay:130ms}.ios-in>*:nth-child(4){animation-delay:175ms}.ios-in>*:nth-child(5){animation-delay:220ms}.ios-in>*:nth-child(6){animation-delay:265ms}.ios-in>*:nth-child(7){animation-delay:310ms}.ios-in>*:nth-child(8){animation-delay:355ms}.ios-in>*:nth-child(9){animation-delay:400ms}.ios-in>*:nth-child(n+10){animation-delay:400ms}
+.ios-sheet{animation:iosSheet 610ms var(--smooth) both}.ios-scrim{animation:iosFade 380ms ease-out both}
+a,button,[role=button]{transition:scale 380ms var(--snappy),opacity 200ms,background-color 250ms,color 250ms;-webkit-tap-highlight-color:transparent}
+a:not(.ios-scrim):active,button:active{scale:.97}.ios-tab:active{scale:.9}
+[role=switch],[role=radio],[role=tab],[aria-pressed]{transition:background-color 250ms,color 250ms,border-color 250ms,scale 380ms var(--snappy)}[role=switch]>span{transition:transform 380ms var(--bouncy),translate 380ms var(--bouncy),left 380ms var(--bouncy),margin 380ms var(--bouncy)}
+*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+@media (prefers-reduced-motion: reduce){.ios-in>*,.ios-sheet,.ios-scrim{animation:none}a,button{transition:none}}
+/*GLOBALHIT*/:where(a[href],button):not([style*="position"]):not(:has([style*="position: absolute"])){position:relative}:where(a[href],button):is([style*="position"],:not(:has([style*="position: absolute"])))::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+</style>
+</helmet>
+<div style="position: relative; width: var(--dw, 390px); height: var(--dh, 844px); overflow: hidden; background: #FFFFFF; color: #1A1A1A; font-family: Jost, system-ui, sans-serif">
+  <div class="ios-in" style="position: absolute; inset: 0 0 84px 0; overflow-y: auto; overflow-x: hidden">
+    <header style="display: flex; align-items: center; gap: 6px; padding: 59px 16px 0 4px">
+      <a href="Main.dc.html" aria-label="Back to feed" style="width: 44px; height: 44px; flex: none; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.5" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
+      <label style="flex: 1; height: 44px; border-radius: 22px; background: #F2F2EF; display: flex; align-items: center; gap: 8px; padding: 0 14px">
+        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+        <span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search</span>
+        <input type="search" placeholder="Looks, designers, pieces, runways" style="flex: 1; border: 0; background: transparent; font-size: 15px; color: #1A1A1A; outline-offset: 4px">
+      </label>
+    </header>
+
+    <a href="Occasion.dc.html" style="margin: 4px 16px 14px; padding: 14px; border-radius: 14px; background: #F2F1EE; color: #1A1A1A; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #5F5F5B">Wearing it to…</span><span style="font-size: 18px; font-weight: 300">Wedding guest · Interview · First date · Art Basel</span><span style="font-size: 12px; color: #5F5F5B">Search by your event, city and that day’s weather</span></a><a href="BuiltLikeMe.dc.html" style="margin: 0 16px 14px; min-height: 48px; padding: 0 14px; border-radius: 24px; border: 1px solid #1A1A1A; color: #1A1A1A; display: flex; align-items: center; justify-content: space-between; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase">People built like me · filter by height, size, fit<span aria-hidden="true">›</span></a><a href="Product.dc.html" aria-label="Sponsored listing: Halden square-toe loafer, $325, in your size 8" style="margin: 0 16px 14px; padding: 10px 12px; border-radius: 14px; border: 1px solid #E6E6E3; color: #1A1A1A; display: grid; grid-template-columns: 56px minmax(0, 1fr); gap: 12px; align-items: center"><span aria-hidden="true" style="width: 56px; height: 56px; border-radius: 10px; background: #D6D1C8; display: flex; align-items: center; justify-content: center"><svg width="40" height="24" viewBox="0 0 64 44"><path d="M6 34 Q6 22 20 22 H34 Q42 22 48 28 L58 32 V38 H6 Z" fill="#3B2C24"></path></svg></span><span style="display: flex; flex-direction: column; gap: 3px"><span style="align-self: flex-start; height: 18px; padding: 0 7px; border-radius: 9px; border: 1px solid #8E2A22; color: #8E2A22; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; display: flex; align-items: center">Sponsored · in your size</span><span style="font-size: 14px">Halden square-toe loafer · $325</span><span style="font-size: 12px; color: #5F5F5B">Size 8 in stock · 9 of 11 people built like you kept it</span></span></a><div role="group" aria-label="Filter" style="display: flex; gap: 8px; padding: 14px 16px 0; overflow-x: auto">
+      <sc-for list="{{chips}}" as="c" hint-placeholder-count="5">
+        <button onClick="{{c.pick}}" aria-pressed="{{c.pressed}}" style="{{c.style}}">{{c.label}}</button>
+      </sc-for>
+    </div>
+
+    <section aria-label="Trending angles" style="padding: 22px 0 0">
+      <div style="display: flex; justify-content: space-between; align-items: baseline; padding: 0 16px 10px">
+        <h2 style="margin: 0; font-weight: 300; font-size: 24px">Trending angles</h2>
+        <span style="font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #5F5F5B">This week</span>
+      </div>
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); grid-auto-rows: 150px; gap: 3px; margin: 0 10px; border-radius: 16px; overflow: hidden">
+        <sc-for list="{{trend}}" as="x" hint-placeholder-count="6">
+          <a href="Main.dc.html" aria-label="{{x.label}}" style="{{x.cell}}">
+            <span style="position: absolute; left: 0; right: 0; bottom: 0; height: 17%; background: {{x.floor}}"></span><span style="position: absolute; inset: 9% 0 5% 0; display: flex; justify-content: center; align-items: flex-end"><svg viewBox="0 0 200 480" aria-hidden="true" style="height: 100%; {{x.tf}}"><path d="M62 240 L100 240 L94 452 L62 452 Z M100 240 L138 240 L138 452 L106 452 Z" fill="{{x.p}}"></path><path d="M58 452 h38 v8 h-40 Z M104 452 h38 v8 h-38 Z" fill="#161616"></path><rect x="93" y="48" width="14" height="20" fill="{{x.skin}}"></rect><path d="M66 76 Q100 64 134 76 L144 252 L56 252 Z" fill="{{x.j}}"></path><path d="M88 74 L100 150 L112 74 Z" fill="{{x.tc}}"></path><path d="M66 78 L52 232 L64 236 L80 120 Z M134 78 L148 232 L136 236 L120 120 Z" fill="{{x.j}}"></path><ellipse cx="100" cy="34" rx="14" ry="17" fill="{{x.skin}}"></ellipse><path d="M85 30 Q86 13 100 13 Q115 13 115 30 Q110 21 100 21 Q90 21 85 30 Z" fill="#141210"></path></svg></span>
+            <sc-if value="{{x.plain}}" hint-placeholder-val="{{ true }}"><span style="position: absolute; top: 8px; left: 9px; font-size: 11px; letter-spacing: 1px; text-transform: uppercase">{{x.label}}</span></sc-if><sc-if value="{{x.multi}}" hint-placeholder-val="{{ false }}"><span style="position: absolute; top: 6px; left: 6px; height: 22px; padding: 0 7px 0 3px; border-radius: 11px; background: rgba(255,255,255,.94); display: flex; align-items: center; gap: 4px; font-size: 11px; letter-spacing: 0.9px; text-transform: uppercase; color: #1A1A1A; box-shadow: 0 1px 4px rgba(0,0,0,.12)"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12.94 3.05 A9 9 0 0 1 19.28 6.71" stroke="{{x.c0}}"></path><path d="M20.22 8.34 A9 9 0 0 1 20.22 15.66" stroke="{{x.c1}}"></path><path d="M19.28 17.29 A9 9 0 0 1 12.94 20.95" stroke="{{x.c2}}"></path><path d="M11.06 20.95 A9 9 0 0 1 4.72 17.29" stroke="{{x.c3}}"></path><path d="M3.78 15.66 A9 9 0 0 1 3.78 8.34" stroke="{{x.c4}}"></path><path d="M4.72 6.71 A9 9 0 0 1 11.06 3.05" stroke="{{x.c5}}"></path></svg><span style="font-weight: 600">6</span><span>{{x.angName}}</span></span><span aria-hidden="true" style="position: absolute; left: 5px; right: 5px; bottom: 5px; filter: drop-shadow(0 0 1px rgba(0,0,0,.6)); display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 2px"><span style="height: 3px; background: {{x.s0}}"></span><span style="height: 3px; background: {{x.s1}}"></span><span style="height: 3px; background: {{x.s2}}"></span><span style="height: 3px; background: {{x.s3}}"></span><span style="height: 3px; background: {{x.s4}}"></span><span style="height: 3px; background: {{x.s5}}"></span></span></sc-if>
+          </a>
+        </sc-for>
+      </div>
+    </section>
+
+    <section aria-label="Designers to know" style="padding: 26px 16px 0">
+      <div style="display: flex; justify-content: space-between; align-items: baseline; padding-bottom: 6px; border-bottom: 1px solid #1A1A1A">
+        <h2 style="margin: 0; font-weight: 300; font-size: 24px">Designers to know</h2>
+        <span style="font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #5F5F5B">Verified</span>
+      </div>
+      <sc-for list="{{designers}}" as="d" hint-placeholder-count="4">
+        <div style="display: flex; align-items: center; gap: 12px; padding: 12px 0; border-bottom: 1px solid #E6E6E3">
+          <a href="Designer.dc.html" style="flex: 1; display: flex; align-items: center; gap: 12px">
+            <span aria-hidden="true" style="width: 44px; height: 44px; border-radius: 50%; background: {{d.bg}}; color: {{d.fg}}; font-size: 12px; letter-spacing: 1px; display: flex; align-items: center; justify-content: center">{{d.mono}}</span>
+            <span style="display: flex; flex-direction: column">
+              <span style="font-size: 15px; font-weight: 500">{{d.name}}</span>
+              <span style="font-size: 12px; color: #5F5F5B">{{d.meta}}</span>
+            </span>
+          </a>
+          <button onClick="{{d.pick}}" aria-pressed="{{d.pressed}}" style="{{d.style}}">{{d.label}}</button>
+        </div>
+      </sc-for>
+    </section>
+
+    <section aria-label="Shop by piece" style="padding: 26px 16px 28px">
+      <h2 style="margin: 0 0 10px; font-weight: 300; font-size: 24px">Shop by piece</h2>
+      <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); border: 1px solid #1A1A1A">
+        <sc-for list="{{cats}}" as="c" hint-placeholder-count="6">
+          <a href="Product.dc.html" style="{{c.cell}}">
+            <svg width="52" height="40" viewBox="0 0 64 48" fill="none" stroke="#1A1A1A" stroke-width="1.3" stroke-linejoin="round" aria-hidden="true"><path d="{{c.icon}}"></path></svg>
+            <span style="font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase">{{c.label}}</span>
+          </a>
+        </sc-for>
+      </div>
+    </section>
+  </div>
+
+  <nav aria-label="Main" style="position: absolute; left: 0; right: 0; bottom: 0; height: 84px; background: rgba(17,17,17,.96); border-top: 1px solid #262624; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); align-items: start; padding: 0 8px 0; box-sizing: border-box; font-size: 11px; letter-spacing: 1px; text-transform: uppercase"><a href="Main.dc.html" aria-current="page" class="ios-tab" style="height: 48px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #FFFFFF; font-weight: 600"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="9" rx="1.5"></rect><rect x="13" y="4" width="7" height="5" rx="1.5"></rect><rect x="13" y="11" width="7" height="9" rx="1.5"></rect><rect x="4" y="15" width="7" height="5" rx="1.5"></rect></svg>Feed</a><a href="Runway.dc.html" class="ios-tab" style="height: 48px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #A8A8A2; font-weight: 500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21l3-18 3 18"></path><path d="M7.5 14h9"></path><circle cx="12" cy="3.5" r=".5"></circle></svg>Runway</a><a href="Capture.dc.html" aria-label="Shoot a new look" class="ios-tab" style="justify-self: center; width: 48px; height: 48px; margin-top: -8px; border-radius: 50%; background: #FFFFFF; box-shadow: 0 0 0 4px #111111; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></a><a href="Highlights.dc.html" class="ios-tab" style="height: 48px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #A8A8A2; font-weight: 500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h10l4 4v12H5z"></path><path d="M9 11h6M9 15h6"></path></svg>Editorial</a><a href="Profile.dc.html" class="ios-tab" style="height: 48px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #A8A8A2; font-weight: 500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg>Me</a></nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+const PAL = {
+  cream: { j: '#E4DDCD', tc: '#F6F4EE', p: '#E4DDCD', skin: '#5A3B2B', bg: '#CBCBC7', floor: '#2B2A28' },
+  leather: { j: '#5E3D2B', tc: '#EFEDE6', p: '#3B2C24', skin: '#5A3B2B', bg: '#CBCBC7', floor: '#2B2A28' },
+  black: { j: '#1A1A1A', tc: '#1A1A1A', p: '#1A1A1A', skin: '#D9AE90', bg: '#EDEDEA', floor: '#E1E1DD' },
+  oxblood: { j: '#6E1E24', tc: '#151515', p: '#1E1E1E', skin: '#D9AE90', bg: '#D6D1C8', floor: '#2B2A28' },
+  mint: { j: '#BFD8D2', tc: '#BFD8D2', p: '#2A2A2A', skin: '#8A5A3C', bg: '#E2E2DE', floor: '#2B2A28' },
+  stone: { j: '#BDB6A8', tc: '#2B2B2B', p: '#8C8478', skin: '#5A3B2B', bg: '#CBCBC7', floor: '#2B2A28' }
+};
+const ICON = {
+  jacket: 'M22 8 L32 13 L42 8 L54 16 L50 40 L43 38 L43 44 L21 44 L21 38 L14 40 L10 16 Z M32 13 L32 44',
+  top: 'M24 6 L28 6 Q32 12 36 6 L40 6 L40 14 Q44 18 44 24 L44 44 L20 44 L20 24 Q20 18 24 14 Z',
+  trousers: 'M20 6 H44 L48 44 H38 L32 18 L26 44 H16 Z',
+  loafer: 'M6 34 Q6 22 20 22 H34 Q42 22 48 28 L58 32 V38 H6 Z M20 26 H34',
+  glasses: 'M6 16 H58 M10 16 Q10 30 20 30 Q30 30 31 16 M33 16 Q34 30 44 30 Q54 30 54 16',
+  bag: 'M14 18 H50 L47 42 H17 Z M24 18 Q24 8 32 8 Q40 8 40 18'
+};
+const ANG = ['Front', 'Walk', 'Sit', '3/4', 'Back', 'Detail'];
+const TURN = ['', 'transform-origin: 50% 90%; transform: translateX(-5%) rotate(-3deg)', 'transform-origin: 50% 100%; transform: scaleY(.9)', 'transform-origin: 50% 90%; transform: scaleX(0.78)', 'transform-origin: 50% 90%; transform: scaleX(-1)', 'transform-origin: 50% 9%; transform: scale(2.3)'];
+const angleVals = (a) => { const o = { angName: ANG[a], turn: TURN[a] }; for (let i = 0; i < 6; i++) { o['c' + i] = i === a ? '#8E2A22' : '#1A1A1A'; o['s' + i] = i === a ? '#8E2A22' : (i < a ? '#FFFFFF' : 'rgba(255,255,255,.45)'); } return o; };
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { chip: 'All', follows: {}, a: 0 }; }
+  componentDidMount() { this.timer = setInterval(() => this.setState({ a: (this.state.a + 1) % 6 }), 1100); }
+  componentWillUnmount() { clearInterval(this.timer); }
+  renderVals() {
+    const s = this.state;
+    const chips = ['All', 'Tailoring', 'Denim', 'Runway', 'Evening', 'Street'].map((label) => ({
+      label, pressed: s.chip === label ? 'true' : 'false',
+      pick: () => this.setState({ chip: label }),
+      style: 'flex: none; height: 36px; padding: 0 14px; border-radius: 18px; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; cursor: pointer; ' + (s.chip === label ? 'border: 1px solid #1A1A1A; background: #1A1A1A; color: #FFFFFF' : 'border: 1px solid #D0D0CC; background: transparent; color: #1A1A1A')
+    }));
+    const tr = [['cream', 'Walk'], ['oxblood', 'Runway'], ['mint', 'Detail'], ['leather', 'Sit'], ['black', '360°'], ['stone', 'Back']];
+    const trend = tr.map(([k, label], i) => ({
+      ...PAL[k], label,
+      tf: label === 'Detail' ? 'transform-origin: 50% 9%; transform: scale(2.3)' : label === 'Back' ? 'transform-origin: 50% 90%; transform: scaleX(-1)' : '',
+      cell: 'position: relative; display: block; background: ' + PAL[k].bg + '; overflow: hidden' + (i === 0 ? '; grid-row: span 2' : '')
+    })).map((x, i) => (i === 0 || i === 4) ? { ...x, ...angleVals((s.a + i) % 6), tf: TURN[(s.a + i) % 6], multi: true, plain: false, label: x.label + ', six angles' } : { ...x, multi: false, plain: true });
+    const D = [
+      { key: 'mv', mono: 'MV', name: 'Maison Verre', meta: 'Tailoring · Paris · 1,284 looks', bg: '#1A1A1A', fg: '#FFFFFF' },
+      { key: 'la', mono: 'LA', name: 'Lune Atelier', meta: 'Shoes · Lisbon · 642 looks', bg: '#E4DDCD', fg: '#1A1A1A' },
+      { key: 'os', mono: 'OS', name: 'Ondine Studio', meta: 'Knitwear · Copenhagen · 508 looks', bg: '#BFD8D2', fg: '#1A1A1A' },
+      { key: 'kb', mono: 'KŌ', name: 'Kōbō', meta: 'Leather & denim · Osaka · 377 looks', bg: '#5E3D2B', fg: '#FFFFFF' }
+    ];
+    const designers = D.map((d) => {
+      const on = !!s.follows[d.key];
+      return { ...d, label: on ? 'Following' : 'Follow', pressed: on ? 'true' : 'false',
+        pick: () => this.setState({ follows: { ...s.follows, [d.key]: !on } }),
+        style: 'height: 34px; padding: 0 14px; border-radius: 17px; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; cursor: pointer; ' + (on ? 'border: 1px solid #1A1A1A; background: transparent; color: #1A1A1A' : 'border: 0; background: #1A1A1A; color: #FFFFFF') };
+    });
+    const C = [['Blazers', ICON.jacket], ['Knits', ICON.top], ['Trousers', ICON.trousers], ['Shoes', ICON.loafer], ['Eyewear', ICON.glasses], ['Bags', ICON.bag]];
+    const cats = C.map(([label, icon], i) => ({ label, icon, cell: 'display: flex; flex-direction: column; align-items: center; gap: 6px; padding: 14px 4px; ' + (i % 3 !== 2 ? 'border-right: 1px solid #1A1A1A; ' : '') + (i < 3 ? 'border-bottom: 1px solid #1A1A1A' : '') }));
+    return { chips, trend, designers, cats };
+  }
+}
+</script>
+</body>
+</html>

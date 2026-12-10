@@ -1,0 +1,171 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>POSECLIP · Runway</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+
+:root{--snappy:linear(0, 0.022, 0.078, 0.154, 0.24, 0.331, 0.42, 0.505, 0.583, 0.654, 0.716, 0.77, 0.817, 0.856, 0.888, 0.915, 0.937, 0.954, 0.968, 0.979, 0.987, 0.993, 0.997, 1.001, 1.003, 1.004, 1.005, 1.005, 1.004, 1.003, 1.002, 1);--smooth:linear(0, 0.024, 0.082, 0.159, 0.245, 0.331, 0.415, 0.493, 0.564, 0.628, 0.684, 0.733, 0.775, 0.812, 0.843, 0.869, 0.891, 0.91, 0.926, 0.939, 0.949, 0.958, 0.966, 0.972, 0.977, 0.981, 0.985, 0.988, 0.99, 0.993, 0.996, 1);--bouncy:linear(0, 0.032, 0.111, 0.219, 0.341, 0.465, 0.582, 0.689, 0.782, 0.859, 0.922, 0.97, 1.005, 1.029, 1.044, 1.052, 1.054, 1.053, 1.048, 1.043, 1.036, 1.029, 1.023, 1.017, 1.012, 1.008, 1.004, 1.002, 1, 0.998, 0.998, 0.997, 0.997, 0.998, 1)}
+@keyframes iosRise{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+@keyframes iosSheet{from{translate:0 100%}to{translate:0 0}}@keyframes iosFade{from{opacity:0}to{opacity:1}}
+.ios-in>*{animation:iosRise 610ms var(--smooth) 40ms both}.ios-in>*:nth-child(2){animation-delay:85ms}.ios-in>*:nth-child(3){animation-delay:130ms}.ios-in>*:nth-child(4){animation-delay:175ms}.ios-in>*:nth-child(5){animation-delay:220ms}.ios-in>*:nth-child(6){animation-delay:265ms}.ios-in>*:nth-child(7){animation-delay:310ms}.ios-in>*:nth-child(8){animation-delay:355ms}.ios-in>*:nth-child(9){animation-delay:400ms}.ios-in>*:nth-child(n+10){animation-delay:400ms}
+.ios-sheet{animation:iosSheet 610ms var(--smooth) both}.ios-scrim{animation:iosFade 380ms ease-out both}
+a,button,[role=button]{transition:scale 380ms var(--snappy),opacity 200ms,background-color 250ms,color 250ms;-webkit-tap-highlight-color:transparent}
+a:not(.ios-scrim):active,button:active{scale:.97}.ios-tab:active{scale:.9}
+[role=switch],[role=radio],[role=tab],[aria-pressed]{transition:background-color 250ms,color 250ms,border-color 250ms,scale 380ms var(--snappy)}[role=switch]>span{transition:transform 380ms var(--bouncy),translate 380ms var(--bouncy),left 380ms var(--bouncy),margin 380ms var(--bouncy)}
+*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+@media (prefers-reduced-motion: reduce){.ios-in>*,.ios-sheet,.ios-scrim{animation:none}a,button{transition:none}}
+/*GLOBALHIT*/:where(a[href],button):not([style*="position"]):not(:has([style*="position: absolute"])){position:relative}:where(a[href],button):is([style*="position"],:not(:has([style*="position: absolute"])))::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+</style>
+</helmet>
+<div style="position: relative; width: var(--dw, 390px); height: var(--dh, 844px); overflow: hidden; background: #0C0C0B; color: #FFFFFF; font-family: Jost, system-ui, sans-serif">
+  <svg width="390" height="844" viewBox="0 0 390 844" aria-hidden="true" style="position: absolute; inset: 0">
+    <ellipse cx="195" cy="250" rx="170" ry="120" fill="#1B1B19"></ellipse>
+    <polygon points="160,300 230,300 390,844 0,844" fill="#2A2926"></polygon>
+    <polygon points="190,300 200,300 230,844 160,844" fill="#33322E"></polygon>
+    <g fill="#161615">
+      <rect x="0" y="330" width="120" height="16" rx="8"></rect><rect x="0" y="380" width="96" height="18" rx="9"></rect><rect x="0" y="440" width="70" height="20" rx="10"></rect>
+      <rect x="270" y="330" width="120" height="16" rx="8"></rect><rect x="294" y="380" width="96" height="18" rx="9"></rect><rect x="320" y="440" width="70" height="20" rx="10"></rect>
+    </g>
+    <g fill="#F5F2EA" opacity=".85"><circle cx="60" cy="120" r="2"></circle><circle cx="130" cy="96" r="2"></circle><circle cx="195" cy="88" r="2"></circle><circle cx="260" cy="96" r="2"></circle><circle cx="330" cy="120" r="2"></circle></g>
+  </svg>
+  <sc-for list="{{model}}" as="f" hint-placeholder-count="1">
+    <div style="position: absolute; left: 0; right: 0; bottom: 190px; height: 460px; display: flex; justify-content: center; align-items: flex-end; transform-origin: 50% 100%; transform: {{f.scale}}"><svg viewBox="0 0 200 480" aria-hidden="true" style="height: 100%; {{f.tf}}"><path d="{{f.legL}}" fill="{{f.p}}"></path><path d="{{f.legR}}" fill="{{f.p}}"></path><path d="{{f.shoeL}}" fill="{{f.s}}"></path><path d="{{f.shoeR}}" fill="{{f.s}}"></path><rect x="93" y="48" width="14" height="20" fill="{{f.skin}}"></rect><path d="M84 58 Q100 52 116 58 L118 92 L82 92 Z" fill="{{f.tc}}"></path><path d="M60 76 Q100 62 140 76 L156 330 L44 330 Z" fill="{{f.j}}"></path><path d="M90 74 L100 130 L110 74 Z" fill="{{f.tc}}"></path><path d="M100 130 L100 330" stroke="rgba(0,0,0,.3)" stroke-width="1.2"></path><path d="{{f.armL}}" fill="{{f.j}}"></path><path d="{{f.armR}}" fill="{{f.j}}"></path><path d="{{f.handL}}" fill="{{f.skin}}"></path><path d="{{f.handR}}" fill="{{f.skin}}"></path><ellipse cx="100" cy="34" rx="14" ry="17" fill="{{f.skin}}"></ellipse><path d="M84 36 Q82 12 100 12 Q118 12 116 36 L118 60 L112 46 Q110 22 100 22 Q90 22 88 46 L82 60 Z" fill="#3A2418"></path></svg></div>
+  </sc-for>
+
+  <header style="position: absolute; top: 0; left: 0; right: 0; padding: 59px 16px 0">
+    <div style="display: flex; justify-content: space-between; align-items: center">
+      <nav aria-label="Feed type" style="display: flex; gap: 18px; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase">
+        <a href="Main.dc.html" style="height: 36px; display: flex; align-items: center; color: #A8A8A2">Looks</a>
+        <a href="Runway.dc.html" style="height: 36px; display: flex; align-items: center; font-weight: 600; border-bottom: 1px solid #FFFFFF">Runway</a>
+        <a href="Highlights.dc.html" style="height: 36px; display: flex; align-items: center; color: #A8A8A2">Reels</a>
+        <a href="Highlights.dc.html" style="height: 36px; display: flex; align-items: center; color: #A8A8A2">Editorial</a>
+      </nav>
+      <button onClick="{{toggleSound}}" aria-label="{{soundLabel}}" style="width: 44px; height: 44px; margin-right: -12px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.5" aria-hidden="true"><path d="M4 9h4l5-4v14l-5-4H4z"></path><path d="{{soundPath}}"></path></svg></button>
+    </div>
+    <div style="margin-top: 14px; display: flex; flex-direction: column; gap: 4px">
+      <span style="font-size: 11px; letter-spacing: 1.8px; text-transform: uppercase; color: #C9C9C3">Runway clip · Paris · FW26</span>
+      <h1 style="margin: 0; font-weight: 300; font-size: 36px; line-height: 1"><a href="Designer.dc.html">Maison Verre</a></h1>
+      <span style="font-size: 12px; color: #C9C9C3">Look {{lookNum}} / 32 · walked by ava.lune</span>
+    </div>
+  </header>
+
+  <div style="position: absolute; right: 8px; top: calc(420px - 844px + var(--dh, 844px)); display: flex; flex-direction: column; align-items: center; gap: 6px">
+    <button aria-label="Fire this clip" onClick="{{fire}}" aria-pressed="{{firedOn}}" style="width: 44px; height: 44px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2c.8 3.6 5 6 5 11a5 5 0 01-10 0c0-2.2 1.2-3.8 2.4-4.8-.1 2 .8 3.1 1.8 3.4.1-3-.9-6.3.8-9.6z" fill="{{fireFill}}" stroke="{{fireStroke}}" stroke-width="1.4" stroke-linejoin="round"></path></svg></button>
+    <span style="font-size: 11px; margin-top: -8px; color: {{fireStroke}}">{{fireCount}}</span>
+    <a href="Comments.dc.html" aria-label="Comments" style="width: 44px; height: 44px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="25" height="25" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.4" aria-hidden="true"><path d="M4 5h16v11H9l-5 4z"></path></svg></a>
+    <span style="font-size: 11px; margin-top: -8px">1.9k</span>
+    <button aria-label="Save" onClick="{{lbOpen}}" style="width: 44px; height: 44px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.4" aria-hidden="true"><path d="M6 3h12v18l-6-4-6 4z"></path></svg></button><button type="button" aria-label="Share" onClick="{{openShare}}" style="width: 44px; height: 44px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.5" aria-hidden="true"><path d="M4 12l16-8-6 16-3-6z"></path></svg></button>
+  </div>
+
+  <div style="position: absolute; left: 16px; right: 16px; bottom: 92px; display: flex; flex-direction: column; gap: 12px">
+    <div style="display: flex; gap: 6px">
+      <span style="height: 28px; padding: 0 10px; border-radius: 14px; border: 1px solid rgba(255,255,255,.4); display: flex; align-items: center; font-size: 11px">Oxblood coat $1,450</span>
+      <span style="height: 28px; padding: 0 10px; border-radius: 14px; border: 1px solid rgba(255,255,255,.4); display: flex; align-items: center; font-size: 11px">Wool trouser $410</span>
+    </div>
+    <div style="display: flex; align-items: center; gap: 10px">
+      <button onClick="{{togglePlay}}" aria-label="{{playLabel}}" style="width: 44px; height: 44px; margin-left: -12px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="16" height="16" viewBox="0 0 24 24" fill="#FFFFFF" aria-hidden="true"><path d="{{playIcon}}"></path></svg></button>
+      <div style="flex: 1; height: 2px; background: rgba(255,255,255,.25); position: relative"><span style="{{progress}}"></span></div>
+      <span style="font-size: 11px; color: #C9C9C3">{{time}}</span>
+    </div>
+    <a href="Product.dc.html" style="height: 48px; border-radius: 24px; background: #FFFFFF; color: #111111; display: flex; align-items: center; justify-content: space-between; padding: 0 20px; font-size: 11px; letter-spacing: 2px; text-transform: uppercase">
+      <span>Shop this runway look</span><span style="font-size: 14px; letter-spacing: .3px">$1,860</span>
+    </a>
+  </div>
+
+  <nav aria-label="Main" style="position: absolute; left: 0; right: 0; bottom: 0; height: 84px; background: rgba(17,17,17,.96); border-top: 1px solid #262624; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); align-items: start; padding: 0 8px 0; box-sizing: border-box; font-size: 11px; letter-spacing: 1px; text-transform: uppercase"><a href="Main.dc.html" class="ios-tab" style="height: 48px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #A8A8A2; font-weight: 500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="9" rx="1.5"></rect><rect x="13" y="4" width="7" height="5" rx="1.5"></rect><rect x="13" y="11" width="7" height="9" rx="1.5"></rect><rect x="4" y="15" width="7" height="5" rx="1.5"></rect></svg>Feed</a><a href="Runway.dc.html" aria-current="page" class="ios-tab" style="height: 48px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #FFFFFF; font-weight: 600"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21l3-18 3 18"></path><path d="M7.5 14h9"></path><circle cx="12" cy="3.5" r=".5"></circle></svg>Runway</a><a href="Capture.dc.html" aria-label="Shoot a new look" class="ios-tab" style="justify-self: center; width: 48px; height: 48px; margin-top: -8px; border-radius: 50%; background: #FFFFFF; box-shadow: 0 0 0 4px #111111; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></a><a href="Highlights.dc.html" class="ios-tab" style="height: 48px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #A8A8A2; font-weight: 500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h10l4 4v12H5z"></path><path d="M9 11h6M9 15h6"></path></svg>Editorial</a><a href="Profile.dc.html" class="ios-tab" style="height: 48px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #A8A8A2; font-weight: 500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg>Me</a></nav>
+
+<sc-if value="{{lbIsOpen}}" hint-placeholder-val="{{ false }}">
+  <div style="position: absolute; inset: 0; z-index: 60; display: flex; flex-direction: column; justify-content: flex-end; background: rgba(26,26,26,0.45); font-family: Jost, system-ui, sans-serif; color: #1A1A1A">
+    <button aria-label="Close" onClick="{{lbClose}}" style="flex: 1; border: 0; background: transparent; cursor: pointer"></button>
+    <div role="dialog" aria-label="Save to lookbook" style="background: #FFFFFF; border-radius: 24px 24px 0 0; padding: 10px 16px 28px; max-height: 78%; overflow-y: auto; box-sizing: border-box">
+      <span aria-hidden="true" style="display: block; width: 36px; height: 4px; border-radius: 2px; background: #D0D0CC; margin: 0 auto 12px"></span>
+      <div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-size: 22px; font-weight: 300">Save to lookbook</span><span style="font-size: 12px; color: #5F5F5B">{{lbCount}}</span></div>
+      <div role="group" aria-label="Lookbooks" style="margin-top: 8px">
+        <sc-for list="{{lbItems}}" as="b" hint-placeholder-count="4">
+          <button role="checkbox" aria-checked="{{b.on}}" onClick="{{b.flip}}" style="width: 100%; display: flex; align-items: center; gap: 12px; min-height: 60px; border: 0; border-bottom: 1px solid #E6E6E3; background: transparent; cursor: pointer; color: #1A1A1A; text-align: left; font-family: inherit">
+            <span aria-hidden="true" style="flex: none; width: 40px; height: 48px; border-radius: 6px; background: {{b.tone}}"></span>
+            <span style="flex: 1; display: flex; flex-direction: column"><span style="font-size: 15px">{{b.name}}</span><span style="font-size: 12px; color: #5F5F5B">{{b.meta}}</span></span>
+            <span style="{{b.box}}">{{b.mark}}</span>
+          </button>
+        </sc-for>
+      </div>
+      <sc-if value="{{lbNotNaming}}" hint-placeholder-val="{{ true }}"><button onClick="{{lbStartNew}}" style="width: 100%; display: flex; align-items: center; gap: 12px; min-height: 56px; border: 0; background: transparent; cursor: pointer; color: #1A1A1A; font-size: 15px; font-family: inherit; padding: 0"><span aria-hidden="true" style="width: 40px; height: 40px; border-radius: 6px; border: 1px dashed #8F8F8A; display: flex; align-items: center; justify-content: center; font-size: 20px">+</span>New lookbook</button></sc-if>
+      <sc-if value="{{lbNaming}}" hint-placeholder-val="{{ false }}"><div style="display: flex; gap: 8px; align-items: flex-end; padding: 10px 0">
+        <label style="flex: 1; display: flex; flex-direction: column; gap: 4px; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #5F5F5B">Name<input value="{{lbName}}" onInput="{{lbSetName}}" placeholder="e.g. Spring wedding" maxlength="40" style="height: 40px; border: 0; border-bottom: 1px solid #1A1A1A; font-size: 16px; font-family: inherit; outline: none; text-transform: none; letter-spacing: 0; color: #1A1A1A; background: transparent"></label>
+        <button onClick="{{lbCreate}}" style="height: 40px; padding: 0 16px; border-radius: 20px; border: 1px solid #1A1A1A; background: transparent; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; cursor: pointer; font-family: inherit">Create</button>
+      </div>
+      <button role="switch" aria-checked="{{lbPrivOn}}" onClick="{{lbFlipPriv}}" style="width: 100%; display: flex; justify-content: space-between; align-items: center; min-height: 40px; border: 0; background: transparent; padding: 0; font-size: 14px; color: #1A1A1A; cursor: pointer; font-family: inherit">Only I can see it<span style="{{lbSw}}"><span style="width: 18px; height: 18px; border-radius: 50%; background: #FFFFFF"></span></span></button></sc-if>
+      <button onClick="{{lbDone}}" style="margin-top: 14px; height: 52px; width: 100%; border-radius: 26px; border: 0; background: #1A1A1A; color: #FFFFFF; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; font-family: inherit">{{lbDoneLabel}}</button>
+    </div>
+  </div>
+</sc-if>
+<sc-if value="{{lbHasToast}}" hint-placeholder-val="{{ false }}"><button onClick="{{lbOpen}}" style="position: absolute; left: 16px; right: 16px; bottom: 124px; z-index: 55; min-height: 48px; padding: 0 16px; border-radius: 24px; border: 0; background: #1A1A1A; color: #FFFFFF; display: flex; align-items: center; justify-content: space-between; font-size: 13px; cursor: pointer; font-family: Jost, system-ui, sans-serif"><span>{{lbToast}}</span><span style="font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: #E8957A">Change</span></button></sc-if>
+<sc-if value="{{shareOpen}}" hint-placeholder-val="{{ false }}"><div onClick="{{closeShare}}" aria-hidden="true" style="position: absolute; inset: 0; z-index: 60; background: rgba(0,0,0,.42)"></div><div role="dialog" aria-modal="true" aria-label="{{shareTitle}}" style="position: absolute; left: 0; right: 0; bottom: 0; z-index: 61; padding: 18px 16px 34px; border-radius: 16px 16px 0 0; background: #FFFFFF; color: #1A1A1A; font-family: Jost, system-ui, sans-serif"><div style="display: flex; align-items: center; justify-content: space-between"><span style="font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #5F5F5B">{{shareTitle}}</span><button type="button" onClick="{{closeShare}}" aria-label="Close" style="width: 44px; height: 44px; margin-right: -12px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.6" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div><div style="margin-top: 8px; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 6px"><sc-for list="{{shareTargets}}" as="s" hint-placeholder-count="5"><button type="button" onClick="{{s.pick}}" style="border: 0; background: transparent; padding: 0; display: flex; flex-direction: column; align-items: center; gap: 6px; cursor: pointer; color: #1A1A1A"><span aria-hidden="true" style="width: 52px; height: 52px; border-radius: 26px; background: #F2F2EF; display: flex; align-items: center; justify-content: center; font-size: 13px; font-weight: 500">{{s.mono}}</span><span style="font-size: 11px">{{s.label}}</span></button></sc-for></div><a href="NewMessage.dc.html" style="margin-top: 16px; height: 48px; border: 1px solid #1A1A1A; border-radius: 24px; display: flex; align-items: center; justify-content: center; font-size: 11px; letter-spacing: 1.8px; text-transform: uppercase; color: #1A1A1A; text-decoration: none">Send in a POSECLIP message</a><p aria-live="polite" style="margin: 10px 0 0; min-height: 18px; text-align: center; font-size: 13px; color: #2E7D4F">{{shareMsg}}</p><p style="margin: 2px 0 0; text-align: center; font-size: 11px; line-height: 1.45; color: #5F5F5B">Shared links keep the “Earns commission” label on looks with paid tags.</p></div></sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+const CIRC = (x, y) => 'M' + (x - 6) + ' ' + y + ' a6 6 0 1 0 12 0 a6 6 0 1 0 -12 0';
+const WALK = { legL: 'M66 300 L100 300 L78 448 L56 444 Z', legR: 'M100 300 L134 300 L150 444 L126 450 Z', shoeL: 'M46 444 h32 v8 h-34 Z', shoeR: 'M122 448 h34 v8 h-32 Z', armL: 'M62 78 L40 230 L52 236 L78 120 Z', armR: 'M138 78 L156 236 L144 240 L122 120 Z', handL: CIRC(46, 242), handR: CIRC(150, 248) };
+const L = { j: '#6E1E24', tc: '#151515', p: '#1E1E1E', s: '#0E0E0E', skin: '#D9AE90' };
+
+const LB_BOOKS = [['Winter tailoring', 24, '#E4DDCD', false], ['Brown on brown', 11, '#D6D1C8', false], ['Wedding guest', 6, '#CBCBC7', false], ['Wishlist', 38, '#2B2A28', true]];
+const lbVals = (self) => { const st = Object.assign({ open: false, sel: [], extra: [], naming: false, name: '', priv: false, toast: '' }, self.state.lb || {});
+  const set = (o) => self.setState({ lb: Object.assign({}, st, o) }); const all = LB_BOOKS.concat(st.extra);
+  return { lbIsOpen: st.open, lbOpen: () => set({ open: true }), lbClose: () => set({ open: false }),
+    lbCount: all.length + ' lookbooks',
+    lbItems: all.map(([name, n, tone, priv], i) => { const on = st.sel.includes(i); return { name: name, tone: tone, on: String(on), mark: on ? '✓' : '',
+      meta: (n + (on ? 1 : 0)) + (n + (on ? 1 : 0) === 1 ? ' look' : ' looks') + (priv ? ' · only you' : ''),
+      flip: () => set({ sel: on ? st.sel.filter((x) => x !== i) : st.sel.concat(i) }),
+      box: 'flex: none; width: 24px; height: 24px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 13px; box-sizing: border-box; ' + (on ? 'background: #1A1A1A; color: #FFFFFF' : 'border: 1.5px solid #8F8F8A') }; }),
+    lbNaming: st.naming, lbNotNaming: !st.naming, lbStartNew: () => set({ naming: true }), lbName: st.name, lbSetName: (e) => set({ name: e.target.value }),
+    lbPrivOn: String(st.priv), lbFlipPriv: () => set({ priv: !st.priv }),
+    lbSw: 'width: 42px; height: 24px; border-radius: 12px; padding: 3px; box-sizing: border-box; display: flex; background: ' + (st.priv ? '#1A1A1A' : '#D0D0CC') + '; justify-content: ' + (st.priv ? 'flex-end' : 'flex-start'),
+    lbCreate: () => { const nm = (st.name || '').trim(); if (!nm) return; set({ extra: st.extra.concat([[nm, 0, '#F2F1EE', st.priv]]), sel: st.sel.concat(all.length), naming: false, name: '', priv: false }); },
+    lbDone: () => set({ open: false, naming: false, toast: st.sel.length === 0 ? '' : st.sel.length === 1 ? 'Saved to ' + all[st.sel[0]][0] : 'Saved to ' + st.sel.length + ' lookbooks' }),
+    lbDoneLabel: st.sel.length ? 'Done' : 'Close', lbToast: st.toast, lbHasToast: !!st.toast && !st.open };
+};
+const fireVals = (self) => { const on = !!self.state.fired;
+  return { fire: () => self.setState({ fired: !on }), firedOn: String(on), fireFill: on ? '#D4512A' : 'none', fireStroke: on ? '#D4512A' : '#FFFFFF', fireCount: on ? '48,201' : '48.2k' };
+};
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { step: 0, playing: true, sound: true }; }
+  componentDidMount() {
+    this.timer = setInterval(() => { if (this.state.playing) this.setState({ step: (this.state.step + 1) % 40 }); }, 420);
+  }
+  componentWillUnmount() { clearInterval(this.timer); }
+  _rv2() { return Object.assign(this._rv(), fireVals(this), lbVals(this)); }
+  _rv() {
+    const s = this.state;
+    const k = s.step % 20;
+    const secs = 8 + s.step;
+    return {
+      model: [{ ...L, ...WALK, tf: s.step % 2 ? 'transform: scaleX(-1)' : 'transform: none', scale: 'scale(' + (0.62 + k * 0.022).toFixed(3) + ')' }],
+      lookNum: s.step < 20 ? '07' : '08',
+      progress: 'position: absolute; left: 0; top: 0; bottom: 0; background: #FFFFFF; width: ' + Math.round((s.step / 40) * 100) + '%',
+      time: '0:' + String(secs).padStart(2, '0') + ' / 0:48',
+      playIcon: s.playing ? 'M5 4h5v16H5z M14 4h5v16h-5z' : 'M6 4l14 8-14 8z',
+      playLabel: s.playing ? 'Pause runway clip' : 'Play runway clip',
+      togglePlay: () => this.setState({ playing: !s.playing }),
+      soundLabel: s.sound ? 'Mute' : 'Unmute',
+      soundPath: s.sound ? 'M16 9a4 4 0 010 6 M18.5 6.5a8 8 0 010 11' : 'M16 9l5 6 M21 9l-5 6',
+      toggleSound: () => this.setState({ sound: !s.sound })
+    };
+  }
+  renderVals() {
+    const st = this.state || {};
+    return Object.assign({}, this._rv2(), { shareOpen: !!st.shOpen, openShare: () => this.setState({ shOpen: true, shMsg: '' }), closeShare: () => this.setState({ shOpen: false }), shareTitle: 'Share runway clip', shareMsg: st.shMsg || '', shareTargets: [['Copy link', '⧉', 'Link copied'], ['Messages', 'Msg', 'Opening Messages…'], ['Instagram', 'IG', 'Opening Instagram Stories…'], ['TikTok', 'TT', 'Opening TikTok…'], ['More', '•••', 'Opening the iPhone share sheet…']].map((t) => ({ label: t[0], mono: t[1], pick: () => this.setState({ shMsg: t[2] }) })) });
+  }
+}
+</script>
+</body>
+</html>

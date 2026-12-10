@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>POSECLIP · FAQ</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+
+:root{--snappy:linear(0, 0.022, 0.078, 0.154, 0.24, 0.331, 0.42, 0.505, 0.583, 0.654, 0.716, 0.77, 0.817, 0.856, 0.888, 0.915, 0.937, 0.954, 0.968, 0.979, 0.987, 0.993, 0.997, 1.001, 1.003, 1.004, 1.005, 1.005, 1.004, 1.003, 1.002, 1);--smooth:linear(0, 0.024, 0.082, 0.159, 0.245, 0.331, 0.415, 0.493, 0.564, 0.628, 0.684, 0.733, 0.775, 0.812, 0.843, 0.869, 0.891, 0.91, 0.926, 0.939, 0.949, 0.958, 0.966, 0.972, 0.977, 0.981, 0.985, 0.988, 0.99, 0.993, 0.996, 1);--bouncy:linear(0, 0.032, 0.111, 0.219, 0.341, 0.465, 0.582, 0.689, 0.782, 0.859, 0.922, 0.97, 1.005, 1.029, 1.044, 1.052, 1.054, 1.053, 1.048, 1.043, 1.036, 1.029, 1.023, 1.017, 1.012, 1.008, 1.004, 1.002, 1, 0.998, 0.998, 0.997, 0.997, 0.998, 1)}
+@keyframes iosRise{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+@keyframes iosSheet{from{translate:0 100%}to{translate:0 0}}@keyframes iosFade{from{opacity:0}to{opacity:1}}
+.ios-in>*{animation:iosRise 610ms var(--smooth) 40ms both}.ios-in>*:nth-child(2){animation-delay:85ms}.ios-in>*:nth-child(3){animation-delay:130ms}.ios-in>*:nth-child(4){animation-delay:175ms}.ios-in>*:nth-child(5){animation-delay:220ms}.ios-in>*:nth-child(6){animation-delay:265ms}.ios-in>*:nth-child(7){animation-delay:310ms}.ios-in>*:nth-child(8){animation-delay:355ms}.ios-in>*:nth-child(9){animation-delay:400ms}.ios-in>*:nth-child(n+10){animation-delay:400ms}
+.ios-sheet{animation:iosSheet 610ms var(--smooth) both}.ios-scrim{animation:iosFade 380ms ease-out both}
+a,button,[role=button]{transition:scale 380ms var(--snappy),opacity 200ms,background-color 250ms,color 250ms;-webkit-tap-highlight-color:transparent}
+a:not(.ios-scrim):active,button:active{scale:.97}.ios-tab:active{scale:.9}
+[role=switch],[role=radio],[role=tab],[aria-pressed]{transition:background-color 250ms,color 250ms,border-color 250ms,scale 380ms var(--snappy)}[role=switch]>span{transition:transform 380ms var(--bouncy),translate 380ms var(--bouncy),left 380ms var(--bouncy),margin 380ms var(--bouncy)}
+*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+@media (prefers-reduced-motion: reduce){.ios-in>*,.ios-sheet,.ios-scrim{animation:none}a,button{transition:none}}
+/*GLOBALHIT*/:where(a[href],button):not([style*="position"]):not(:has([style*="position: absolute"])){position:relative}:where(a[href],button):is([style*="position"],:not(:has([style*="position: absolute"])))::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+
+/*PCHI*/.ios-in::after{content:"";display:block;height:44px;flex:none}
+</style>
+</helmet>
+<div style="position: relative; width: var(--dw, 390px); height: var(--dh, 844px); overflow: hidden; background: #FFFFFF; color: #1A1A1A; font-family: Jost, system-ui, sans-serif">
+  <div class="ios-in" style="position: absolute; inset: 0; overflow-y: auto">
+    <header style="display: flex; align-items: center; padding: 59px 16px 0 4px">
+      <a href="Help.dc.html" aria-label="Back to help" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.5" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
+    </header>
+    <div style="padding: 4px 16px 0; display: flex; justify-content: space-between; align-items: flex-end">
+      <h1 style="margin: 0; font-weight: 300; font-size: 44px; line-height: 1">FAQ</h1>
+      <span style="font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #5F5F5B">{{count}} answers</span>
+    </div>
+
+    <div role="group" aria-label="Topic" style="display: flex; gap: 8px; padding: 16px 16px 0; overflow-x: auto">
+      <sc-for list="{{tabs}}" as="t" hint-placeholder-count="4">
+        <button onClick="{{t.pick}}" aria-pressed="{{t.pressed}}" style="{{t.style}}">{{t.label}}</button>
+      </sc-for>
+    </div>
+
+    <div style="margin: 16px 16px 0; border-top: 1px solid #1A1A1A">
+      <sc-for list="{{qs}}" as="q" hint-placeholder-count="5">
+        <div style="border-bottom: 1px solid #E6E6E3">
+          <button onClick="{{q.pick}}" aria-expanded="{{q.expanded}}" style="width: 100%; min-height: 60px; padding: 12px 0; border: 0; background: transparent; display: grid; grid-template-columns: 30px minmax(0, 1fr) 20px; gap: 8px; align-items: center; text-align: left; cursor: pointer; color: #1A1A1A">
+            <span style="font-size: 13px; color: #5F5F5B">{{q.n}}</span>
+            <span style="font-size: 16px; line-height: 1.3">{{q.q}}</span>
+            <span aria-hidden="true" style="font-size: 20px; font-weight: 300">{{q.sign}}</span>
+          </button>
+          <sc-if value="{{q.open}}" hint-placeholder-val="{{ false }}">
+            <p style="margin: 0 0 16px 38px; font-size: 14px; line-height: 1.55; color: #3A3A37">{{q.a}}</p>
+          </sc-if>
+        </div>
+      </sc-for>
+    </div>
+
+    <div style="margin: 24px 16px 30px; display: flex; flex-direction: column; align-items: center; gap: 10px; text-align: center">
+      <span style="font-size: 15px">Didn’t find your answer?</span>
+      <a href="Contact.dc.html" style="height: 46px; padding: 0 22px; border-radius: 23px; background: #1A1A1A; color: #FFFFFF; display: flex; align-items: center; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase">Contact us</a>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+const Q = [
+  { t: 'Shooting', q: 'How does the six-angle shoot work?', a: 'Open the camera, step into the outline and follow the shot list: front, walk, sit, three-quarter, back and a close-up. We capture each one when you hold still and line them up on the same backdrop.' },
+  { t: 'Shooting', q: 'Can I upload photos I already have?', a: 'Yes. Tap the gallery square in the camera and pick up to six photos. We crop them to match, and you can reorder them on the contact sheet.' },
+  { t: 'Shooting', q: 'What makes a good angle clip?', a: 'Plain wall, even light, full body in frame. Turn slowly between angles and keep your feet on the same spot.' },
+  { t: 'Shopping', q: 'How do I see what someone is wearing?', a: 'Tap any dot on the outfit. A card shows the brand, price, size worn and the designer, with View piece and Add to bag.' },
+  { t: 'Shopping', q: 'Who handles my order and returns?', a: 'The verified seller ships your order. Returns follow their policy, shown on every piece page before you buy.' },
+  { t: 'Creators', q: 'What is creator credit?', a: 'When someone buys a piece from a look you tagged, you earn a share of that sale. Earnings show up in Activity.' },
+  { t: 'Creators', q: 'How do I get the verified check?', a: 'Designers, brands, sellers and stylists can apply from Get verified. We check your brand name, shop link and proof of business.' },
+  { t: 'Account', q: 'How do I block or unfollow someone?', a: 'Open their profile and tap the menu. Blocking stops them seeing your looks or messaging you. They are not notified.' },
+  { t: 'Account', q: 'Can I make a lookbook private?', a: 'Yes. Open the lookbook, tap Edit and switch Visibility to Private.' }
+];
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { tab: 'All', open: 0 }; }
+  renderVals() {
+    const s = this.state;
+    const tabs = ['All', 'Shooting', 'Shopping', 'Creators', 'Account'].map((label) => ({ label, pressed: s.tab === label ? 'true' : 'false', pick: () => this.setState({ tab: label, open: -1 }),
+      style: 'flex: none; height: 34px; padding: 0 14px; border-radius: 17px; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; cursor: pointer; ' + (s.tab === label ? 'border: 1px solid #1A1A1A; background: #1A1A1A; color: #FFFFFF' : 'border: 1px solid #D0D0CC; background: transparent; color: #1A1A1A') }));
+    const list = Q.filter((q) => s.tab === 'All' || q.t === s.tab);
+    const qs = list.map((q, i) => ({ ...q, n: String(i + 1).padStart(2, '0'), open: s.open === i, expanded: s.open === i ? 'true' : 'false', sign: s.open === i ? '−' : '+', pick: () => this.setState({ open: s.open === i ? -1 : i }) }));
+    return { tabs, qs, count: list.length };
+  }
+}
+</script>
+</body>
+</html>

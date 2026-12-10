@@ -1,0 +1,124 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>POSECLIP · Live</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+input,textarea{font-family:inherit}
+
+:root{--snappy:linear(0, 0.022, 0.078, 0.154, 0.24, 0.331, 0.42, 0.505, 0.583, 0.654, 0.716, 0.77, 0.817, 0.856, 0.888, 0.915, 0.937, 0.954, 0.968, 0.979, 0.987, 0.993, 0.997, 1.001, 1.003, 1.004, 1.005, 1.005, 1.004, 1.003, 1.002, 1);--smooth:linear(0, 0.024, 0.082, 0.159, 0.245, 0.331, 0.415, 0.493, 0.564, 0.628, 0.684, 0.733, 0.775, 0.812, 0.843, 0.869, 0.891, 0.91, 0.926, 0.939, 0.949, 0.958, 0.966, 0.972, 0.977, 0.981, 0.985, 0.988, 0.99, 0.993, 0.996, 1);--bouncy:linear(0, 0.032, 0.111, 0.219, 0.341, 0.465, 0.582, 0.689, 0.782, 0.859, 0.922, 0.97, 1.005, 1.029, 1.044, 1.052, 1.054, 1.053, 1.048, 1.043, 1.036, 1.029, 1.023, 1.017, 1.012, 1.008, 1.004, 1.002, 1, 0.998, 0.998, 0.997, 0.997, 0.998, 1)}
+@keyframes iosRise{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+@keyframes iosSheet{from{translate:0 100%}to{translate:0 0}}@keyframes iosFade{from{opacity:0}to{opacity:1}}
+.ios-in>*{animation:iosRise 610ms var(--smooth) 40ms both}.ios-in>*:nth-child(2){animation-delay:85ms}.ios-in>*:nth-child(3){animation-delay:130ms}.ios-in>*:nth-child(4){animation-delay:175ms}.ios-in>*:nth-child(5){animation-delay:220ms}.ios-in>*:nth-child(6){animation-delay:265ms}.ios-in>*:nth-child(7){animation-delay:310ms}.ios-in>*:nth-child(8){animation-delay:355ms}.ios-in>*:nth-child(9){animation-delay:400ms}.ios-in>*:nth-child(n+10){animation-delay:400ms}
+.ios-sheet{animation:iosSheet 610ms var(--smooth) both}.ios-scrim{animation:iosFade 380ms ease-out both}
+a,button,[role=button]{transition:scale 380ms var(--snappy),opacity 200ms,background-color 250ms,color 250ms;-webkit-tap-highlight-color:transparent}
+a:not(.ios-scrim):active,button:active{scale:.97}.ios-tab:active{scale:.9}
+[role=switch],[role=radio],[role=tab],[aria-pressed]{transition:background-color 250ms,color 250ms,border-color 250ms,scale 380ms var(--snappy)}[role=switch]>span{transition:transform 380ms var(--bouncy),translate 380ms var(--bouncy),left 380ms var(--bouncy),margin 380ms var(--bouncy)}
+*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+@media (prefers-reduced-motion: reduce){.ios-in>*,.ios-sheet,.ios-scrim{animation:none}a,button{transition:none}}
+/*GLOBALHIT*/:where(a[href],button):not([style*="position"]):not(:has([style*="position: absolute"])){position:relative}:where(a[href],button):is([style*="position"],:not(:has([style*="position: absolute"])))::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+</style>
+</helmet>
+<div style="position: relative; width: var(--dw, 390px); height: var(--dh, 844px); overflow: hidden; background: #1C1B19; color: #FFFFFF; font-family: Jost, system-ui, sans-serif">
+<div style="position: absolute; inset: 0; background: linear-gradient(#3B3833, #1C1B19); overflow: hidden">
+  <span aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 0; height: 26%; background: #2B2A28"></span>
+  <div aria-hidden="true" style="position: absolute; left: 50%; bottom: 17%; height: 66%; transform: translateX(-50%)"><svg viewBox="0 0 200 480" aria-hidden="true" style="height: 100%"><path d="M62 240 L100 240 L94 452 L62 452 Z" fill="#E4DDCD"></path><path d="M100 240 L138 240 L138 452 L106 452 Z" fill="#E4DDCD"></path><path d="M58 452 L96 452 L96 466 L52 466 Z" fill="#161616"></path><path d="M104 452 L142 452 L148 466 L104 466 Z" fill="#161616"></path><rect x="93" y="48" width="14" height="20" fill="#5A3B2B"></rect><path d="M84 58 Q100 52 116 58 L118 92 L82 92 Z" fill="#F6F4EE"></path><path d="M66 76 Q100 64 134 76 L144 252 L56 252 Z" fill="#E4DDCD"></path><path d="M88 74 L100 150 L112 74 Z" fill="#F6F4EE"></path><path d="M66 78 L50 240 L62 242 L80 96 Z" fill="#E4DDCD"></path><path d="M134 78 L150 240 L138 242 L120 96 Z" fill="#E4DDCD"></path><ellipse cx="100" cy="34" rx="14" ry="17" fill="#5A3B2B"></ellipse><path d="M85 30 Q86 13 100 13 Q115 13 115 30 Q110 21 100 21 Q90 21 85 30 Z" fill="#141210"></path></svg></div>
+  <div aria-hidden="true" style="position: absolute; left: 6%; bottom: 20%; height: 40%; opacity: .9"><svg viewBox="0 0 200 480" aria-hidden="true" style="height: 100%"><path d="M62 240 L100 240 L94 452 L62 452 Z" fill="#1A1A1A"></path><path d="M100 240 L138 240 L138 452 L106 452 Z" fill="#1A1A1A"></path><path d="M58 452 L96 452 L96 466 L52 466 Z" fill="#161616"></path><path d="M104 452 L142 452 L148 466 L104 466 Z" fill="#161616"></path><rect x="93" y="48" width="14" height="20" fill="#5A3B2B"></rect><path d="M84 58 Q100 52 116 58 L118 92 L82 92 Z" fill="#1A1A1A"></path><path d="M66 76 Q100 64 134 76 L144 252 L56 252 Z" fill="#1A1A1A"></path><path d="M88 74 L100 150 L112 74 Z" fill="#1A1A1A"></path><path d="M66 78 L50 240 L62 242 L80 96 Z" fill="#1A1A1A"></path><path d="M134 78 L150 240 L138 242 L120 96 Z" fill="#1A1A1A"></path><ellipse cx="100" cy="34" rx="14" ry="17" fill="#5A3B2B"></ellipse><path d="M85 30 Q86 13 100 13 Q115 13 115 30 Q110 21 100 21 Q90 21 85 30 Z" fill="#141210"></path></svg></div>
+  <div aria-hidden="true" style="position: absolute; inset: 0; background: linear-gradient(rgba(0,0,0,.45) 0%, transparent 22%, transparent 52%, rgba(0,0,0,.72) 100%)"></div>
+</div>
+<header style="position: absolute; top: 0; left: 0; right: 0; padding: 59px 14px 12px; display: flex; align-items: center; gap: 10px; color: #FFFFFF">
+  <a href="Main.dc.html" aria-label="Close live" style="width: 36px; height: 36px; display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.8" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></a>
+  <span style="display: flex; align-items: center; gap: 8px; flex: 1; min-width: 0"><a href="Designer.dc.html" aria-hidden="true" tabindex="-1" style="width: 34px; height: 34px; border-radius: 50%; background: #FFFFFF; color: #1A1A1A; display: flex; align-items: center; justify-content: center; font-size: 11px; font-weight: 600">MV</a><a href="Designer.dc.html" style="display: flex; flex-direction: column; justify-content: center; min-height: 44px; min-width: 0; color: inherit; text-decoration: none"><span style="font-size: 14px; font-weight: 500">Maison Verre</span><span style="font-size: 11px; opacity: .85">with @lena.fits</span></a></span>
+  <button onClick="{{follow}}" style="{{followStyle}}">{{followLabel}}</button>
+</header>
+<div style="position: absolute; top: 102px; left: 14px; right: 14px; display: flex; align-items: center; gap: 8px; color: #FFFFFF; font-size: 12px"><span style="display: inline-flex; align-items: center; gap: 6px; height: 24px; padding: 0 9px; border-radius: 4px; background: #8E2A22; color: #FFFFFF; font-size: 11px; font-weight: 600; letter-spacing: 1.2px"><span aria-hidden="true" style="width: 6px; height: 6px; border-radius: 50%; background: #FFFFFF"></span>LIVE</span><span style="height: 24px; padding: 0 9px; border-radius: 4px; background: rgba(0,0,0,.45); display: inline-flex; align-items: center; white-space: nowrap">{{viewers}}&nbsp;watching</span><span style="height: 24px; padding: 0 9px; border-radius: 4px; background: rgba(255,255,255,.92); color: #1A1A1A; display: inline-flex; align-items: center; font-size: 11px; font-weight: 500; white-space: nowrap">Paid partnership</span></div>
+<div style="position: absolute; top: 136px; left: 14px; color: #FFFFFF; font-size: 15px; max-width: 70%; line-height: 1.3; text-shadow: 0 1px 4px rgba(0,0,0,.5)">Winter tailoring, part 2: try-on and Q&amp;A</div>
+<div style="position: absolute; right: 12px; bottom: 236px; display: flex; flex-direction: column; gap: 12px; align-items: center; color: #FFFFFF; font-size: 11px">
+  <button onClick="{{heart}}" aria-label="Send a heart" aria-pressed="{{heartOn}}" style="width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(0,0,0,.4); display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="22" height="22" viewBox="0 0 24 24" fill="{{heartFill}}" stroke="{{heartStroke}}" stroke-width="1.6" aria-hidden="true"><path d="M12 20s-7-4.4-7-10a4 4 0 017-2.6A4 4 0 0119 10c0 5.6-7 10-7 10z"></path></svg></button><span style="margin-top: -10px">{{hearts}}</span>
+  <button onClick="{{openShop}}" aria-label="Shop this live" style="width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(0,0,0,.4); display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" aria-hidden="true"><path d="M6 8h12l-1 12H7z M9 8a3 3 0 016 0"></path></svg></button><span style="margin-top: -10px">{{shopCount}}</span>
+  <button onClick="{{openShare}}" aria-label="Share this live" style="width: 44px; height: 44px; border-radius: 50%; border: 0; background: rgba(0,0,0,.4); display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7"></path></svg></button>
+  <a href="Report.dc.html" aria-label="Report this live" style="width: 44px; height: 44px; border-radius: 50%; background: rgba(0,0,0,.4); display: flex; align-items: center; justify-content: center"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="1.6" aria-hidden="true"><path d="M5 21V4h11l-2 4 2 4H5"></path></svg></a>
+</div>
+<ul aria-label="Live chat" aria-live="polite" style="position: absolute; left: 14px; right: 70px; bottom: 236px; margin: 0; padding: 0; list-style: none; display: flex; flex-direction: column; gap: 6px; color: #FFFFFF; font-size: 13px; line-height: 1.35">
+  <sc-for list="{{chat}}" as="m" hint-placeholder-count="5"><li style="{{m.style}}"><strong style="font-weight: 500">{{m.who}}</strong> {{m.text}}</li></sc-for>
+</ul>
+<section aria-label="Pinned piece" style="position: absolute; left: 12px; right: 12px; bottom: 94px; padding: 10px; border-radius: 16px; background: #FFFFFF; color: #1A1A1A; display: flex; gap: 10px; align-items: center">
+  <span aria-hidden="true" style="width: 58px; height: 72px; border-radius: 10px; background: {{pinTone}}; flex: none"></span>
+  <span style="flex: 1; display: flex; flex-direction: column; gap: 2px; min-width: 0">
+    <span style="font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; color: #8E2A22">Live deal · ends in {{dealLeft}}</span>
+    <span style="font-size: 15px">{{pinName}}</span>
+    <span style="font-size: 14px"><strong style="font-weight: 500">{{pinDeal}}</strong> <span style="color: #6B6B66; text-decoration: line-through">{{pinPrice}}</span> <span style="font-size: 12px; color: #5F5F5B">· {{pinStock}} left</span></span>
+  </span>
+  <button onClick="{{buyPin}}" style="{{buyStyle}}">{{buyLabel}}</button>
+</section>
+<div style="position: absolute; left: 12px; right: 12px; bottom: 34px; display: flex; gap: 8px">
+  <input value="{{draft}}" onInput="{{setDraft}}" placeholder="Ask Maison Verre something" aria-label="Chat message" style="flex: 1; height: 44px; border-radius: 22px; border: 1px solid rgba(255,255,255,.4); background: rgba(0,0,0,.35); color: #FFFFFF; padding: 0 16px; font-size: 14px; font-family: inherit; outline: none">
+  <sc-if value="{{inBag}}" hint-placeholder-val="{{ false }}"><a href="Checkout.dc.html" style="height: 44px; padding: 0 16px; border-radius: 22px; background: #FFFFFF; color: #1A1A1A; display: flex; align-items: center; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; white-space: nowrap">Checkout ·&nbsp;{{bagCount}}</a></sc-if>
+  <sc-if value="{{notInBag}}" hint-placeholder-val="{{ true }}"><button onClick="{{send}}" style="height: 44px; padding: 0 16px; border-radius: 22px; border: 0; background: #FFFFFF; color: #1A1A1A; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; cursor: pointer">Send</button></sc-if>
+</div>
+<sc-if value="{{shopOpen}}" hint-placeholder-val="{{ false }}">
+  <div style="position: absolute; inset: 0; z-index: 60; display: flex; flex-direction: column; justify-content: flex-end; background: rgba(0,0,0,.35)">
+    <button aria-label="Close" onClick="{{closeShop}}" style="flex: 1; border: 0; background: transparent; cursor: pointer"></button>
+    <div role="dialog" aria-label="Pieces in this live" style="background: #FFFFFF; color: #1A1A1A; border-radius: 22px 22px 0 0; padding: 12px 16px 26px; max-height: 70%; overflow-y: auto">
+      <span aria-hidden="true" style="display: block; width: 36px; height: 4px; border-radius: 2px; background: #D0D0CC; margin: 0 auto 10px"></span>
+      <div style="display: flex; justify-content: space-between; align-items: baseline"><span style="font-size: 20px; font-weight: 300">In this live</span><span style="font-size: 12px; color: #5F5F5B">Live prices end with the live</span></div>
+      <sc-for list="{{items}}" as="p" hint-placeholder-count="6"><div style="display: flex; gap: 12px; align-items: center; padding: 10px 0; border-bottom: 1px solid #F0EFEC">
+        <span aria-hidden="true" style="width: 44px; height: 56px; border-radius: 8px; background: {{p.tone}}; flex: none"></span>
+        <span style="flex: 1; display: flex; flex-direction: column"><span style="font-size: 14px">{{p.name}} <span style="font-size: 11px; letter-spacing: 0.9px; color: #8E2A22">{{p.tag}}</span></span><span style="font-size: 13px">{{p.price}} <span style="color: #6B6B66; text-decoration: line-through">{{p.was}}</span></span></span>
+        <button onClick="{{p.add}}" style="{{p.style}}">{{p.label}}</button></div></sc-for>
+    </div>
+  </div>
+</sc-if>
+<sc-if value="{{shareOpen}}" hint-placeholder-val="{{ false }}">
+  <div style="position: absolute; inset: 0; z-index: 61; display: flex; flex-direction: column; justify-content: flex-end; background: rgba(0,0,0,.35)">
+    <button aria-label="Close" onClick="{{closeShare}}" style="flex: 1; border: 0; background: transparent; cursor: pointer"></button>
+    <div role="dialog" aria-label="Share this live" style="background: #FFFFFF; color: #1A1A1A; border-radius: 22px 22px 0 0; padding: 12px 16px 28px">
+      <span aria-hidden="true" style="display: block; width: 36px; height: 4px; border-radius: 2px; background: #D0D0CC; margin: 0 auto 12px"></span>
+      <span style="font-size: 20px; font-weight: 300">Share this live</span>
+      <div style="display: flex; gap: 14px; margin-top: 14px"><sc-for list="{{shareTargets}}" as="t" hint-placeholder-count="5"><button onClick="{{t.pick}}" style="display: flex; flex-direction: column; align-items: center; gap: 6px; border: 0; background: transparent; cursor: pointer; font-size: 11px; color: #1A1A1A"><span aria-hidden="true" style="width: 52px; height: 52px; border-radius: 50%; background: #F2F1EE; display: flex; align-items: center; justify-content: center; font-size: 12px">{{t.mono}}</span>{{t.label}}</button></sc-for></div>
+      <div role="status" style="font-size: 13px; color: #2E7D4F; min-height: 18px; margin-top: 8px">{{shareMsg}}</div>
+      <span style="font-size: 12px; color: #5F5F5B">Shared links keep the “Paid partnership” label.</span>
+    </div>
+  </div>
+</sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+const PIECES = [['blazer', 'Soft-shoulder blazer', 520, '#E4DDCD', 8], ['trouser', 'Pleated wool trouser', 340, '#CFC6B4', 14], ['shirt', 'Poplin band-collar shirt', 190, '#F6F4EE', 22], ['coat', 'Double-faced wool coat', 890, '#5E3D2B', 3], ['knit', 'Cashmere crew', 360, '#BDB6A8', 11], ['loafer', 'Square-toe loafer', 325, '#2B2A28', 6]];
+const money = (n) => '$' + n.toLocaleString('en-US');
+const CHAT = [['ava.lune', 'that blazer in the walk shot 😍'], ['k_m_88', 'what size is Lena wearing?'], ['Maison Verre', 'Lena wears S, sized up for the shoulder', true], ['mira.s', 'will the coat restock?'], ['theo.g', 'just bought the trouser 🖤']];
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { following: false, heart: false, bag: [], shop: false, draft: '', mine: [], t: 522, v: 1284 }; }
+  componentDidMount() { this.timer = setInterval(() => this.setState({ t: Math.max(0, this.state.t - 1), v: this.state.v + (Math.random() < 0.5 ? 1 : 0) }), 1000); }
+  componentWillUnmount() { clearInterval(this.timer); }
+  renderVals() { const s = this.state, pin = PIECES[0], deal = Math.round(pin[2] * 0.85), inPin = s.bag.includes('blazer');
+    const add = (id) => this.setState({ bag: s.bag.includes(id) ? s.bag : s.bag.concat(id) });
+    const chat = CHAT.concat(s.mine.map((t) => ['you', t])).slice(-5).map(([who, text, host]) => ({ who: who, text, style: 'align-self: flex-start; max-width: 100%; padding: 5px 9px; border-radius: 10px; background: ' + (host ? 'rgba(142,42,34,.92)' : 'rgba(0,0,0,.38)') }));
+    return { shareOpen: !!s.sh, openShare: () => this.setState({ sh: true, shMsg: '' }), closeShare: () => this.setState({ sh: false }), shareMsg: s.shMsg || '', shareTargets: [['Copy link', '\u29c9', 'Link copied'], ['Messages', 'Msg', 'Opening Messages\u2026'], ['Instagram', 'IG', 'Opening Instagram Stories\u2026'], ['TikTok', 'TT', 'Opening TikTok\u2026'], ['More', '\u2022\u2022\u2022', 'Opening the iPhone share sheet\u2026']].map((t) => ({ label: t[0], mono: t[1], pick: () => this.setState({ shMsg: t[2] }) })),
+      viewers: s.v.toLocaleString('en-US'), followLabel: s.following ? 'Following' : 'Follow', follow: () => this.setState({ following: !s.following }),
+      followStyle: 'height: 32px; padding: 0 14px; border-radius: 16px; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; cursor: pointer; ' + (s.following ? 'border: 1px solid rgba(255,255,255,.6); background: transparent; color: #FFFFFF' : 'border: 0; background: #FFFFFF; color: #1A1A1A'),
+      heart: () => this.setState({ heart: !s.heart }), heartOn: String(s.heart), heartFill: s.heart ? '#8E2A22' : 'none', heartStroke: s.heart ? '#8E2A22' : '#FFFFFF', hearts: s.heart ? '9.4k' : '9.4k',
+      openShop: () => this.setState({ shop: true }), closeShop: () => this.setState({ shop: false }), shopOpen: s.shop, shopCount: '6',
+      chat, draft: s.draft, setDraft: (e) => this.setState({ draft: e.target.value }), send: () => { const d = s.draft.trim(); if (d) this.setState({ mine: s.mine.concat(d), draft: '' }); },
+      pinTone: pin[3], pinName: pin[1], pinPrice: money(pin[2]), pinDeal: money(deal), pinStock: pin[4] - (inPin ? 1 : 0),
+      dealLeft: String(Math.floor(s.t / 60)).padStart(2, '0') + ':' + String(s.t % 60).padStart(2, '0'),
+      buyPin: () => add('blazer'), buyLabel: inPin ? 'In bag ✓' : 'Buy ' + money(deal),
+      buyStyle: 'flex: none; height: 44px; padding: 0 14px; border-radius: 22px; font-size: 11px; letter-spacing: 1px; cursor: pointer; ' + (inPin ? 'border: 1px solid #2E7D4F; background: #EAF4EE; color: #2E7D4F' : 'border: 0; background: #1A1A1A; color: #FFFFFF'),
+      inBag: s.bag.length > 0, notInBag: s.bag.length === 0, bagCount: String(s.bag.length),
+      items: PIECES.map(([id, name, price, tone], i) => { const on = s.bag.includes(id), live = i < 3;
+        return { name, tone, tag: i === 0 ? 'PINNED' : '', price: money(live ? Math.round(price * 0.85) : price), was: live ? money(price) : '', label: on ? 'Added' : 'Add', add: () => add(id),
+          style: 'height: 34px; padding: 0 14px; border-radius: 17px; font-size: 12px; cursor: pointer; ' + (on ? 'border: 1px solid #2E7D4F; background: #EAF4EE; color: #2E7D4F' : 'border: 1px solid #1A1A1A; background: #FFFFFF; color: #1A1A1A') }; }) };
+  }
+}
+</script>
+</body>
+</html>

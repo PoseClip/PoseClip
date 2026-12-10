@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>POSECLIP · Clip-P system</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+/*GLOBALHIT*/:where(a[href],button):not([style*="position"]):not(:has([style*="position: absolute"])){position:relative}:where(a[href],button):is([style*="position"],:not(:has([style*="position: absolute"])))::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+</style>
+</helmet>
+<div style="width: 1200px; height: 760px; box-sizing: border-box; background: #FFFFFF; color: #1A1A1A; font-family: Jost, system-ui, sans-serif; display: grid; grid-template-columns: 1.15fr 1fr; grid-template-rows: 1fr 1fr">
+
+  <div style="grid-row: span 2; position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 40px; border-right: 1px solid #E6E6E3">
+    <span style="position: absolute; top: 24px; left: 28px; font-size: 10px; letter-spacing: 2.4px; text-transform: uppercase; color: #5F5F5B">Clip-P · construction</span>
+    <svg width="300" height="300" viewBox="0 0 96 96" role="img" aria-label="Clip-P mark with construction lines">
+      <g stroke="#C9726A" stroke-width=".4" fill="none" stroke-dasharray="1.5 1.5">
+        <circle cx="48" cy="32" r="22"/><circle cx="58" cy="50" r="12"/>
+        <path d="M26 6 V92 M46 6 V92 M70 6 V92 M8 32 H88 M8 50 H88"/>
+      </g>
+      <path d="M26 86 V32 A22 22 0 0 1 70 32 V50 A12 12 0 0 1 46 50 V34" fill="none" stroke="#1A1A1A" stroke-width="{{w}}" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg>
+    <div style="display: flex; align-items: center; gap: 18px">
+      <svg width="46" height="46" viewBox="0 0 96 96" aria-hidden="true"><path d="M26 86 V32 A22 22 0 0 1 70 32 V50 A12 12 0 0 1 46 50 V34" fill="none" stroke="#1A1A1A" stroke-width="{{w}}" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span style="font-size: 40px; font-weight: 500; letter-spacing: 8px">POSECLIP</span>
+    </div>
+    <span style="font-size: 12px; color: #5F5F5B; max-width: 380px; text-align: center; line-height: 1.5">Two circles, three verticals. The inner loop stops short of the top: a clip that never closes.</span>
+  </div>
+
+  <div style="position: relative; display: flex; align-items: center; justify-content: center; gap: 22px; background: #F2F2EF; border-bottom: 1px solid #E6E6E3">
+    <span style="position: absolute; top: 20px; left: 24px; font-size: 10px; letter-spacing: 2.4px; text-transform: uppercase; color: #5F5F5B">App icon</span>
+    <span style="width: 132px; height: 132px; border-radius: 30px; background: #1A1A1A; display: flex; align-items: center; justify-content: center"><svg width="84" height="84" viewBox="0 0 96 96" role="img" aria-label="App icon, dark"><path d="M26 86 V32 A22 22 0 0 1 70 32 V50 A12 12 0 0 1 46 50 V34" fill="none" stroke="#FFFFFF" stroke-width="{{w}}" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <span style="width: 132px; height: 132px; border-radius: 30px; background: #FFFFFF; box-shadow: inset 0 0 0 1px #D0D0CC; display: flex; align-items: center; justify-content: center"><svg width="84" height="84" viewBox="0 0 96 96" role="img" aria-label="App icon, light"><path d="M26 86 V32 A22 22 0 0 1 70 32 V50 A12 12 0 0 1 46 50 V34" fill="none" stroke="#1A1A1A" stroke-width="{{w}}" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+    <span style="width: 132px; height: 132px; border-radius: 30px; background: #8E2A22; display: flex; align-items: center; justify-content: center"><svg width="84" height="84" viewBox="0 0 96 96" role="img" aria-label="App icon, oxblood"><path d="M26 86 V32 A22 22 0 0 1 70 32 V50 A12 12 0 0 1 46 50 V34" fill="none" stroke="#FFFFFF" stroke-width="{{w}}" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+  </div>
+
+  <div style="position: relative; display: grid; grid-template-columns: 1fr 1fr">
+    <span style="position: absolute; top: 20px; left: 24px; font-size: 10px; letter-spacing: 2.4px; text-transform: uppercase; color: #5F5F5B">Favicon &amp; splash</span>
+    <div style="display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 16px">
+      <div style="display: flex; align-items: flex-end; gap: 18px">
+        <span style="width: 32px; height: 32px; border-radius: 7px; background: #1A1A1A; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 96 96" aria-hidden="true"><path d="M26 86 V32 A22 22 0 0 1 70 32 V50 A12 12 0 0 1 46 50 V34" fill="none" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+        <span style="width: 16px; height: 16px; border-radius: 3px; background: #1A1A1A; display: flex; align-items: center; justify-content: center"><svg width="13" height="13" viewBox="0 0 96 96" aria-hidden="true"><path d="M26 86 V32 A22 22 0 0 1 70 32 V50 A12 12 0 0 1 46 50 V34" fill="none" stroke="#FFFFFF" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+      </div>
+      <span style="font-size: 11px; color: #5F5F5B">32 · 16 px — stroke thickens</span>
+    </div>
+    <div style="margin: 24px 24px 24px 0; border-radius: 22px; background: #111111; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 12px">
+      <svg width="64" height="64" viewBox="0 0 96 96" aria-hidden="true"><path d="M26 86 V32 A22 22 0 0 1 70 32 V50 A12 12 0 0 1 46 50 V34" fill="none" stroke="#FFFFFF" stroke-width="{{w}}" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      <span style="font-size: 13px; font-weight: 500; letter-spacing: 5px; color: #FFFFFF; padding-left: 5px">POSECLIP</span>
+    </div>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"weight":{"editor":"range","min":6,"max":12,"step":1,"default":9,"section":"Mark"},"$preview":{"width":1200,"height":760}}'>
+class Component extends DCLogic {
+  renderVals() { return { w: this.props.weight ?? 9 }; }
+}
+</script>
+</body>
+</html>

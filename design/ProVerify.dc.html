@@ -1,0 +1,220 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>POSECLIP · Verify your account</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;display=swap">
+<style>[role="tab"],[role="radio"]{position:relative}[role="tab"]::after,[role="radio"]::after{content:"";position:absolute;left:0;right:0;top:50%;height:max(100%,44px);transform:translateY(-50%)}
+body{margin:0}
+a{color:inherit;text-decoration:none}
+button,input{font-family:inherit}
+input::placeholder{color:#7A7A75}
+
+:root{--snappy:linear(0, 0.022, 0.078, 0.154, 0.24, 0.331, 0.42, 0.505, 0.583, 0.654, 0.716, 0.77, 0.817, 0.856, 0.888, 0.915, 0.937, 0.954, 0.968, 0.979, 0.987, 0.993, 0.997, 1.001, 1.003, 1.004, 1.005, 1.005, 1.004, 1.003, 1.002, 1);--smooth:linear(0, 0.024, 0.082, 0.159, 0.245, 0.331, 0.415, 0.493, 0.564, 0.628, 0.684, 0.733, 0.775, 0.812, 0.843, 0.869, 0.891, 0.91, 0.926, 0.939, 0.949, 0.958, 0.966, 0.972, 0.977, 0.981, 0.985, 0.988, 0.99, 0.993, 0.996, 1);--bouncy:linear(0, 0.032, 0.111, 0.219, 0.341, 0.465, 0.582, 0.689, 0.782, 0.859, 0.922, 0.97, 1.005, 1.029, 1.044, 1.052, 1.054, 1.053, 1.048, 1.043, 1.036, 1.029, 1.023, 1.017, 1.012, 1.008, 1.004, 1.002, 1, 0.998, 0.998, 0.997, 0.997, 0.998, 1)}
+@keyframes iosRise{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+@keyframes iosSheet{from{translate:0 100%}to{translate:0 0}}@keyframes iosFade{from{opacity:0}to{opacity:1}}
+.ios-in>*{animation:iosRise 610ms var(--smooth) 40ms both}.ios-in>*:nth-child(2){animation-delay:85ms}.ios-in>*:nth-child(3){animation-delay:130ms}.ios-in>*:nth-child(4){animation-delay:175ms}.ios-in>*:nth-child(5){animation-delay:220ms}.ios-in>*:nth-child(6){animation-delay:265ms}.ios-in>*:nth-child(7){animation-delay:310ms}.ios-in>*:nth-child(8){animation-delay:355ms}.ios-in>*:nth-child(9){animation-delay:400ms}.ios-in>*:nth-child(n+10){animation-delay:400ms}
+.ios-sheet{animation:iosSheet 610ms var(--smooth) both}.ios-scrim{animation:iosFade 380ms ease-out both}
+a,button,[role=button]{transition:scale 380ms var(--snappy),opacity 200ms,background-color 250ms,color 250ms;-webkit-tap-highlight-color:transparent}
+a:not(.ios-scrim):active,button:active{scale:.97}.ios-tab:active{scale:.9}
+[role=switch],[role=radio],[role=tab],[aria-pressed]{transition:background-color 250ms,color 250ms,border-color 250ms,scale 380ms var(--snappy)}[role=switch]>span{transition:transform 380ms var(--bouncy),translate 380ms var(--bouncy),left 380ms var(--bouncy),margin 380ms var(--bouncy)}
+*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+@media (prefers-reduced-motion: reduce){.ios-in>*,.ios-sheet,.ios-scrim{animation:none}a,button{transition:none}}
+/*GLOBALHIT*/:where(a[href],button):not([style*="position"]):not(:has([style*="position: absolute"])){position:relative}:where(a[href],button):is([style*="position"],:not(:has([style*="position: absolute"])))::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+</style>
+</helmet>
+<div style="position: relative; width: var(--dw, 390px); height: var(--dh, 844px); box-sizing: border-box; background: #FFFFFF; color: #1A1A1A; font-family: Jost, system-ui, sans-serif; overflow: hidden">
+  <div style="height: 100%; overflow-y: auto; padding-bottom: 150px; box-sizing: border-box">
+  <header style="display: flex; align-items: center; justify-content: space-between; padding: 59px 8px 4px">
+    <a href="SignUp.dc.html" aria-label="Back to create account" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.4" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
+    <span style="font-size: 11px; letter-spacing: 3px; text-transform: uppercase">{{kicker}}</span>
+    <span style="width: 44px"></span>
+  </header>
+  <sc-if value="{{editing}}" hint-placeholder-val="{{ true }}">
+  <div class="ios-in">
+    <div style="padding: 8px 20px 0">
+      <h1 style="margin: 0; font-weight: 300; font-size: 34px; line-height: 1.05">Verify your<br>{{typeLower}} account</h1>
+      <p style="margin: 10px 0 0; font-size: 14px; line-height: 1.45; color: #3A3A37">{{intro}}</p>
+      <a href="SignUp.dc.html" style="margin-top: 4px; min-height: 44px; display: inline-flex; align-items: center; font-size: 13px; text-decoration: underline">{{changeText}}</a>
+    </div>
+    <div style="margin: 8px 20px 0; border-top: 1px solid #1A1A1A">
+    <sc-if value="{{id_show}}" hint-placeholder-val="{{ false }}">
+    <section aria-label="Confirm it’s you" style="{{id_card}}">
+      <button type="button" onClick="{{id_open}}" aria-expanded="{{id_exp}}" style="width: 100%; min-height: 56px; padding: 0; border: 0; background: transparent; display: flex; align-items: center; gap: 12px; text-align: left; cursor: pointer; color: #1A1A1A">
+        <span aria-hidden="true" style="{{id_dot}}">{{id_n}}</span>
+        <span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 500">Confirm it’s you</span><span style="font-size: 12px; color: #5F5F5B">{{id_status}}</span></span>
+      </button>
+      <sc-if value="{{id_active}}" hint-placeholder-val="{{ false }}"><div style="display: flex; flex-direction: column; gap: 14px; padding: 4px 0 16px"><p style="font-size: 12px; line-height: 1.45; color: #5F5F5B; margin: 0">{{idNote}}</p>
+<button type="button" onClick="{{scan}}" aria-pressed="{{scanOn}}" style="{{scanS}}"><span>Scan your photo ID</span><span>{{scanT}}</span></button>
+<button type="button" onClick="{{selfie}}" aria-pressed="{{selfieOn}}" style="{{selfieS}}"><span>Take a quick selfie video</span><span>{{selfieT}}</span></button>
+<p style="font-size: 12px; line-height: 1.45; color: #5F5F5B; margin: 0">Checked by our ID verification partner. Your ID is never shown on your profile.</p><button type="button" onClick="{{save}}" style="height: 48px; border-radius: 24px; border: 0; background: #1A1A1A; color: #FFFFFF; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer">Save and continue</button></div></sc-if>
+    </section>
+    </sc-if>
+    <sc-if value="{{social_show}}" hint-placeholder-val="{{ false }}">
+    <section aria-label="Link your social accounts" style="{{social_card}}">
+      <button type="button" onClick="{{social_open}}" aria-expanded="{{social_exp}}" style="width: 100%; min-height: 56px; padding: 0; border: 0; background: transparent; display: flex; align-items: center; gap: 12px; text-align: left; cursor: pointer; color: #1A1A1A">
+        <span aria-hidden="true" style="{{social_dot}}">{{social_n}}</span>
+        <span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 500">Link your social accounts</span><span style="font-size: 12px; color: #5F5F5B">{{social_status}}</span></span>
+      </button>
+      <sc-if value="{{social_active}}" hint-placeholder-val="{{ false }}"><div style="display: flex; flex-direction: column; gap: 14px; padding: 4px 0 16px"><p style="font-size: 12px; line-height: 1.45; color: #5F5F5B; margin: 0">Connect at least one account so we know it’s really yours. We only read your handle and follower count; we never post for you.</p>
+<sc-for list="{{socials}}" as="o" hint-placeholder-count="4"><button type="button" aria-pressed="{{o.on}}" onClick="{{o.pick}}" style="{{o.s}}"><span>{{o.label}}</span><span>{{o.t}}</span></button></sc-for>
+<label style="display: flex; flex-direction: column; gap: 2px; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #3A3A37">What you post about<input type="text" placeholder="Street style, menswear, modest fashion…" style="height: 44px; border: 0; border-bottom: 1px solid #1A1A1A; background: transparent; padding: 0; font-size: 16px; letter-spacing: 0; text-transform: none; color: #1A1A1A"></label><button type="button" onClick="{{save}}" style="height: 48px; border-radius: 24px; border: 0; background: #1A1A1A; color: #FFFFFF; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer">Save and continue</button></div></sc-if>
+    </section>
+    </sc-if>
+    <sc-if value="{{biz_show}}" hint-placeholder-val="{{ false }}">
+    <section aria-label="Business details" style="{{biz_card}}">
+      <button type="button" onClick="{{biz_open}}" aria-expanded="{{biz_exp}}" style="width: 100%; min-height: 56px; padding: 0; border: 0; background: transparent; display: flex; align-items: center; gap: 12px; text-align: left; cursor: pointer; color: #1A1A1A">
+        <span aria-hidden="true" style="{{biz_dot}}">{{biz_n}}</span>
+        <span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 500">Business details</span><span style="font-size: 12px; color: #5F5F5B">{{biz_status}}</span></span>
+      </button>
+      <sc-if value="{{biz_active}}" hint-placeholder-val="{{ false }}"><div style="display: flex; flex-direction: column; gap: 14px; padding: 4px 0 16px"><label style="display: flex; flex-direction: column; gap: 2px; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #3A3A37">Legal business name<input type="text" placeholder="Maison Verre LLC" style="height: 44px; border: 0; border-bottom: 1px solid #1A1A1A; background: transparent; padding: 0; font-size: 16px; letter-spacing: 0; text-transform: none; color: #1A1A1A"></label>
+<label style="display: flex; flex-direction: column; gap: 2px; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #3A3A37">{{regLabel}}<input type="text" placeholder="{{regPh}}" inputmode="numeric" style="height: 44px; border: 0; border-bottom: 1px solid #1A1A1A; background: transparent; padding: 0; font-size: 16px; letter-spacing: 0; text-transform: none; color: #1A1A1A"></label>
+<label style="display: flex; flex-direction: column; gap: 2px; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #3A3A37">Business address<input type="text" placeholder="Street, city, ZIP" style="height: 44px; border: 0; border-bottom: 1px solid #1A1A1A; background: transparent; padding: 0; font-size: 16px; letter-spacing: 0; text-transform: none; color: #1A1A1A"></label>
+<p style="font-size: 12px; line-height: 1.45; color: #5F5F5B; margin: 0">Must match your government business records.</p><button type="button" onClick="{{save}}" style="height: 48px; border-radius: 24px; border: 0; background: #1A1A1A; color: #FFFFFF; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer">Save and continue</button></div></sc-if>
+    </section>
+    </sc-if>
+    <sc-if value="{{brand_show}}" hint-placeholder-val="{{ false }}">
+    <section aria-label="Prove the brand is yours" style="{{brand_card}}">
+      <button type="button" onClick="{{brand_open}}" aria-expanded="{{brand_exp}}" style="width: 100%; min-height: 56px; padding: 0; border: 0; background: transparent; display: flex; align-items: center; gap: 12px; text-align: left; cursor: pointer; color: #1A1A1A">
+        <span aria-hidden="true" style="{{brand_dot}}">{{brand_n}}</span>
+        <span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 500">Prove the brand is yours</span><span style="font-size: 12px; color: #5F5F5B">{{brand_status}}</span></span>
+      </button>
+      <sc-if value="{{brand_active}}" hint-placeholder-val="{{ false }}"><div style="display: flex; flex-direction: column; gap: 14px; padding: 4px 0 16px"><label style="display: flex; flex-direction: column; gap: 2px; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #3A3A37">Website<input type="url" placeholder="maisonverre.com" autocapitalize="none" style="height: 44px; border: 0; border-bottom: 1px solid #1A1A1A; background: transparent; padding: 0; font-size: 16px; letter-spacing: 0; text-transform: none; color: #1A1A1A"></label>
+<label style="display: flex; flex-direction: column; gap: 2px; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #3A3A37">Work email at that website<input type="email" placeholder="you@maisonverre.com" autocapitalize="none" style="height: 44px; border: 0; border-bottom: 1px solid #1A1A1A; background: transparent; padding: 0; font-size: 16px; letter-spacing: 0; text-transform: none; color: #1A1A1A"></label>
+<p style="font-size: 12px; line-height: 1.45; color: #5F5F5B; margin: 0">We email a 6-digit code to that address. A matching domain proves you run the brand.</p>
+<label style="display: flex; flex-direction: column; gap: 2px; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #3A3A37">Trademark number (optional)<input type="text" placeholder="US reg. no. or EUIPO no." style="height: 44px; border: 0; border-bottom: 1px solid #1A1A1A; background: transparent; padding: 0; font-size: 16px; letter-spacing: 0; text-transform: none; color: #1A1A1A"></label><button type="button" onClick="{{save}}" style="height: 48px; border-radius: 24px; border: 0; background: #1A1A1A; color: #FFFFFF; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer">Save and continue</button></div></sc-if>
+    </section>
+    </sc-if>
+    <sc-if value="{{factory_show}}" hint-placeholder-val="{{ false }}">
+    <section aria-label="Your factory" style="{{factory_card}}">
+      <button type="button" onClick="{{factory_open}}" aria-expanded="{{factory_exp}}" style="width: 100%; min-height: 56px; padding: 0; border: 0; background: transparent; display: flex; align-items: center; gap: 12px; text-align: left; cursor: pointer; color: #1A1A1A">
+        <span aria-hidden="true" style="{{factory_dot}}">{{factory_n}}</span>
+        <span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 500">Your factory</span><span style="font-size: 12px; color: #5F5F5B">{{factory_status}}</span></span>
+      </button>
+      <sc-if value="{{factory_active}}" hint-placeholder-val="{{ false }}"><div style="display: flex; flex-direction: column; gap: 14px; padding: 4px 0 16px"><label style="display: flex; flex-direction: column; gap: 2px; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #3A3A37">Factory address<input type="text" placeholder="Street, city, country" style="height: 44px; border: 0; border-bottom: 1px solid #1A1A1A; background: transparent; padding: 0; font-size: 16px; letter-spacing: 0; text-transform: none; color: #1A1A1A"></label>
+<span style="font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #3A3A37">What you make</span><div role="group" aria-label="What you make" style="display: flex; flex-wrap: wrap; gap: 6px"><sc-for list="{{makes}}" as="c" hint-placeholder-count="4"><button type="button" aria-pressed="{{c.on}}" onClick="{{c.pick}}" style="{{c.s}}">{{c.label}}</button></sc-for></div>
+<label style="display: flex; flex-direction: column; gap: 2px; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #3A3A37">Minimum order (units)<input type="text" placeholder="50" inputmode="numeric" style="height: 44px; border: 0; border-bottom: 1px solid #1A1A1A; background: transparent; padding: 0; font-size: 16px; letter-spacing: 0; text-transform: none; color: #1A1A1A"></label>
+<span style="font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #3A3A37">Certifications (optional)</span><div role="group" aria-label="Certifications" style="display: flex; flex-wrap: wrap; gap: 6px"><sc-for list="{{certs}}" as="c" hint-placeholder-count="4"><button type="button" aria-pressed="{{c.on}}" onClick="{{c.pick}}" style="{{c.s}}">{{c.label}}</button></sc-for></div>
+<p style="font-size: 12px; line-height: 1.45; color: #5F5F5B; margin: 0">Upload certificates later from your profile. Brands see them on your maker page.</p><button type="button" onClick="{{save}}" style="height: 48px; border-radius: 24px; border: 0; background: #1A1A1A; color: #FFFFFF; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer">Save and continue</button></div></sc-if>
+    </section>
+    </sc-if>
+    <sc-if value="{{shop_show}}" hint-placeholder-val="{{ false }}">
+    <section aria-label="Your store or agency" style="{{shop_card}}">
+      <button type="button" onClick="{{shop_open}}" aria-expanded="{{shop_exp}}" style="width: 100%; min-height: 56px; padding: 0; border: 0; background: transparent; display: flex; align-items: center; gap: 12px; text-align: left; cursor: pointer; color: #1A1A1A">
+        <span aria-hidden="true" style="{{shop_dot}}">{{shop_n}}</span>
+        <span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 500">Your store or agency</span><span style="font-size: 12px; color: #5F5F5B">{{shop_status}}</span></span>
+      </button>
+      <sc-if value="{{shop_active}}" hint-placeholder-val="{{ false }}"><div style="display: flex; flex-direction: column; gap: 14px; padding: 4px 0 16px"><span style="font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #3A3A37">Type of business</span><div role="group" aria-label="Type of business" style="display: flex; flex-wrap: wrap; gap: 6px"><sc-for list="{{shopTypes}}" as="c" hint-placeholder-count="4"><button type="button" aria-pressed="{{c.on}}" onClick="{{c.pick}}" style="{{c.s}}">{{c.label}}</button></sc-for></div>
+<label style="display: flex; flex-direction: column; gap: 2px; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #3A3A37">Store address or website<input type="text" placeholder="Shop address or URL" autocapitalize="none" style="height: 44px; border: 0; border-bottom: 1px solid #1A1A1A; background: transparent; padding: 0; font-size: 16px; letter-spacing: 0; text-transform: none; color: #1A1A1A"></label>
+<button type="button" onClick="{{lic}}" aria-pressed="{{licOn}}" style="{{licS}}"><span>Upload business license or registration</span><span>{{licT}}</span></button><button type="button" onClick="{{save}}" style="height: 48px; border-radius: 24px; border: 0; background: #1A1A1A; color: #FFFFFF; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer">Save and continue</button></div></sc-if>
+    </section>
+    </sc-if>
+    <sc-if value="{{auth_show}}" hint-placeholder-val="{{ false }}">
+    <section aria-label="You can act for it" style="{{auth_card}}">
+      <button type="button" onClick="{{auth_open}}" aria-expanded="{{auth_exp}}" style="width: 100%; min-height: 56px; padding: 0; border: 0; background: transparent; display: flex; align-items: center; gap: 12px; text-align: left; cursor: pointer; color: #1A1A1A">
+        <span aria-hidden="true" style="{{auth_dot}}">{{auth_n}}</span>
+        <span style="flex: 1; display: flex; flex-direction: column; gap: 2px"><span style="font-size: 16px; font-weight: 500">You can act for it</span><span style="font-size: 12px; color: #5F5F5B">{{auth_status}}</span></span>
+      </button>
+      <sc-if value="{{auth_active}}" hint-placeholder-val="{{ false }}"><div style="display: flex; flex-direction: column; gap: 14px; padding: 4px 0 16px"><label style="display: flex; flex-direction: column; gap: 2px; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #3A3A37">Your role there<input type="text" placeholder="Founder, owner, marketing lead…" style="height: 44px; border: 0; border-bottom: 1px solid #1A1A1A; background: transparent; padding: 0; font-size: 16px; letter-spacing: 0; text-transform: none; color: #1A1A1A"></label>
+<label style="display: flex; align-items: flex-start; gap: 10px; min-height: 44px; font-size: 14px; line-height: 1.4"><input type="checkbox" checked="{{authOk}}" onChange="{{toggleAuth}}" style="flex: none; width: 22px; height: 22px; margin: 0; accent-color: #1A1A1A">I can act for this business, and the details I gave are true.</label><button type="button" onClick="{{save}}" style="height: 48px; border-radius: 24px; border: 0; background: #1A1A1A; color: #FFFFFF; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer">Save and continue</button></div></sc-if>
+    </section>
+    </sc-if>
+    </div>
+    <p style="margin: 18px 20px 0; font-size: 12px; line-height: 1.45; color: #5F5F5B">{{after}}</p>
+  </div>
+  </sc-if>
+  <sc-if value="{{sent}}" hint-placeholder-val="{{ false }}">
+  <div class="ios-in" style="padding: 8px 20px 0">
+    <span style="font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #2E6B3A">Submitted · in review</span>
+    <h1 style="margin: 8px 0 0; font-weight: 300; font-size: 34px; line-height: 1.05">Thanks. We’re<br>checking it now.</h1>
+    <p style="margin: 10px 0 0; font-size: 14px; line-height: 1.45; color: #3A3A37">{{sentBody}}</p>
+    <ol style="list-style: none; margin: 22px 0 0; padding: 0; border-top: 1px solid #1A1A1A">
+      <sc-for list="{{timeline}}" as="t" hint-placeholder-count="4"><li style="display: flex; gap: 12px; align-items: flex-start; padding: 14px 0; border-bottom: 1px solid #E6E6E3"><span aria-hidden="true" style="{{t.dot}}">{{t.mark}}</span><span style="display: flex; flex-direction: column; gap: 2px"><span style="font-size: 15px; font-weight: 500">{{t.label}}</span><span style="font-size: 12px; line-height: 1.4; color: #5F5F5B">{{t.sub}}</span></span></li></sc-for>
+    </ol>
+    <button type="button" onClick="{{reopen}}" style="margin-top: 6px; min-height: 44px; padding: 0; border: 0; background: transparent; font-size: 13px; text-decoration: underline; color: #1A1A1A; cursor: pointer">Review what I sent</button>
+  </div>
+  </sc-if>
+  </div>
+  <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 12px 20px 34px; box-sizing: border-box; border-top: 1px solid #E6E6E3; background: #FFFFFF; display: flex; flex-direction: column; gap: 4px">
+    <sc-if value="{{editing}}" hint-placeholder-val="{{ true }}">
+      <button type="button" onClick="{{submit}}" aria-disabled="{{notReady}}" style="{{submitS}}">{{submitLabel}}</button>
+      <a href="{{nextHref}}" style="min-height: 44px; display: flex; align-items: center; justify-content: center; font-size: 13px; color: #5F5F5B; text-decoration: underline">Finish later from Settings › Get verified</a>
+    </sc-if>
+    <sc-if value="{{sent}}" hint-placeholder-val="{{ false }}">
+      <a href="{{nextHref}}" style="height: 52px; border-radius: 26px; background: #1A1A1A; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 11px; letter-spacing: 2px; text-transform: uppercase">Continue setting up</a>
+      <span style="min-height: 44px; display: flex; align-items: center; justify-content: center; text-align: center; font-size: 12px; color: #5F5F5B">Next: your style, camera, then the waitlist</span>
+    </sc-if>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"accountType":{"editor":"enum","default":"Brand","options":["Creator","Designer","Brand","Manufacturer","Business"],"section":"Account"},"region":{"editor":"enum","default":"US","options":["US","Canada","UK","EU"],"section":"Account"},"$preview":{"width":390,"height":844}}'>
+const STEPS = { Creator: ['id', 'social'], Designer: ['id', 'biz', 'brand', 'auth'], Brand: ['id', 'biz', 'brand', 'auth'], Manufacturer: ['id', 'biz', 'factory', 'auth'], Business: ['id', 'biz', 'shop', 'auth'] };
+const INTRO = {
+  Creator: 'Creators get a verified badge, can claim a reserved username, and can earn from looks once you’re 18+ and set up payouts.',
+  Designer: 'Designers get a verified badge, so people can tag your pieces in any look and shop them from your page.',
+  Brand: 'Brands get a verified badge and a storefront, and every look that tags your pieces links back to you.',
+  Manufacturer: 'Manufacturers get a verified maker page, so designers and brands on POSECLIP can find you and ask for samples.',
+  Business: 'Boutiques, stores and agencies get a verified badge and business tools for selling and booking talent.'
+};
+const DONE_TXT = { id: 'ID and selfie checked', social: 'Account linked', biz: 'Details saved', brand: 'Website and email added', factory: 'Factory details saved', shop: 'Store details saved', auth: 'Confirmed' };
+const chipS = (on) => 'min-height: 44px; padding: 0 14px; border-radius: 22px; font-size: 13px; cursor: pointer; ' + (on ? 'border: 1px solid #1A1A1A; background: #1A1A1A; color: #FFFFFF' : 'border: 1px solid #D0D0CC; background: #FFFFFF; color: #1A1A1A');
+const rowS = (on) => 'width: 100%; min-height: 52px; padding: 0 16px; border-radius: 14px; display: flex; align-items: center; justify-content: space-between; font-size: 15px; cursor: pointer; ' + (on ? 'border: 1px solid #2E6B3A; background: #EEF5EF; color: #1A1A1A' : 'border: 1px solid #D0D0CC; background: #FFFFFF; color: #1A1A1A');
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { done: {}, open: 'id', sent: false, scan: false, selfie: false, lic: false, auth: false, soc: {}, makes: {}, certs: {}, shop: '' }; }
+  renderVals() {
+    const s = this.state;
+    const type = this.props.accountType ?? 'Brand';
+    const steps = STEPS[type] || STEPS.Brand;
+    const reg = this.props.region ?? 'US';
+    const allDone = steps.every((k) => s.done[k]);
+    const nextOpen = (k) => { const i = steps.indexOf(k); const rest = steps.slice(i + 1).concat(steps.slice(0, i)).find((x) => !s.done[x] && x !== k); return rest || null; };
+    const v = {
+      kicker: type + ' account', changeText: 'Not a' + (/^[AEIOU]/.test(type) ? 'n ' : ' ') + type.toLowerCase() + '? Change account type', typeLower: type.toLowerCase(), intro: INTRO[type],
+      editing: !s.sent, sent: s.sent,
+      after: 'After you submit, you keep setting up while we review. Verification continues while you’re on the waitlist, and your badge and ' + type.toLowerCase() + ' tools turn on once you’re in and approved.',
+      idNote: type === 'Creator' ? 'Use the ID that matches your legal name. Payouts later go to the same name.' : 'This is the person opening the account. Your name must match the business records or your role there.',
+      regLabel: reg === 'US' ? 'EIN (business tax ID)' : reg === 'Canada' ? 'Business number (BN)' : reg === 'UK' ? 'Companies House number' : 'Company registration or VAT number',
+      regPh: reg === 'US' ? '12-3456789' : reg === 'Canada' ? '123456789' : reg === 'UK' ? '01234567' : 'FR12345678901',
+      nextHref: reg === 'US' ? 'Interests.dc.html' : 'PrivacyChoices.dc.html',
+      save: () => { const k = s.open; if (!k || (k === 'auth' && !s.auth)) return; const done = Object.assign({}, s.done, { [k]: true }); this.setState({ done, open: steps.find((x) => !done[x]) || null }); },
+      notReady: String(!allDone),
+      submitLabel: allDone ? 'Submit for review' : 'Finish ' + (steps.length - steps.filter((k) => s.done[k]).length) + ' more step' + (steps.length - steps.filter((k) => s.done[k]).length === 1 ? '' : 's'),
+      submitS: 'height: 52px; border-radius: 26px; border: 0; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; ' + (allDone ? 'background: #1A1A1A; color: #FFFFFF' : 'background: #E6E6E3; color: #5F5F5B; cursor: not-allowed'),
+      submit: () => { if (allDone) this.setState({ sent: true }); },
+      reopen: () => this.setState({ sent: false }),
+      sentBody: 'You can keep going. We’ll email you when your ' + type.toLowerCase() + ' account is approved, or if we need anything else.',
+      timeline: [
+        ['✓', 'Submitted', 'Just now', true],
+        ['2', 'In review', type === 'Creator' ? 'We check your ID and linked accounts.' : 'We check your ID, business records and website.', false],
+        ['3', 'Waitlist', 'Your account is saved. Review keeps going while you wait.', false],
+        ['4', 'Badge on', 'When your spot opens and review is done, your badge and ' + type.toLowerCase() + ' tools turn on.', false]
+      ].map(([mark, label, sub, ok]) => ({ mark, label, sub, dot: 'flex: none; width: 28px; height: 28px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-size: 13px; ' + (ok ? 'background: #2E6B3A; color: #FFFFFF' : 'border: 1px solid #D0D0CC; color: #5F5F5B') })),
+      authOk: s.auth, toggleAuth: () => this.setState({ auth: !s.auth }),
+      socials: ['Instagram', 'TikTok', 'YouTube', 'Pinterest'].map((n) => ({ label: n, on: String(!!s.soc[n]), t: s.soc[n] ? 'Linked ✓' : 'Connect', s: rowS(!!s.soc[n]), pick: () => this.setState({ soc: Object.assign({}, s.soc, { [n]: !s.soc[n] }) }) })),
+      makes: ['Cut & sew', 'Knitwear', 'Denim', 'Leather goods', 'Footwear', 'Accessories'].map((n) => ({ label: n, on: String(!!s.makes[n]), s: chipS(!!s.makes[n]), pick: () => this.setState({ makes: Object.assign({}, s.makes, { [n]: !s.makes[n] }) }) })),
+      certs: ['OEKO-TEX', 'GOTS', 'Fair Trade', 'amfori BSCI'].map((n) => ({ label: n, on: String(!!s.certs[n]), s: chipS(!!s.certs[n]), pick: () => this.setState({ certs: Object.assign({}, s.certs, { [n]: !s.certs[n] }) }) })),
+      shopTypes: ['Boutique', 'Department store', 'Online shop', 'Resale', 'Talent agency', 'Styling studio'].map((n) => ({ label: n, on: String(s.shop === n), s: chipS(s.shop === n), pick: () => this.setState({ shop: n }) }))
+    };
+    ['scan', 'selfie', 'lic'].forEach((k) => { const on = !!s[k]; v[k] = () => this.setState({ [k]: !on }); v[k + 'On'] = String(on); v[k + 'S'] = rowS(on); v[k + 'T'] = on ? 'Done ✓' : (k === 'lic' ? 'Upload' : 'Start'); });
+    let n = 0;
+    ['id', 'social', 'biz', 'brand', 'factory', 'shop', 'auth'].forEach((k) => {
+      const show = steps.includes(k); if (show) n++;
+      const done = !!s.done[k]; const active = show && s.open === k;
+      v[k + '_show'] = show; v[k + '_active'] = active; v[k + '_exp'] = String(active);
+      v[k + '_n'] = done ? '✓' : String(n);
+      v[k + '_status'] = done ? DONE_TXT[k] : active ? 'Step ' + n + ' of ' + steps.length : 'Not started';
+      v[k + '_open'] = () => this.setState({ open: active ? null : k });
+      v[k + '_card'] = 'border-bottom: 1px solid #E6E6E3; padding: 6px 0';
+      v[k + '_dot'] = 'flex: none; width: 30px; height: 30px; border-radius: 15px; display: flex; align-items: center; justify-content: center; font-size: 13px; ' + (done ? 'background: #2E6B3A; color: #FFFFFF' : active ? 'background: #1A1A1A; color: #FFFFFF' : 'border: 1px solid #D0D0CC; color: #5F5F5B');
+    });
+    return v;
+  }
+}
+</script>
+</body>
+</html>

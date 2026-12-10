@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>POSECLIP · Look options</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;display=swap">
+<style>[role="tab"],[role="radio"]{position:relative}[role="tab"]::after,[role="radio"]::after{content:"";position:absolute;left:0;right:0;top:50%;height:max(100%,44px);transform:translateY(-50%)}
+body{margin:0}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+input,textarea{font-family:inherit}
+
+:root{--snappy:linear(0, 0.022, 0.078, 0.154, 0.24, 0.331, 0.42, 0.505, 0.583, 0.654, 0.716, 0.77, 0.817, 0.856, 0.888, 0.915, 0.937, 0.954, 0.968, 0.979, 0.987, 0.993, 0.997, 1.001, 1.003, 1.004, 1.005, 1.005, 1.004, 1.003, 1.002, 1);--smooth:linear(0, 0.024, 0.082, 0.159, 0.245, 0.331, 0.415, 0.493, 0.564, 0.628, 0.684, 0.733, 0.775, 0.812, 0.843, 0.869, 0.891, 0.91, 0.926, 0.939, 0.949, 0.958, 0.966, 0.972, 0.977, 0.981, 0.985, 0.988, 0.99, 0.993, 0.996, 1);--bouncy:linear(0, 0.032, 0.111, 0.219, 0.341, 0.465, 0.582, 0.689, 0.782, 0.859, 0.922, 0.97, 1.005, 1.029, 1.044, 1.052, 1.054, 1.053, 1.048, 1.043, 1.036, 1.029, 1.023, 1.017, 1.012, 1.008, 1.004, 1.002, 1, 0.998, 0.998, 0.997, 0.997, 0.998, 1)}
+@keyframes iosRise{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+@keyframes iosSheet{from{translate:0 100%}to{translate:0 0}}@keyframes iosFade{from{opacity:0}to{opacity:1}}
+.ios-in>*{animation:iosRise 610ms var(--smooth) 40ms both}.ios-in>*:nth-child(2){animation-delay:85ms}.ios-in>*:nth-child(3){animation-delay:130ms}.ios-in>*:nth-child(4){animation-delay:175ms}.ios-in>*:nth-child(5){animation-delay:220ms}.ios-in>*:nth-child(6){animation-delay:265ms}.ios-in>*:nth-child(7){animation-delay:310ms}.ios-in>*:nth-child(8){animation-delay:355ms}.ios-in>*:nth-child(9){animation-delay:400ms}.ios-in>*:nth-child(n+10){animation-delay:400ms}
+.ios-sheet{animation:iosSheet 610ms var(--smooth) both}.ios-scrim{animation:iosFade 380ms ease-out both}
+a,button,[role=button]{transition:scale 380ms var(--snappy),opacity 200ms,background-color 250ms,color 250ms;-webkit-tap-highlight-color:transparent}
+a:not(.ios-scrim):active,button:active{scale:.97}.ios-tab:active{scale:.9}
+[role=switch],[role=radio],[role=tab],[aria-pressed]{transition:background-color 250ms,color 250ms,border-color 250ms,scale 380ms var(--snappy)}[role=switch]>span{transition:transform 380ms var(--bouncy),translate 380ms var(--bouncy),left 380ms var(--bouncy),margin 380ms var(--bouncy)}
+*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+@media (prefers-reduced-motion: reduce){.ios-in>*,.ios-sheet,.ios-scrim{animation:none}a,button{transition:none}}
+/*GLOBALHIT*/:where(a[href],button):not([style*="position"]):not(:has([style*="position: absolute"])){position:relative}:where(a[href],button):is([style*="position"],:not(:has([style*="position: absolute"])))::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+</style>
+</helmet>
+<div style="position: relative; width: var(--dw, 390px); height: var(--dh, 844px); overflow: hidden; background: #FFFFFF; color: #1A1A1A; font-family: Jost, system-ui, sans-serif">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: #CBCBC7">
+    <span style="position: absolute; left: 0; right: 0; bottom: 0; height: 22%; background: #2B2A28"></span>
+    <svg style="position: absolute; left: 95px; top: 70px" width="200" height="480" viewBox="0 0 200 480" fill="#E4DDCD" stroke="#1A1A1A" stroke-width="1"><circle cx="100" cy="32" r="22" fill="#5A3B2B"></circle><path d="M66 76 Q100 64 134 76 L144 252 L56 252 Z"></path><path d="M62 252 L62 452 L94 452 L100 270 L106 452 L138 452 L138 252"></path></svg>
+  </div>
+  <a class="ios-scrim" href="Look.dc.html" aria-label="Close" style="position: absolute; inset: 0; background: rgba(17,17,17,.5); display: block"></a>
+  <div role="tablist" aria-label="Prototype view" style="position: absolute; top: 59px; left: 50%; transform: translateX(-50%); display: flex; background: rgba(255,255,255,.9); border-radius: 18px; padding: 3px">
+    <sc-for list="{{views}}" as="v" hint-placeholder-count="2"><button role="tab" aria-selected="{{v.on}}" onClick="{{v.pick}}" style="{{v.style}}">{{v.label}}</button></sc-for>
+  </div>
+  <section class="ios-sheet" role="dialog" aria-label="Look options" style="position: absolute; left: 0; right: 0; bottom: 0; background: #FFFFFF; border-radius: 22px 22px 0 0; padding: 10px 16px 40px">
+    <div style="display: flex; justify-content: center; padding-bottom: 8px"><span style="width: 40px; height: 4px; border-radius: 2px; background: #D0D0CC"></span></div>
+    <div style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; padding: 6px 0 12px; border-bottom: 1px solid #E6E6E3">
+      <sc-for list="{{quick}}" as="q" hint-placeholder-count="3">
+        <button onClick="{{q.act}}" style="height: 64px; border: 1px solid #E6E6E3; border-radius: 14px; background: transparent; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 5px; font-size: 11px; color: #1A1A1A; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.4" aria-hidden="true"><path d="{{q.icon}}"></path></svg>{{q.label}}</button>
+      </sc-for>
+    </div>
+    <ul style="list-style: none; margin: 0; padding: 0">
+      <sc-for list="{{rows}}" as="r" hint-placeholder-count="5">
+        <li><a href="{{r.href}}" style="display: flex; align-items: center; gap: 14px; min-height: 52px; border-bottom: 1px solid #E6E6E3; font-size: 15px; color: {{r.color}}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="{{r.color}}" stroke-width="1.4" aria-hidden="true"><path d="{{r.icon}}"></path></svg><span style="flex: 1">{{r.label}}</span><span style="font-size: 12px; color: #5F5F5B">{{r.note}}</span></a></li>
+      </sc-for>
+    </ul>
+    <sc-if value="{{toast}}" hint-placeholder-val="{{ false }}"><p role="status" style="margin: 12px 0 0; text-align: center; font-size: 13px">{{toastText}}</p></sc-if>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+const I = { link: 'M10 14a4 4 0 006 0l3-3a4 4 0 00-6-6l-1 1 M14 10a4 4 0 00-6 0l-3 3a4 4 0 006 6l1-1', share: 'M12 3v12 M7 8l5-5 5 5 M5 14v6h14v-6', save: 'M6 3h12v18l-6-4-6 4z',
+  tag: 'M20 12l-8 8-9-9V3h8z', edit: 'M4 20h4L19 9l-4-4L4 16z', comment: 'M4 5h16v11H9l-5 4z', heat: 'M12 3c1 4 5 5 5 10a5 5 0 01-10 0c0-3 2-4 2-6 2 1 3 2 3 4', archive: 'M3 6h18v4H3z M5 10v10h14V10 M10 14h4', trash: 'M5 7h14 M9 7V4h6v3 M7 7l1 13h8l1-13',
+  eye: 'M3 3l18 18 M10.6 6.1A9 9 0 0121 12a12 12 0 01-2.5 3.4 M6 7a12 12 0 00-3 5s3 6 9 6a8 8 0 004-1', mute: 'M4 9h4l5-4v14l-5-4H4z M17 9l4 6 M21 9l-4 6', flag: 'M5 21V4h11l-2 4 2 4H5', block: 'M12 3a9 9 0 100 18 9 9 0 000-18z M5.6 5.6l12.8 12.8' };
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { mine: false, toast: '' }; }
+  renderVals() { const s = this.state;
+    const t = (msg) => () => this.setState({ toast: msg });
+    const views = [['Someone else\u2019s', false], ['Your look', true]].map(([label, v]) => ({ label, on: String(s.mine === v), pick: () => this.setState({ mine: v, toast: '' }),
+      style: 'height: 32px; padding: 0 14px; white-space: nowrap; border-radius: 16px; border: 0; font-size: 11px; letter-spacing: 1px; text-transform: uppercase; cursor: pointer; background: ' + (s.mine === v ? '#1A1A1A' : 'transparent') + '; color: ' + (s.mine === v ? '#FFFFFF' : '#1A1A1A') }));
+    const quick = [['Copy link', I.link, 'Link copied'], ['Share', I.share, 'Share sheet opens'], [s.mine ? 'Add to book' : 'Save', I.save, 'Saved to your lookbook']].map(([label, icon, msg]) => ({ label, icon, act: t(msg) }));
+    const ink = '#1A1A1A', ox = '#8E2A22';
+    const rows = s.mine ? [
+      { label: 'Edit tags', icon: I.tag, href: 'Tag.dc.html', note: '5 pieces', color: ink },
+      { label: 'Edit caption', icon: I.edit, href: 'Tag.dc.html', note: '', color: ink },
+      { label: 'Turn off comments', icon: I.comment, href: 'LookOptions.dc.html', note: '', color: ink },
+      { label: 'Hide heat count', icon: I.heat, href: 'LookOptions.dc.html', note: '', color: ink },
+      { label: 'Archive', icon: I.archive, href: 'Profile.dc.html', note: 'Only you see it', color: ink },
+      { label: 'Delete look', icon: I.trash, href: 'Profile.dc.html', note: '', color: ox }
+    ] : [
+      { label: 'Not interested', icon: I.eye, href: 'Main.dc.html', note: 'Fewer like this', color: ink },
+      { label: 'Mute @kofi.m', icon: I.mute, href: 'BlockedAccounts.dc.html', note: '', color: ink },
+      { label: 'Report look', icon: I.flag, href: 'Report.dc.html', note: '', color: ox },
+      { label: 'Block @kofi.m', icon: I.block, href: 'Block.dc.html', note: '', color: ox }
+    ];
+    return { views, quick, rows, toast: !!s.toast, toastText: s.toast };
+  }
+}
+</script>
+</body>
+</html>

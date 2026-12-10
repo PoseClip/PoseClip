@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>POSECLIP · Create account</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;display=swap">
+<style>[role="tab"],[role="radio"]{position:relative}[role="tab"]::after,[role="radio"]::after{content:"";position:absolute;left:0;right:0;top:50%;height:max(100%,44px);transform:translateY(-50%)}
+body{margin:0}
+a{color:inherit;text-decoration:none}
+button,input{font-family:inherit}
+input::placeholder{color:#7A7A75}
+
+:root{--snappy:linear(0, 0.022, 0.078, 0.154, 0.24, 0.331, 0.42, 0.505, 0.583, 0.654, 0.716, 0.77, 0.817, 0.856, 0.888, 0.915, 0.937, 0.954, 0.968, 0.979, 0.987, 0.993, 0.997, 1.001, 1.003, 1.004, 1.005, 1.005, 1.004, 1.003, 1.002, 1);--smooth:linear(0, 0.024, 0.082, 0.159, 0.245, 0.331, 0.415, 0.493, 0.564, 0.628, 0.684, 0.733, 0.775, 0.812, 0.843, 0.869, 0.891, 0.91, 0.926, 0.939, 0.949, 0.958, 0.966, 0.972, 0.977, 0.981, 0.985, 0.988, 0.99, 0.993, 0.996, 1);--bouncy:linear(0, 0.032, 0.111, 0.219, 0.341, 0.465, 0.582, 0.689, 0.782, 0.859, 0.922, 0.97, 1.005, 1.029, 1.044, 1.052, 1.054, 1.053, 1.048, 1.043, 1.036, 1.029, 1.023, 1.017, 1.012, 1.008, 1.004, 1.002, 1, 0.998, 0.998, 0.997, 0.997, 0.998, 1)}
+@keyframes iosRise{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+@keyframes iosSheet{from{translate:0 100%}to{translate:0 0}}@keyframes iosFade{from{opacity:0}to{opacity:1}}
+.ios-in>*{animation:iosRise 610ms var(--smooth) 40ms both}.ios-in>*:nth-child(2){animation-delay:85ms}.ios-in>*:nth-child(3){animation-delay:130ms}.ios-in>*:nth-child(4){animation-delay:175ms}.ios-in>*:nth-child(5){animation-delay:220ms}.ios-in>*:nth-child(6){animation-delay:265ms}.ios-in>*:nth-child(7){animation-delay:310ms}.ios-in>*:nth-child(8){animation-delay:355ms}.ios-in>*:nth-child(9){animation-delay:400ms}.ios-in>*:nth-child(n+10){animation-delay:400ms}
+.ios-sheet{animation:iosSheet 610ms var(--smooth) both}.ios-scrim{animation:iosFade 380ms ease-out both}
+a,button,[role=button]{transition:scale 380ms var(--snappy),opacity 200ms,background-color 250ms,color 250ms;-webkit-tap-highlight-color:transparent}
+a:not(.ios-scrim):active,button:active{scale:.97}.ios-tab:active{scale:.9}
+[role=switch],[role=radio],[role=tab],[aria-pressed]{transition:background-color 250ms,color 250ms,border-color 250ms,scale 380ms var(--snappy)}[role=switch]>span{transition:transform 380ms var(--bouncy),translate 380ms var(--bouncy),left 380ms var(--bouncy),margin 380ms var(--bouncy)}
+*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+@media (prefers-reduced-motion: reduce){.ios-in>*,.ios-sheet,.ios-scrim{animation:none}a,button{transition:none}}
+/*GLOBALHIT*/:where(a[href],button):not([style*="position"]):not(:has([style*="position: absolute"])){position:relative}:where(a[href],button):is([style*="position"],:not(:has([style*="position: absolute"])))::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+</style>
+</helmet>
+<div style="position: relative; width: var(--dw, 390px); height: var(--dh, 844px); overflow: hidden; background: #FFFFFF; color: #1A1A1A; font-family: Jost, system-ui, sans-serif">
+  <div class="ios-in" style="position: absolute; inset: 0 0 160px 0; overflow-y: auto">
+    <header style="display: flex; align-items: center; justify-content: space-between; padding: 59px 16px 0 4px">
+      <a href="Welcome.dc.html" aria-label="Back" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.5" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
+      <span style="font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #5F5F5B">Step 1 of 2</span>
+    </header>
+    <div style="padding: 6px 20px 0">
+      <h1 style="margin: 0; font-weight: 300; font-size: 34px; line-height: 1.05">Join<br>POSECLIP</h1>
+      <p style="margin: 8px 0 0; font-size: 14px; color: #3A3A37">Tell us how you show up in fashion.</p>
+    </div>
+
+    <fieldset style="border: 0; margin: 22px 20px 0; padding: 0">
+      <legend style="padding: 0; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase">I’m joining as</legend>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 10px">
+        <sc-for list="{{roles}}" as="r" hint-placeholder-count="4">
+          <button type="button" onClick="{{r.pick}}" aria-pressed="{{r.pressed}}" aria-disabled="{{r.dis}}" style="{{r.style}}">
+            <span style="font-size: 16px; font-weight: 500">{{r.label}}</span>
+            <span style="font-size: 12px; line-height: 1.35; opacity: .8">{{r.desc}}</span>
+          </button>
+        </sc-for>
+      </div>
+      <sc-if value="{{isMinor}}" hint-placeholder-val="{{ false }}"><p style="margin: 8px 0 0; font-size: 12px; line-height: 1.45; color: #5F5F5B">Creator, designer, brand, manufacturer and business accounts are for people 18 and older. You can switch once you turn 18.</p></sc-if>
+    </fieldset>
+
+    <form style="margin: 24px 20px 0; display: flex; flex-direction: column; gap: 16px">
+      <label style="display: flex; flex-direction: column; gap: 2px; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #3A3A37">{{nameLabel}}
+        <input type="text" placeholder="{{namePh}}" style="height: 44px; border: 0; border-bottom: 1px solid #1A1A1A; background: transparent; padding: 0; font-size: 16px; letter-spacing: 0; text-transform: none; color: #1A1A1A">
+      </label>
+      <label style="display: flex; flex-direction: column; gap: 2px; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #3A3A37">Username
+        <input type="text" placeholder="@yourname" value="{{uname}}" onInput="{{typeUname}}" autocapitalize="none" style="height: 44px; border: 0; border-bottom: 1px solid #1A1A1A; background: transparent; padding: 0; font-size: 16px; letter-spacing: 0; text-transform: none; color: #1A1A1A">
+        <span role="status" style="text-transform: none; letter-spacing: 0; font-size: 12px; color: {{unameColor}}">{{unameMsg}}</span>
+      </label>
+      <label style="display: flex; flex-direction: column; gap: 2px; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #3A3A37">Email
+        <input type="email" placeholder="you@example.com" style="height: 44px; border: 0; border-bottom: 1px solid #1A1A1A; background: transparent; padding: 0; font-size: 16px; letter-spacing: 0; text-transform: none; color: #1A1A1A">
+      </label>
+      <sc-if value="{{typed}}" hint-placeholder-val="{{ true }}">
+      <label style="display: flex; flex-direction: column; gap: 2px; font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #3A3A37">Birthday
+        <input type="text" inputmode="numeric" placeholder="MM / DD / YYYY" style="height: 44px; border: 0; border-bottom: 1px solid #1A1A1A; background: transparent; padding: 0; font-size: 16px; letter-spacing: 0; text-transform: none; color: #1A1A1A">
+        <span style="text-transform: none; letter-spacing: 0; font-size: 12px; color: #5F5F5B">You must be 16 or older. If you’re 16 or 17, a parent or guardian approves your account next. If you’re younger, we can’t make an account and we don’t keep what you entered. Your birthday isn’t shown on your profile. We’ll email you a sign-in link, no password needed.</span>
+      </label>
+      </sc-if>
+      <sc-if value="{{fromStore}}" hint-placeholder-val="{{ false }}"><div style="padding: 12px; background: #F2F2EF; font-size: 13px; line-height: 1.45"><strong style="font-weight: 500; display: block">Age confirmed by your app store · {{storeRange}}</strong>{{storeNote}}</div></sc-if>
+      <sc-if value="{{isMaker}}" hint-placeholder-val="{{ false }}">
+        <p style="margin: 0; padding: 12px; background: #F2F2EF; font-size: 13px; line-height: 1.45">{{proNote}}</p>
+      </sc-if>
+      <div style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 11px; letter-spacing: 1.4px; text-transform: uppercase; color: #5F5F5B; font-weight: 500">Where you live</span><div role="radiogroup" aria-label="Where you live" style="display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px"><sc-for list="{{regs}}" as="g" hint-placeholder-count="4"><button type="button" role="radio" aria-checked="{{g.on}}" onClick="{{g.pick}}" style="{{g.s}}">{{g.label}}</button></sc-for></div><span style="font-size: 11px; color: #5F5F5B">From your phone’s region. Outside the US you choose your privacy settings next. Other countries: coming soon.</span></div>
+    </form>
+  </div>
+
+  <div style="position: absolute; left: 0; right: 0; bottom: 0; height: 160px; padding: 12px 20px 0; box-sizing: border-box; border-top: 1px solid #E6E6E3; background: #FFFFFF; display: flex; flex-direction: column; gap: 8px">
+    <a href="{{nextHref}}" style="height: 52px; border-radius: 26px; background: #1A1A1A; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 11px; letter-spacing: 2px; text-transform: uppercase">Continue</a>
+    <span style="font-size: 11px; color: #5F5F5B; text-align: center; display: flex; align-items: center; justify-content: center; gap: 3px; height: 44px; margin-top: 2px">By continuing you agree to the <a href="Terms.dc.html" style="text-decoration: underline; min-height: 44px; display: inline-flex; align-items: center">Terms &amp; conditions</a>.</span>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"ageSource":{"editor":"enum","default":"typed","options":["typed","appStore"],"section":"Age"},"storeRange":{"editor":"enum","default":"18+","options":["18+","16–17","13–15","under 13"],"section":"Age"},"typedAge":{"editor":"enum","default":"18+","options":["18+","16–17"],"section":"Age"},"$preview":{"width":390,"height":844}}'>
+const ROLES = [
+  { label: 'Stylist', desc: 'Post looks, save lookbooks' },
+  { label: 'Creator', desc: 'Stylists, influencers, models' },
+  { label: 'Designer', desc: 'Get tagged in looks' },
+  { label: 'Brand', desc: 'Shop from every look' },
+  { label: 'Manufacturer', desc: 'Make for designers and brands' },
+  { label: 'Business', desc: 'Boutiques, stores, agencies' }
+];
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { role: 'Stylist', reg: 'us' }; }
+  renderVals() {
+    const s = this.state;
+    const src0 = this.props.ageSource ?? 'typed'; const minor0 = src0 === 'appStore' ? (this.props.storeRange ?? '18+') === '16–17' : (this.props.typedAge ?? '18+') === '16–17';
+    const role = minor0 ? 'Stylist' : s.role;
+    const roles = ROLES.map((r) => { const lock = minor0 && r.label !== 'Stylist'; return { ...r, pressed: role === r.label ? 'true' : 'false', dis: String(lock), pick: () => { if (!lock) this.setState({ role: r.label }); },
+      style: 'min-height: 76px; padding: 12px; border-radius: 12px; text-align: left; display: flex; flex-direction: column; gap: 3px; cursor: pointer; ' + (role === r.label ? 'border: 1px solid #1A1A1A; background: #1A1A1A; color: #FFFFFF' : 'border: 1px solid #D0D0CC; background: #FFFFFF; color: #1A1A1A') + (lock ? '; opacity: .4; cursor: not-allowed' : '') }; });
+    const maker = role === 'Designer' || role === 'Brand' || role === 'Manufacturer' || role === 'Business'; const pro = role !== 'Stylist';
+    const TAKEN = ['noor.wears', 'lune.atelier', 'kofi.m']; const RESERVED = ['poseclip', 'stiqhy', 'admin', 'support', 'help', 'official', 'avamonroe', 'lumenquartet', 'thecrownband', 'djsolaris']; const un = (s.uname || '').replace(/^@/, '').toLowerCase(); const unBad = un && !/^[a-z0-9._]{3,24}$/.test(un); const unTaken = TAKEN.includes(un) || RESERVED.includes(un); const unRes = RESERVED.includes(un);
+    const src = this.props.ageSource ?? 'typed'; const sr = this.props.storeRange ?? '18+'; const fromStore = src === 'appStore'; const under = sr === '13–15' || sr === 'under 13'; const minor = fromStore ? sr === '16–17' : (this.props.typedAge ?? '18+') === '16–17';
+    return { typed: !fromStore, fromStore, storeRange: sr, storeNote: under ? ' POSECLIP is for people 16 and older, so we can’t make an account. Nothing you entered was kept.' : minor ? ' A parent or guardian needs to approve your account next.' : ' No birthday needed. We only get your age range, never your exact birthday.',
+      regs: [['us', 'US'], ['ca', 'Canada'], ['uk', 'UK'], ['eu', 'EU']].map(([k, l]) => ({ label: l, on: String(s.reg === k), pick: () => this.setState({ reg: k }), s: 'height: 38px; border-radius: 19px; font-size: 13px; cursor: pointer; ' + (s.reg === k ? 'border: 1px solid #1A1A1A; background: #1A1A1A; color: #FFFFFF' : 'border: 1px solid #D0D0CC; background: #FFFFFF; color: #1A1A1A') })),
+      uname: s.uname || '', typeUname: (e) => this.setState({ uname: e.target.value.replace(/\s/g, '') }), unameMsg: !un ? 'Usernames are unique: 3–24 letters, numbers, dots or underscores.' : unRes ? '@' + un + ' is reserved for a verified creator, designer, brand or public figure. If that’s you, verify to claim it.' : unTaken ? '@' + un + ' is taken. Try another, like @' + un + '.style' : unBad ? 'Use 3–24 letters, numbers, dots or underscores.' : '@' + un + ' is available', unameColor: !un ? '#5F5F5B' : unTaken || unBad ? '#8E2A22' : '#2E6B3A',
+      nextHref: unTaken || unBad ? '#' : minor ? 'ParentConsent.dc.html' : pro ? 'ProVerify.dc.html' : s.reg === 'us' ? 'Interests.dc.html' : 'PrivacyChoices.dc.html',
+      roles, isMaker: pro, isMinor: minor0, proNote: role + ' accounts verify next: ' + (role === 'Creator' ? 'your ID and a linked social account' : role === 'Manufacturer' ? 'your ID, business records and factory' : 'your ID, business records and ' + (role === 'Business' ? 'store' : 'website')) + '. You keep setting up while we review, then join the waitlist.',
+      nameLabel: maker ? (role === 'Manufacturer' ? 'Company name' : role === 'Business' ? 'Business name' : 'House or brand name') : 'Your name', namePh: maker ? (role === 'Manufacturer' ? 'Atelier Ribeiro Têxteis' : role === 'Business' ? 'Rue Boutique' : 'Maison Verre') : 'Noor Williams' };
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>POSECLIP · Report</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;display=swap">
+<style>[role="tab"],[role="radio"]{position:relative}[role="tab"]::after,[role="radio"]::after{content:"";position:absolute;left:0;right:0;top:50%;height:max(100%,44px);transform:translateY(-50%)}
+body{margin:0}
+a{color:inherit;text-decoration:none}
+button{font-family:inherit}
+input,textarea{font-family:inherit}
+
+:root{--snappy:linear(0, 0.022, 0.078, 0.154, 0.24, 0.331, 0.42, 0.505, 0.583, 0.654, 0.716, 0.77, 0.817, 0.856, 0.888, 0.915, 0.937, 0.954, 0.968, 0.979, 0.987, 0.993, 0.997, 1.001, 1.003, 1.004, 1.005, 1.005, 1.004, 1.003, 1.002, 1);--smooth:linear(0, 0.024, 0.082, 0.159, 0.245, 0.331, 0.415, 0.493, 0.564, 0.628, 0.684, 0.733, 0.775, 0.812, 0.843, 0.869, 0.891, 0.91, 0.926, 0.939, 0.949, 0.958, 0.966, 0.972, 0.977, 0.981, 0.985, 0.988, 0.99, 0.993, 0.996, 1);--bouncy:linear(0, 0.032, 0.111, 0.219, 0.341, 0.465, 0.582, 0.689, 0.782, 0.859, 0.922, 0.97, 1.005, 1.029, 1.044, 1.052, 1.054, 1.053, 1.048, 1.043, 1.036, 1.029, 1.023, 1.017, 1.012, 1.008, 1.004, 1.002, 1, 0.998, 0.998, 0.997, 0.997, 0.998, 1)}
+@keyframes iosRise{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+@keyframes iosSheet{from{translate:0 100%}to{translate:0 0}}@keyframes iosFade{from{opacity:0}to{opacity:1}}
+.ios-in>*{animation:iosRise 610ms var(--smooth) 40ms both}.ios-in>*:nth-child(2){animation-delay:85ms}.ios-in>*:nth-child(3){animation-delay:130ms}.ios-in>*:nth-child(4){animation-delay:175ms}.ios-in>*:nth-child(5){animation-delay:220ms}.ios-in>*:nth-child(6){animation-delay:265ms}.ios-in>*:nth-child(7){animation-delay:310ms}.ios-in>*:nth-child(8){animation-delay:355ms}.ios-in>*:nth-child(9){animation-delay:400ms}.ios-in>*:nth-child(n+10){animation-delay:400ms}
+.ios-sheet{animation:iosSheet 610ms var(--smooth) both}.ios-scrim{animation:iosFade 380ms ease-out both}
+a,button,[role=button]{transition:scale 380ms var(--snappy),opacity 200ms,background-color 250ms,color 250ms;-webkit-tap-highlight-color:transparent}
+a:not(.ios-scrim):active,button:active{scale:.97}.ios-tab:active{scale:.9}
+[role=switch],[role=radio],[role=tab],[aria-pressed]{transition:background-color 250ms,color 250ms,border-color 250ms,scale 380ms var(--snappy)}[role=switch]>span{transition:transform 380ms var(--bouncy),translate 380ms var(--bouncy),left 380ms var(--bouncy),margin 380ms var(--bouncy)}
+*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+@media (prefers-reduced-motion: reduce){.ios-in>*,.ios-sheet,.ios-scrim{animation:none}a,button{transition:none}}
+/*GLOBALHIT*/:where(a[href],button):not([style*="position"]):not(:has([style*="position: absolute"])){position:relative}:where(a[href],button):is([style*="position"],:not(:has([style*="position: absolute"])))::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+</style>
+</helmet>
+<div style="position: relative; width: var(--dw, 390px); height: var(--dh, 844px); overflow: hidden; background: #FFFFFF; color: #1A1A1A; font-family: Jost, system-ui, sans-serif">
+<div aria-hidden="true" style="position: absolute; inset: 0; background: #CBCBC7">
+    <span style="position: absolute; left: 0; right: 0; bottom: 0; height: 22%; background: #2B2A28"></span>
+    <svg style="position: absolute; left: 95px; top: 90px" width="200" height="520" viewBox="0 0 200 520" fill="#F4F4F2" stroke="#1A1A1A" stroke-width="1.4"><circle cx="100" cy="46" r="30"></circle><path d="M58 92 Q100 78 142 92 L156 260 L128 262 L124 500 L102 500 L100 300 L98 500 L76 500 L72 262 L44 260 Z"></path></svg>
+  </div>
+  <a class="ios-scrim" href="Look.dc.html" aria-label="Cancel" style="position: absolute; inset: 0; background: rgba(17,17,17,.5); display: block"></a>
+  <sc-if value="{{ask}}" hint-placeholder-val="{{ true }}">
+  <section class="ios-sheet" role="dialog" aria-label="Report this look" style="position: absolute; left: 0; right: 0; bottom: 0; background: #FFFFFF; border-radius: 22px 22px 0 0; padding: 10px 20px 40px; display: flex; flex-direction: column; gap: 10px">
+    <div style="display: flex; justify-content: center"><span style="width: 40px; height: 4px; border-radius: 2px; background: #D0D0CC"></span></div>
+    <h1 style="margin: 0; font-weight: 300; font-size: 26px">Report this look</h1>
+    <p style="margin: 0; font-size: 13px; color: #3A3A37">@kofi.m won’t know who reported it. What’s wrong?</p>
+    <div role="radiogroup" aria-label="Reason" style="border-top: 1px solid #1A1A1A">
+      <sc-for list="{{reasons}}" as="r" hint-placeholder-count="7">
+        <button role="radio" aria-checked="{{r.on}}" onClick="{{r.pick}}" style="width: 100%; min-height: 46px; display: flex; align-items: center; justify-content: space-between; border: 0; border-bottom: 1px solid #E6E6E3; background: transparent; font-size: 14px; color: #1A1A1A; cursor: pointer; text-align: left; padding: 0">{{r.label}}<span aria-hidden="true" style="{{r.dot}}"></span></button>
+      </sc-for>
+    </div>
+    <sc-if value="{{tida}}" hint-placeholder-val="{{ false }}"><a href="TakeItDown.dc.html" style="display: block; padding: 12px 14px; border-radius: 12px; background: #FBEDE8; color: #6E1F19; font-size: 14px; line-height: 1.45">Use our Take It Down request so we can remove it and any copies within 48 hours. ›</a></sc-if>
+      <p style="margin: 0; font-size: 12px; line-height: 1.5; color: #5F5F5B">Illegal where you live? Say which law and why in your report. Anyone, even without an account, can also report at poseclip.com/report. We tell you what we decided and why.</p>
+      <button onClick="{{submit}}" style="{{submitStyle}}">Submit report</button>
+  </section>
+  </sc-if>
+  <sc-if value="{{done}}" hint-placeholder-val="{{ false }}">
+  <section role="status" style="position: absolute; left: 0; right: 0; bottom: 0; background: #FFFFFF; border-radius: 22px 22px 0 0; padding: 26px 20px 30px; display: flex; flex-direction: column; gap: 12px; text-align: center">
+    <span aria-hidden="true" style="align-self: center; width: 56px; height: 56px; border-radius: 50%; background: #1A1A1A; display: flex; align-items: center; justify-content: center"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="2"><path d="M5 12l5 5 9-10"></path></svg></span>
+    <h1 style="margin: 0; font-weight: 300; font-size: 26px">Thanks for telling us</h1>
+    <p style="margin: 0; font-size: 14px; line-height: 1.5; color: #3A3A37">We review every report within 24 hours. We’ve hidden this look from your feed. You’ll get an update in Activity.</p>
+    <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; margin-top: 6px">
+      <a href="Block.dc.html" style="height: 52px; border-radius: 26px; border: 1px solid #1A1A1A; background: transparent; color: #1A1A1A; display: flex; align-items: center; justify-content: center; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; width: 100%">Block @kofi.m</a>
+      <a href="Main.dc.html" style="height: 54px; border-radius: 27px; border: 0; background: #1A1A1A; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; width: 100%">Done</a>
+    </div>
+  </section>
+  </sc-if>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+const REASONS = ['Intimate image of me shared without consent', 'Nudity or sexual content', 'Harassment or bullying', 'Hate speech or symbols', 'Fake or counterfeit piece', 'Scam or fraud', 'Uses my photo or design without permission', 'Illegal where I live', 'Something else'];
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { pick: -1, done: false }; }
+  renderVals() {
+    const s = this.state;
+    return {
+      tida: s.pick === 0, ask: !s.done, done: s.done,
+      reasons: REASONS.map((label, i) => ({ label, on: String(s.pick === i), pick: () => this.setState({ pick: i }),
+        dot: 'flex: none; width: 20px; height: 20px; border-radius: 50%; box-sizing: border-box; border: ' + (s.pick === i ? '6px solid #8E2A22' : '1.5px solid #8F8F8A') })),
+      submit: () => { if (s.pick >= 0) this.setState({ done: true }); },
+      submitStyle: 'height: 52px; border-radius: 26px; border: 0; margin-top: 4px; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; cursor: pointer; color: ' + (s.pick >= 0 ? '#FFFFFF' : '#6B6B66') + '; background: ' + (s.pick >= 0 ? '#8E2A22' : '#EDEDEA')
+    };
+  }
+}
+</script>
+</body>
+</html>

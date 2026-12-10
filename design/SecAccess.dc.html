@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>POSECLIP Staff · Access & secrets</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font-family:inherit}
+/*GLOBALHIT*/:where(a[href],button):not([style*="position"]):not(:has([style*="position: absolute"])){position:relative}:where(a[href],button):is([style*="position"],:not(:has([style*="position: absolute"])))::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+</style>
+</helmet>
+<div style="position: relative; width: 1440px; height: 900px; overflow: hidden; background: #F6F5F2; color: #1A1A1A; font-family: Jost, system-ui, sans-serif; display: grid; grid-template-columns: 240px minmax(0, 1fr)">
+  <nav aria-label="Staff" style="background: #161615; color: #FFFFFF; padding: 20px 14px; display: flex; flex-direction: column; gap: 4px">
+    <div style="display: flex; align-items: center; gap: 8px; padding: 0 8px 18px"><svg width="26" height="26" viewBox="0 0 96 96" aria-hidden="true"><path d="M80 74 H22 L59.28 29.57 A7 7 0 0 1 70.01 38.57 L49.44 63.08" fill="none" stroke="#FFFFFF" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M44 74 A22 22 0 0 0 36.14 57.15" fill="none" stroke="#E8957A" stroke-width="6" stroke-linecap="round"/></svg><span style="font-size: 12px; font-weight: 500; letter-spacing: 4px">POSECLIP</span><span style="margin-left: 4px; font-size: 9px; letter-spacing: 1.6px; text-transform: uppercase; padding: 3px 6px; border: 1px solid #5A5A55; border-radius: 4px; color: #CBCBC7">Security</span></div>
+    <a href="SecOverview.dc.html" aria-current="false" style="display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; color: #B9B9B5; background: transparent"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3l8 3v6c0 5-4 8-8 9-4-1-8-4-8-9V6z"/></svg>Security overview</a><a href="SecAlerts.dc.html" aria-current="false" style="display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; color: #B9B9B5; background: transparent"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M12 3l10 18H2z M12 10v5 M12 18h.01"/></svg>Threat alerts<span style="margin-left: auto; min-width: 22px; height: 20px; padding: 0 6px; border-radius: 10px; background: #8E2A22; color: #FFFFFF; font-size: 11px; display: flex; align-items: center; justify-content: center; box-sizing: border-box">5</span></a><a href="SecIncidents.dc.html" aria-current="false" style="display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; color: #B9B9B5; background: transparent"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 4h16v12H8l-4 4z M12 7v4 M12 13h.01"/></svg>Incidents<span style="margin-left: auto; min-width: 22px; height: 20px; padding: 0 6px; border-radius: 10px; background: #D4512A; color: #FFFFFF; font-size: 11px; display: flex; align-items: center; justify-content: center; box-sizing: border-box">1</span></a><a href="SecVulns.dc.html" aria-current="false" style="display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; color: #B9B9B5; background: transparent"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 6a4 4 0 018 0v2H8z M6 8h12v4a6 6 0 01-12 0z M3 12h3 M18 12h3 M4 18l3-2 M20 18l-3-2"/></svg>Vulnerabilities<span style="margin-left: auto; min-width: 22px; height: 20px; padding: 0 6px; border-radius: 10px; background: #3E3E3A; color: #FFFFFF; font-size: 11px; display: flex; align-items: center; justify-content: center; box-sizing: border-box">7</span></a><a href="SecAccess.dc.html" aria-current="page" style="display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; color: #FFFFFF; background: #2E2D2A"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M8 12a4 4 0 100-8 4 4 0 000 8z M11 10h10 M17 10v3 M20 10v2 M3 20a5 5 0 0110 0"/></svg>Access & secrets<span style="margin-left: auto; min-width: 22px; height: 20px; padding: 0 6px; border-radius: 10px; background: #3E3E3A; color: #FFFFFF; font-size: 11px; display: flex; align-items: center; justify-content: center; box-sizing: border-box">2</span></a><a href="SecFraud.dc.html" aria-current="false" style="display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; color: #B9B9B5; background: transparent"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 6h18v12H3z M3 10h18 M7 15h4"/></svg>Payment fraud<span style="margin-left: auto; min-width: 22px; height: 20px; padding: 0 6px; border-radius: 10px; background: #3E3E3A; color: #FFFFFF; font-size: 11px; display: flex; align-items: center; justify-content: center; box-sizing: border-box">4</span></a><a href="SecPrivacy.dc.html" aria-current="false" style="display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; color: #B9B9B5; background: transparent"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 10V8a6 6 0 0112 0v2 M5 10h14v11H5z M12 14v3"/></svg>Privacy requests<span style="margin-left: auto; min-width: 22px; height: 20px; padding: 0 6px; border-radius: 10px; background: #3E3E3A; color: #FFFFFF; font-size: 11px; display: flex; align-items: center; justify-content: center; box-sizing: border-box">3</span></a><a href="SecSensitive.dc.html" aria-current="false" style="display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; color: #B9B9B5; background: transparent"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z M12 15a3 3 0 100-6 3 3 0 000 6z"/></svg>Sensitive data<span style="margin-left: auto; min-width: 22px; height: 20px; padding: 0 6px; border-radius: 10px; background: #D4512A; color: #FFFFFF; font-size: 11px; display: flex; align-items: center; justify-content: center; box-sizing: border-box">2</span></a><a href="SecMonitor.dc.html" aria-current="false" style="display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; color: #B9B9B5; background: transparent"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M3 4h18v12H3z M8 20h8 M12 16v4 M6 12l3-3 3 2 5-5"/></svg>Account monitoring<span style="margin-left: auto; min-width: 22px; height: 20px; padding: 0 6px; border-radius: 10px; background: #3E3E3A; color: #FFFFFF; font-size: 11px; display: flex; align-items: center; justify-content: center; box-sizing: border-box">9</span></a><a href="StaffOverview.dc.html" aria-current="false" style="display: flex; align-items: center; gap: 12px; height: 40px; padding: 0 12px; border-radius: 8px; font-size: 14px; color: #B9B9B5; background: transparent"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 13h6V4H4z M14 20h6v-9h-6z M14 4v4h6V4z M4 20h6v-4H4z"/></svg>← Staff dashboard</a>
+    <div style="margin-top: auto; padding: 12px; border-top: 1px solid #2E2D2A; display: flex; align-items: center; gap: 10px">
+      <span aria-hidden="true" style="width: 32px; height: 32px; border-radius: 50%; background: #8E2A22; display: flex; align-items: center; justify-content: center; font-size: 12px">AK</span>
+      <span style="display: flex; flex-direction: column; font-size: 13px"><span>Alex Kim</span><span style="font-size: 11px; color: #9A9A94">Security lead · on call</span></span>
+    </div>
+  </nav>
+  <main style="display: flex; flex-direction: column; min-width: 0; overflow: hidden">
+    <header style="height: 64px; display: flex; align-items: center; gap: 16px; padding: 0 28px; background: #FFFFFF; border-bottom: 1px solid #E6E6E3">
+      <label style="flex: 1; max-width: 520px; height: 38px; border-radius: 19px; background: #F2F1EE; display: flex; align-items: center; gap: 10px; padding: 0 14px"><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#5F5F5B" stroke-width="1.6" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input aria-label="Search people, orders and looks" placeholder="Search people, orders, looks…" style="flex: 1; border: 0; background: transparent; font-size: 14px; outline-offset: 4px"><span style="font-size: 11px; color: #8F8F8A; border: 1px solid #D0D0CC; border-radius: 4px; padding: 1px 5px">⌘K</span></label>
+      <span style="margin-left: auto; display: flex; align-items: center; gap: 8px; font-size: 13px; color: #3A3A37"><span style="width: 8px; height: 8px; border-radius: 50%; background: #D4512A"></span>Threat level: elevated</span>
+      <span style="height: 30px; padding: 0 12px; border-radius: 15px; background: #8E2A22; color: #FFFFFF; font-size: 12px; display: flex; align-items: center">Incident SEC-014 open</span>
+    </header>
+    <div style="padding: 22px 28px 0; display: flex; align-items: flex-end; justify-content: space-between; gap: 16px">
+      <div><h1 style="margin: 0; font-weight: 300; font-size: 32px">Access & secrets</h1><p style="margin: 4px 0 0; font-size: 14px; color: #5F5F5B">Least access, passkeys for everyone, and keys rotated before they go stale.</p></div>
+      <div style="display: flex; gap: 8px"></div>
+    </div>
+    <div style="flex: 1; min-height: 0; padding: 18px 28px 24px; overflow: hidden"><div style="display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(0, 1fr); gap: 16px; height: 100%">
+  <section style="background: #FFFFFF; border: 1px solid #E6E6E3; border-radius: 12px; overflow: auto">
+    <div style="padding: 14px 18px; border-bottom: 1px solid #E6E6E3; display: flex; justify-content: space-between"><h2 style="margin: 0; font-size: 16px; font-weight: 500">Who can get into what</h2><span style="font-size: 13px; color: #5F5F5B">Quarterly review due Jan 5</span></div>
+    <div style="display: grid; grid-template-columns: minmax(0, 1fr) repeat(6, 62px) 84px; gap: 6px; padding: 10px 18px; font-size: 10px; letter-spacing: 1.8px; text-transform: uppercase; color: #5F5F5B"><span>Person</span><span>Supabase</span><span>Stripe</span><span>GitHub</span><span>Apple</span><span>Google</span><span>Staff</span><span>Sign-in</span></div>
+    <sc-for list="{{people}}" as="p" hint-placeholder-count="6">
+      <div style="display: grid; grid-template-columns: minmax(0, 1fr) repeat(6, 62px) 84px; gap: 6px; align-items: center; padding: 10px 18px; border-top: 1px solid #F0EFEC; font-size: 13px">
+        <span style="display: flex; flex-direction: column"><span style="font-size: 14px">{{p.name}}</span><span style="font-size: 12px; color: {{p.lastColor}}">{{p.last}}</span></span>
+        <span>{{p.a0}}</span><span>{{p.a1}}</span><span>{{p.a2}}</span><span>{{p.a3}}</span><span>{{p.a4}}</span><span>{{p.a5}}</span>
+        <span style="{{p.mfa}}">{{p.mfaText}}</span>
+      </div>
+    </sc-for>
+    <div style="padding: 12px 18px"><button onClick="{{revoke}}" style="height: 36px; padding: 0 16px; border-radius: 18px; font-size: 13px; cursor: pointer; display: inline-flex; align-items: center; justify-content: center; gap: 6px; border: 1px solid #D0D0CC; background: #FFFFFF; color: #1A1A1A; color: #8E2A22">{{revokeLabel}}</button></div>
+  </section>
+  <section style="background: #FFFFFF; border: 1px solid #E6E6E3; border-radius: 12px; overflow: auto">
+    <div style="padding: 14px 18px; border-bottom: 1px solid #E6E6E3"><h2 style="margin: 0; font-size: 16px; font-weight: 500">Secret keys</h2><span style="font-size: 12px; color: #5F5F5B">Stored in Supabase and EAS secrets only. Rotate every 90 days.</span></div>
+    <sc-for list="{{keys}}" as="k" hint-placeholder-count="6">
+      <div style="display: grid; grid-template-columns: minmax(0, 1fr) 110px 100px; gap: 10px; align-items: center; padding: 11px 18px; border-bottom: 1px solid #F0EFEC; font-size: 13px">
+        <span style="display: flex; flex-direction: column"><span style="font-size: 14px">{{k.name}}</span><span style="font-size: 12px; color: #5F5F5B">{{k.where}}</span></span>
+        <span style="color: {{k.color}}">{{k.due}}</span>
+        <button onClick="{{k.rotate}}" style="{{k.btn}}">{{k.cta}}</button>
+      </div>
+    </sc-for>
+  </section>
+</div></div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1440,"height":900}}'>
+const SEV = { Critical: ['#8E2A22', '#FFFFFF'], High: ['#FBEDE8', '#8E2A22'], Medium: ['#FFF4DD', '#8A5A00'], Low: ['#F2F1EE', '#3A3A37'] };
+const sev = (s) => 'justify-self: start; height: 22px; padding: 0 9px; border-radius: 11px; font-size: 11px; display: inline-flex; align-items: center; white-space: nowrap; background: ' + SEV[s][0] + '; color: ' + SEV[s][1];
+const P = [['Moe (founder)', 'Owner on all', 'oooooo', 'Passkey', 'Today'], ['Alex Kim', 'Security', 'arrrra', 'Passkey', 'Today'], ['Jordan Reyes', 'Moderation', '-----s', 'Passkey', '1 h ago'], ['Priya Nair', 'Seller trust', '-r---s', 'Passkey', 'Yesterday'], ['Sam Ortiz', 'Support', '-r---s', 'Passkey', 'Today'], ['Dev contractor', 'Ended Nov 15', 'w-w---', 'Password only', '41 days ago']];
+const SYM = { o: 'Owner', a: 'Admin', w: 'Write', r: 'Read', s: 'Staff', '-': '\u2014' };
+const KEYS = [['Stripe secret key', 'Edge functions \u00b7 payments', 84], ['Stripe webhook secret', 'Edge functions', 84], ['Supabase service role', 'Edge functions only', 40], ['Mux API token', 'Edge functions \u00b7 uploads', 51], ['Tracking API key', 'Edge functions', 12], ['Expo push access token', 'EAS secrets', 30]];
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { revoked: false, rot: {} }; }
+  renderVals() { const s = this.state;
+    const people = P.filter((x, i) => !(s.revoked && i === 5)).map(([name, role, acc, mfa, last]) => { const o = { name, last: role + ' \u00b7 ' + last, lastColor: role.startsWith('Ended') ? '#8E2A22' : '#5F5F5B', mfaText: mfa };
+      [...acc].forEach((c, i) => { o['a' + i] = SYM[c]; }); o.mfa = 'font-size: 12px; color: ' + (mfa === 'Passkey' ? '#2E7D4F' : '#8E2A22'); return o; });
+    const keys = KEYS.map(([name, where, age]) => { const r = s.rot[name], left = r ? 90 : 90 - age;
+      return { name, where, due: r ? 'Rotated today' : left <= 7 ? 'Due in ' + left + ' days' : left + ' days left', color: r ? '#2E7D4F' : left <= 7 ? '#8E2A22' : '#3A3A37',
+        cta: r ? 'Done' : 'Rotate', rotate: () => this.setState({ rot: { ...s.rot, [name]: true } }),
+        btn: 'height: 30px; border-radius: 15px; font-size: 12px; cursor: pointer; border: 1px solid ' + (left <= 7 && !r ? '#8E2A22' : '#D0D0CC') + '; background: ' + (left <= 7 && !r ? '#8E2A22' : '#FFFFFF') + '; color: ' + (left <= 7 && !r ? '#FFFFFF' : '#1A1A1A') }; });
+    return { people, keys, revoke: () => this.setState({ revoked: true }), revokeLabel: s.revoked ? 'Contractor access removed \u00b7 logged' : 'Remove the ended contractor\u2019s access (2 tools)' };
+  }
+}
+</script>
+</body>
+</html>

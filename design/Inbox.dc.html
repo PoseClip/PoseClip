@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>POSECLIP · Inbox</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@300;400;500;600&amp;display=swap">
+<style>
+body{margin:0}
+a{color:inherit;text-decoration:none}
+button,input{font-family:inherit}
+input::placeholder{color:#6B6B66}
+
+:root{--snappy:linear(0, 0.022, 0.078, 0.154, 0.24, 0.331, 0.42, 0.505, 0.583, 0.654, 0.716, 0.77, 0.817, 0.856, 0.888, 0.915, 0.937, 0.954, 0.968, 0.979, 0.987, 0.993, 0.997, 1.001, 1.003, 1.004, 1.005, 1.005, 1.004, 1.003, 1.002, 1);--smooth:linear(0, 0.024, 0.082, 0.159, 0.245, 0.331, 0.415, 0.493, 0.564, 0.628, 0.684, 0.733, 0.775, 0.812, 0.843, 0.869, 0.891, 0.91, 0.926, 0.939, 0.949, 0.958, 0.966, 0.972, 0.977, 0.981, 0.985, 0.988, 0.99, 0.993, 0.996, 1);--bouncy:linear(0, 0.032, 0.111, 0.219, 0.341, 0.465, 0.582, 0.689, 0.782, 0.859, 0.922, 0.97, 1.005, 1.029, 1.044, 1.052, 1.054, 1.053, 1.048, 1.043, 1.036, 1.029, 1.023, 1.017, 1.012, 1.008, 1.004, 1.002, 1, 0.998, 0.998, 0.997, 0.997, 0.998, 1)}
+@keyframes iosRise{from{opacity:0;translate:0 14px}to{opacity:1;translate:0 0}}
+@keyframes iosSheet{from{translate:0 100%}to{translate:0 0}}@keyframes iosFade{from{opacity:0}to{opacity:1}}
+.ios-in>*{animation:iosRise 610ms var(--smooth) 40ms both}.ios-in>*:nth-child(2){animation-delay:85ms}.ios-in>*:nth-child(3){animation-delay:130ms}.ios-in>*:nth-child(4){animation-delay:175ms}.ios-in>*:nth-child(5){animation-delay:220ms}.ios-in>*:nth-child(6){animation-delay:265ms}.ios-in>*:nth-child(7){animation-delay:310ms}.ios-in>*:nth-child(8){animation-delay:355ms}.ios-in>*:nth-child(9){animation-delay:400ms}.ios-in>*:nth-child(n+10){animation-delay:400ms}
+.ios-sheet{animation:iosSheet 610ms var(--smooth) both}.ios-scrim{animation:iosFade 380ms ease-out both}
+a,button,[role=button]{transition:scale 380ms var(--snappy),opacity 200ms,background-color 250ms,color 250ms;-webkit-tap-highlight-color:transparent}
+a:not(.ios-scrim):active,button:active{scale:.97}.ios-tab:active{scale:.9}
+[role=switch],[role=radio],[role=tab],[aria-pressed]{transition:background-color 250ms,color 250ms,border-color 250ms,scale 380ms var(--snappy)}[role=switch]>span{transition:transform 380ms var(--bouncy),translate 380ms var(--bouncy),left 380ms var(--bouncy),margin 380ms var(--bouncy)}
+*{scrollbar-width:none}*::-webkit-scrollbar{display:none}
+@media (prefers-reduced-motion: reduce){.ios-in>*,.ios-sheet,.ios-scrim{animation:none}a,button{transition:none}}
+/*GLOBALHIT*/:where(a[href],button):not([style*="position"]):not(:has([style*="position: absolute"])){position:relative}:where(a[href],button):is([style*="position"],:not(:has([style*="position: absolute"])))::after{content:"";position:absolute;left:50%;top:50%;width:max(100%,44px);height:max(100%,44px);transform:translate(-50%,-50%)}
+</style>
+</helmet>
+<div style="position: relative; width: var(--dw, 390px); height: var(--dh, 844px); overflow: hidden; background: #FFFFFF; color: #1A1A1A; font-family: Jost, system-ui, sans-serif">
+  <div class="ios-in" style="position: absolute; inset: 0 0 84px 0; overflow-y: auto">
+    <header style="display: flex; align-items: center; justify-content: space-between; padding: 59px 4px 0 4px">
+      <a href="Profile.dc.html" aria-label="Back to profile" style="width: 44px; height: 44px; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.5" aria-hidden="true"><path d="M15 5l-7 7 7 7"></path></svg></a>
+      <a href="NewMessage.dc.html" aria-label="New message" style="width: 44px; height: 44px; border: 0; background: transparent; display: flex; align-items: center; justify-content: center; cursor: pointer"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.4" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z M14 6l4 4"></path></svg></a>
+    </header>
+    <div style="padding: 0 16px; display: flex; justify-content: space-between; align-items: flex-end">
+      <h1 style="margin: 0; font-weight: 300; font-size: 36px">Inbox</h1>
+      <span style="font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: #5F5F5B">{{unread}} unread</span>
+    </div>
+    <label style="margin: 12px 16px 0; height: 44px; border-radius: 22px; background: #F2F2EF; display: flex; align-items: center; gap: 8px; padding: 0 14px">
+      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#1A1A1A" stroke-width="1.5" aria-hidden="true"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-4-4"></path></svg>
+      <span style="position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0)">Search messages</span>
+      <input type="search" placeholder="Search messages" style="flex: 1; border: 0; background: transparent; font-size: 15px; color: #1A1A1A">
+    </label>
+
+    <nav aria-label="Folders" style="display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); margin: 12px 16px 0; border-bottom: 1px solid #E6E6E3">
+      <sc-for list="{{tabs}}" as="t" hint-placeholder-count="3">
+        <button onClick="{{t.pick}}" aria-pressed="{{t.pressed}}" style="{{t.style}}">{{t.label}}</button>
+      </sc-for>
+    </nav>
+
+    <sc-for list="{{threads}}" as="m" hint-placeholder-count="5">
+      <a href="Chat.dc.html" style="display: grid; grid-template-columns: 48px minmax(0, 1fr) auto; gap: 12px; align-items: center; padding: 12px 16px; border-bottom: 1px solid #F0F0ED">
+        <span aria-hidden="true" style="position: relative; width: 48px; height: 48px; border-radius: 50%; background: {{m.bg}}; color: {{m.fg}}; font-size: 13px; display: flex; align-items: center; justify-content: center">{{m.mono}}<sc-if value="{{m.verified}}" hint-placeholder-val="{{ false }}"><span style="position: absolute; right: -2px; bottom: -2px; width: 18px; height: 18px; border-radius: 50%; background: #1A1A1A; border: 2px solid #FFFFFF; display: flex; align-items: center; justify-content: center"><svg width="8" height="8" viewBox="0 0 24 24" fill="none" stroke="#FFFFFF" stroke-width="4"><path d="M5 12l5 5 9-10"></path></svg></span></sc-if></span>
+        <span style="display: flex; flex-direction: column; gap: 2px; min-width: 0">
+          <span style="{{m.nameStyle}}">{{m.name}}</span>
+          <span style="{{m.snipStyle}}">{{m.snip}}</span>
+        </span>
+        <span style="display: flex; flex-direction: column; align-items: flex-end; gap: 6px">
+          <span style="font-size: 11px; color: #5F5F5B">{{m.when}}</span>
+          <sc-if value="{{m.unread}}" hint-placeholder-val="{{ false }}"><span style="width: 9px; height: 9px; border-radius: 50%; background: #8E2A22"></span></sc-if>
+        </span>
+      </a>
+    </sc-for>
+    <sc-if value="{{empty}}" hint-placeholder-val="{{ false }}">
+      <p style="margin: 40px 16px; text-align: center; font-size: 14px; color: #5F5F5B">No messages here yet.</p>
+    </sc-if>
+  </div>
+
+  <nav aria-label="Main" style="position: absolute; left: 0; right: 0; bottom: 0; height: 84px; background: rgba(17,17,17,.96); border-top: 1px solid #262624; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); align-items: start; padding: 0 8px 0; box-sizing: border-box; font-size: 11px; letter-spacing: 1px; text-transform: uppercase"><a href="Main.dc.html" class="ios-tab" style="height: 48px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #A8A8A2; font-weight: 500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="7" height="9" rx="1.5"></rect><rect x="13" y="4" width="7" height="5" rx="1.5"></rect><rect x="13" y="11" width="7" height="9" rx="1.5"></rect><rect x="4" y="15" width="7" height="5" rx="1.5"></rect></svg>Feed</a><a href="Runway.dc.html" class="ios-tab" style="height: 48px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #A8A8A2; font-weight: 500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21l3-18 3 18"></path><path d="M7.5 14h9"></path><circle cx="12" cy="3.5" r=".5"></circle></svg>Runway</a><a href="Capture.dc.html" aria-label="Shoot a new look" class="ios-tab" style="justify-self: center; width: 48px; height: 48px; margin-top: -8px; border-radius: 50%; background: #FFFFFF; box-shadow: 0 0 0 4px #111111; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#111111" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"></path></svg></a><a href="Highlights.dc.html" class="ios-tab" style="height: 48px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #A8A8A2; font-weight: 500"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h10l4 4v12H5z"></path><path d="M9 11h6M9 15h6"></path></svg>Editorial</a><a href="Profile.dc.html" aria-current="page" class="ios-tab" style="height: 48px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; color: #FFFFFF; font-weight: 600"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="4"></circle><path d="M4 20c1.5-4 4.5-6 8-6s6.5 2 8 6"></path></svg>Me</a></nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+const M = [
+  { f: 'Primary', mono: 'LA', bg: '#E4DDCD', fg: '#1A1A1A', verified: true, name: 'Lune Atelier', snip: 'They run true. A 38 is on hold for you until Friday.', when: '9:41', unread: true },
+  { f: 'Primary', mono: 'AL', bg: '#EDEDEA', fg: '#1A1A1A', verified: false, name: 'ava.lune', snip: 'Shared a look: Black Column', when: '8:12', unread: true },
+  { f: 'Primary', mono: 'PC', bg: '#111111', fg: '#FFFFFF', verified: true, name: 'POSECLIP Support', snip: 'Your order PC-48213 is on its way.', when: 'Yesterday', unread: false },
+  { f: 'Primary', mono: 'MV', bg: '#1A1A1A', fg: '#FFFFFF', verified: true, name: 'Maison Verre', snip: 'Thank you for the six angles — may we repost?', when: 'Mon', unread: false },
+  { f: 'Requests', mono: 'JK', bg: '#BFD8D2', fg: '#1A1A1A', verified: false, name: 'jules.k', snip: 'Hi! Where is the tank from?', when: 'Sun', unread: true },
+  { f: 'Requests', mono: 'RO', bg: '#CBCBC7', fg: '#1A1A1A', verified: false, name: 'r.okafor', snip: 'Would love to style you for a shoot', when: 'Sat', unread: false },
+  { f: 'Sellers', mono: 'LA', bg: '#E4DDCD', fg: '#1A1A1A', verified: true, name: 'Lune Atelier', snip: 'Order #4821 ships tomorrow.', when: '9:41', unread: true },
+  { f: 'Sellers', mono: 'KŌ', bg: '#5E3D2B', fg: '#FFFFFF', verified: true, name: 'Kōbō', snip: 'Restock alert: leather overshirt, M', when: 'Tue', unread: false }
+];
+class Component extends DCLogic {
+  constructor(p){ super(p); this.state = { f: 'Primary' }; }
+  renderVals() {
+    const s = this.state;
+    const n = (f) => M.filter((m) => m.f === f && m.unread).length;
+    const tabs = ['Primary', 'Requests', 'Sellers'].map((f) => ({ label: f + (n(f) ? ' (' + n(f) + ')' : ''), pressed: s.f === f ? 'true' : 'false', pick: () => this.setState({ f }),
+      style: 'height: 42px; border: 0; background: transparent; font-size: 11px; letter-spacing: 1.2px; text-transform: uppercase; cursor: pointer; margin-bottom: -1px; ' + (s.f === f ? 'color: #1A1A1A; font-weight: 600; border-bottom: 1.5px solid #1A1A1A' : 'color: #5F5F5B; border-bottom: 1.5px solid transparent') }));
+    const threads = M.filter((m) => m.f === s.f).map((m) => ({ ...m,
+      nameStyle: 'font-size: 15px; ' + (m.unread ? 'font-weight: 600' : 'font-weight: 400'),
+      snipStyle: 'font-size: 13px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; ' + (m.unread ? 'color: #1A1A1A' : 'color: #5F5F5B') }));
+    return { tabs, threads, empty: threads.length === 0, unread: M.filter((m) => m.unread).length };
+  }
+}
+</script>
+</body>
+</html>
