@@ -139,9 +139,17 @@ create table consent_appeals (
   decision text,
   decided_at timestamptz,
   -- Appeal documents are deleted 30 days after the decision unless the law requires keeping them longer.
-  delete_after timestamptz generated always as (decided_at + interval '30 days') stored,
+  -- (Kept by the trigger below: timestamptz + interval is not immutable, so it can't be a generated column.)
+  delete_after timestamptz,
   created_at timestamptz not null default now()
 );
+
+create or replace function consent_appeals_retention() returns trigger language plpgsql as $$
+begin
+  new.delete_after := case when new.decided_at is null then null else new.decided_at + interval '30 days' end;
+  return new;
+end $$;
+create trigger consent_appeals_retention before insert or update on consent_appeals for each row execute function consent_appeals_retention();
 
 -- ---------------------------------------------------------------------------
 -- Looks, clips, pieces and tags
