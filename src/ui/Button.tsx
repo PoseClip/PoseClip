@@ -69,7 +69,7 @@ export function Button({ title, variant = 'filled', size = 'l', href, replace, l
           {title}
         </Text>
       ) : (
-        <Label size={11} weight={variant === 'filledLight' ? 500 : 400} letterSpacing={size === 'l' ? 2 : 1.4} color={fg}>
+        <Label size={11} weight={400} letterSpacing={size === 'l' ? 2 : 1.4} color={fg}>
           {title}
         </Label>
       )}

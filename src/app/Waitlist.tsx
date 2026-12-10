@@ -41,7 +41,7 @@ export default function WaitlistScreen() {
     <Screen>
       <ScreenScroll form>
         <Rise>
-          <Header leading="none" center="wordmark" />
+          <Header leading="none" center="wordmarkText" />
           <ScreenTitle
             title={open ? 'You’re in' : 'You’re on the list'}
             style={{ paddingTop: 12 }}

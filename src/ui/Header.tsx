@@ -16,7 +16,8 @@ export interface HeaderProps {
   /** Accessibility label for the leading button when the design names one ("Back to settings"). */
   backLabel?: string;
   /** Center: the wordmark (default), a tracked label, or custom. */
-  center?: 'wordmark' | string | React.ReactNode;
+  /** wordmark = mark + word; wordmarkText = the word alone, as the access and consent designs draw it. */
+  center?: 'wordmark' | 'wordmarkText' | string | React.ReactNode;
   /** Right-side 44 pt slot. */
   right?: React.ReactNode;
   onDark?: boolean;
@@ -48,8 +49,8 @@ export function Header({ leading = 'back', backHref, backLabel, center = 'wordma
         </Press>
       )}
       <View style={{ flex: 1, alignItems: 'center' }}>
-        {center === 'wordmark' ? (
-          <Wordmark onDark={onDark} />
+        {center === 'wordmark' || center === 'wordmarkText' ? (
+          <Wordmark variant={center === 'wordmark' ? 'header' : 'headerText'} onDark={onDark} />
         ) : typeof center === 'string' ? (
           <Label letterSpacing={1.5} color={onDark ? color.darkText : color.sub}>
             {center}

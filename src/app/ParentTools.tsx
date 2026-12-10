@@ -41,7 +41,7 @@ export default function ParentToolsScreen() {
     <Screen>
       <ScreenScroll>
         <Rise>
-          <Header backHref="/ParentApprove" />
+          <Header center="wordmarkText" backHref="/ParentApprove" />
           <ScreenTitle title="Parent tools" right={<Label color={color.sub}>{teen}</Label>} />
           {step === 'main' ? (
             <View>

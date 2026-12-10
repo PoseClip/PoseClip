@@ -20,6 +20,7 @@ export type IconName =
   | 'comment'
   | 'save'
   | 'share'
+  | 'shareUp'
   | 'more'
   | 'bell'
   | 'bag'
@@ -97,6 +98,8 @@ export function Icon({ name, size = 20, color: c = color.ink, strokeWidth, fill 
         return <Path d="M6 3h12v18l-6-4-6 4z" fill={fill} stroke={c} strokeWidth={sw} strokeLinejoin="round" />;
       case 'share':
         return <Path d="M4 12l16-8-6 16-3-6z" {...common} />;
+      case 'shareUp':
+        return <Path d="M12 15V4M8 8l4-4 4 4M5 12v7h14v-7" {...common} />;
       case 'more':
         return (
           <G fill={c}>

@@ -58,7 +58,7 @@ export default function DropsScreen() {
               <BellGlyph size={20} strokeWidth={1.4} />
             </Press>
             <Press accessibilityLabel="Share the drops calendar" onPress={() => setShareOpen(true)} style={{ width: 44, height: 44, alignItems: 'center', justifyContent: 'center' }}>
-              <Icon name="share" size={20} color={color.ink} strokeWidth={1.4} />
+              <Icon name="shareUp" size={20} color={color.ink} strokeWidth={1.4} />
             </Press>
           </View>
         }

@@ -43,7 +43,7 @@ export default function SetPasswordScreen() {
     <Screen>
       <ScreenScroll form>
         <Rise>
-          <Header backHref="/AccessCode" center="wordmark" />
+          <Header backHref="/AccessCode" center="wordmarkText" />
           <ScreenTitle title="New password" right={<Label color={color.sub}>Almost in</Label>} />
           <Text size={14} lineHeight={1.5} color={color.body} style={{ marginTop: 14, marginHorizontal: 16 }}>
             You’re in. Create a new password to finish. Next time, just sign in with your username and this password.

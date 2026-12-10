@@ -41,7 +41,7 @@ export default function MadeToDemandScreen() {
         backHref="/Drops"
         right={
           <Press accessibilityLabel="Share this pre-order" onPress={() => setShareOpen(true)} style={{ width: 44, height: 44, alignItems: 'center', justifyContent: 'center' }}>
-            <Icon name="share" size={20} strokeWidth={1.4} />
+            <Icon name="shareUp" size={20} strokeWidth={1.4} />
           </Press>
         }
       />

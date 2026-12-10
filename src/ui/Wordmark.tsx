@@ -15,8 +15,8 @@ export function AngleClipMark({ size = 20, ink = color.ink, arc = color.oxblood,
 }
 
 export interface WordmarkProps {
-  /** header: 20 pt mark + 11 pt tracked word (screen headers). masthead: 38 pt mark + 34 pt word (feed). */
-  variant?: 'header' | 'masthead' | 'welcome';
+  /** header: 20 pt mark + 11 pt tracked word. headerText: the word alone (access, consent and privacy screens). masthead: 38 pt mark + 34 pt word (feed). */
+  variant?: 'header' | 'headerText' | 'masthead' | 'welcome';
   onDark?: boolean;
   style?: StyleProp<ViewStyle>;
 }
@@ -25,10 +25,10 @@ export interface WordmarkProps {
 export function Wordmark({ variant = 'header', onDark, style }: WordmarkProps) {
   const ink = onDark ? color.paper : color.ink;
   const arc = onDark ? color.ember : color.oxblood;
-  if (variant === 'header') {
+  if (variant === 'header' || variant === 'headerText') {
     return (
       <View accessibilityRole="header" accessibilityLabel="POSECLIP" style={[{ flexDirection: 'row', alignItems: 'center', gap: 6 }, style]}>
-        <AngleClipMark size={20} ink={ink} arc={arc} weight={10} arcWeight={7} />
+        {variant === 'header' ? <AngleClipMark size={20} ink={ink} arc={arc} weight={10} arcWeight={7} /> : null}
         <Text size={11} weight={500} letterSpacing={5} color={ink}>
           POSECLIP
         </Text>

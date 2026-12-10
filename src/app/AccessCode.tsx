@@ -42,7 +42,7 @@ export default function AccessCodeScreen() {
     <Screen>
       <ScreenScroll form>
         <Rise>
-          <Header backHref="/AccessEmail" center="wordmark" />
+          <Header backHref="/AccessEmail" center="wordmarkText" />
           <ScreenTitle title="Enter your code" right={<Label color={color.sub}>Access</Label>} />
           <Text size={14} lineHeight={1.5} color={color.body} style={{ marginTop: 14, marginHorizontal: 16 }}>
             {`Enter the code from your email. Waitlist and referral codes both work here, once each. Each member’s code covers ${INVITE_CODE_SEATS} people in total, including them.`}

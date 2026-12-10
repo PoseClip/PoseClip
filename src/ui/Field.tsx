@@ -16,12 +16,12 @@ export interface FieldProps extends TextInputProps {
 
 /**
  * Underlined text field from the design: 11 pt tracked label, 44 pt input,
- * 1 px ink underline. The label is tied to the input for VoiceOver.
+ * 1 px ink underline (#1A1A1A in every design, focused or not). The label is tied to the input for VoiceOver.
  */
 export function Field({ label, hint, hintColor, onDark, containerStyle, right, style, ...rest }: FieldProps) {
   const [focused, setFocused] = useState(false);
   const fg = onDark ? color.paper : color.ink;
-  const line = onDark ? (focused ? color.paper : 'rgba(255,255,255,.5)') : focused ? color.ink : color.lineStrong;
+  const line = onDark ? (focused ? color.paper : 'rgba(255,255,255,.5)') : color.ink;
   return (
     <View style={[{ gap: 2 }, containerStyle]}>
       <Label color={onDark ? color.darkText : color.body}>{label}</Label>

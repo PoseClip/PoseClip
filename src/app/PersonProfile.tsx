@@ -130,7 +130,7 @@ export default function PersonProfileScreen() {
             right={
               <View style={{ flexDirection: 'row' }}>
                 <Press accessibilityLabel="Share profile" onPress={() => setShareOpen(true)} style={{ width: 44, height: 44, alignItems: 'center', justifyContent: 'center' }}>
-                  <Icon name="share" size={19} strokeWidth={1.4} />
+                  <Icon name="shareUp" size={19} strokeWidth={1.4} />
                 </Press>
                 <Press
                   accessibilityLabel="More: copy link, mute, restrict, report or block"

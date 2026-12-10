@@ -69,11 +69,12 @@ export function Figure({ angle = 'Front', height = 300, jacket = color.sand, tro
 }
 
 /** Initials avatar: 32 pt circle with 11 pt semibold initials (or custom size/colors). */
-export function Avatar({ initials, size = 32, bg = color.paper, fg = color.ink }: { initials: string; size?: number; bg?: string; fg?: string }) {
+export function Avatar({ initials, size = 32, bg = color.paper, fg = color.ink, weight = 400 }: { initials: string; size?: number; bg?: string; fg?: string; weight?: 300 | 400 | 500 | 600 }) {
+  const family = weight === 300 ? 'Jost_300Light' : weight === 500 ? 'Jost_500Medium' : weight === 600 ? 'Jost_600SemiBold' : 'Jost_400Regular';
   return (
     <Svg width={size} height={size} aria-hidden>
       <Circle cx={size / 2} cy={size / 2} r={size / 2} fill={bg} />
-      <SvgText x={size / 2} y={size / 2 + size * 0.13} textAnchor="middle" fontSize={Math.max(11, size * 0.34)} fontFamily="Jost_600SemiBold" fill={fg}>
+      <SvgText x={size / 2} y={size / 2 + size * 0.13} textAnchor="middle" fontSize={Math.max(11, size * 0.34)} fontFamily={family} fill={fg}>
         {initials}
       </SvgText>
     </Svg>

@@ -29,7 +29,7 @@ export default function MessagePrivacyTeenScreen() {
 
   return (
     <Screen>
-      <Header backHref="/Settings" backLabel="Back to settings" />
+      <Header center="wordmarkText" backHref="/Settings" backLabel="Back to settings" />
       <ScreenScroll>
         <Rise>
           <ScreenTitle title="Messages" right={<Label color={color.sub}>Privacy</Label>} />

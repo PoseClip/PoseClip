@@ -49,8 +49,9 @@ export default function HelpScreen() {
       <Header
         backHref="/Settings"
         backLabel="Back to settings"
-        center={
-          <View accessibilityRole="image" accessibilityLabel="POSECLIP">
+        center={null}
+        right={
+          <View accessibilityRole="image" accessibilityLabel="POSECLIP" style={{ paddingRight: 12 }}>
             <AngleClipMark size={26} weight={9} arcWeight={6} />
           </View>
         }

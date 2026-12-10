@@ -46,7 +46,7 @@ export default function ParentApproveScreen() {
     <Screen>
       <ScreenScroll>
         <Rise>
-          <Header backHref="/ParentConsent" />
+          <Header center="wordmarkText" backHref="/ParentConsent" />
           <ScreenTitle title={`Approve ${teen}`} right={<Label color={color.sub}>Parent</Label>} />
           {step === 'form' ? (
             <View>
