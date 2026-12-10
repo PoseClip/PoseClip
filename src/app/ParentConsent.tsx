@@ -31,7 +31,7 @@ export default function ParentConsentScreen() {
     <Screen>
       <ScreenScroll form>
         <Rise>
-          <Header backHref="/SignUp" />
+          <Header backHref="/SignUp" backLabel="Back to sign up" />
           <ScreenTitle title="Ask a parent" right={<Label color={color.sub}>Under 18</Label>} />
           {step === 'ask' ? (
             <View>

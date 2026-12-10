@@ -231,6 +231,7 @@ export default function ProVerifyScreen() {
       <ScreenScroll form bottomBar={barHeight + Math.max(insets.bottom, 34) - 12}>
         <Header
           backHref="/SignUp"
+          backLabel="Back to create account"
           sidePadding={8}
           center={
             <Label letterSpacing={3} color={color.ink}>

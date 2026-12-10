@@ -28,7 +28,7 @@ export default function ConsentAppealScreen() {
     <Screen>
       <ScreenScroll form>
         <Rise>
-          <Header backHref="/Welcome" />
+          <Header backHref="/Welcome" backLabel="Back to start" />
           <ScreenTitle title="Account blocked" right={<Label color={color.oxblood}>Appeal</Label>} />
           <View style={{ marginTop: 16, marginHorizontal: 16, paddingVertical: 14, paddingHorizontal: 16, borderLeftWidth: 3, borderLeftColor: color.oxblood, backgroundColor: '#F7F1F0' }}>
             <Text size={14} lineHeight={1.5} color={color.body}>
