@@ -23,6 +23,8 @@ import { StepHeader, UploadRow, useUploadProgress, draftActions, lookLabel, useD
  * `memorial=1` previews the private result.
  */
 const TONES = ['#CBCBC7', '#D6D1C8', '#E2E2DE', '#D6D1C8', '#CBCBC7', '#EDEDEA'];
+/** The design's tagged line, shown when the draft has no pieces yet (opening /Posting directly). */
+const SAMPLE_TAGGED = { count: 5, brands: ['Maison Verre', 'Halden', 'Arc Studio'] };
 
 export default function PostingScreen() {
   const params = useLocalSearchParams<{ state?: string; memorial?: string }>();
@@ -36,7 +38,6 @@ export default function PostingScreen() {
 
   useEffect(() => {
     draftActions.ensureClips();
-    draftActions.ensurePieces();
   }, []);
 
   const angles = clips.length ? clips.map((c) => c.angle) : ['Front', 'Walk', 'Sit', '3/4', 'Back', 'Detail'];
@@ -51,7 +52,7 @@ export default function PostingScreen() {
     if (done && finalVisibility !== visibility) draftActions.setVisibility(finalVisibility);
   }, [done, finalVisibility, visibility]);
 
-  const brands = Array.from(new Set(pieces.map((p) => p.brand)));
+  const tagged = pieces.length ? { count: pieces.length, brands: Array.from(new Set(pieces.map((p) => p.brand))) } : SAMPLE_TAGGED;
   const label = lookLabel(lookNumber);
 
   return (
@@ -78,7 +79,7 @@ export default function PostingScreen() {
             </View>
             <View style={{ marginTop: 18, marginHorizontal: 16, paddingVertical: 12, paddingHorizontal: 14, backgroundColor: color.surface }}>
               <Text size={13} color={color.body}>
-                {pieces.length} pieces tagged · {brands.slice(0, 3).join(', ')}
+                {tagged.count} pieces tagged · {tagged.brands.slice(0, 3).join(', ')}
               </Text>
             </View>
           </Rise>

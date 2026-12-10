@@ -89,14 +89,10 @@ export default function CompleteLookScreen() {
                   setOff((o) => ({ ...o, [p.id]: on[i] }));
                   setAdded(false);
                 }}
-                onSize={
-                  p.sizes.length > 1
-                    ? () => {
-                        setSz((s) => ({ ...s, [p.id]: ((s[p.id] ?? p.defaultSize) + 1) % p.sizes.length }));
-                        setAdded(false);
-                      }
-                    : undefined
-                }
+                onSize={() => {
+                  setSz((s) => ({ ...s, [p.id]: ((s[p.id] ?? p.defaultSize) + 1) % p.sizes.length }));
+                  setAdded(false);
+                }}
               />
             ))}
           </View>

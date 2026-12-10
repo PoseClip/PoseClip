@@ -1,7 +1,7 @@
 import React, { useEffect, useState } from 'react';
 import { View } from 'react-native';
 import { useLocalSearchParams, useRouter } from 'expo-router';
-import { Screen, ScreenScroll, Press, Chip, ChipRow, Skeleton, EmptyState, ErrorState, Icon } from '@/ui';
+import { Screen, ScreenScroll, Press, Chip, ChipRow, Skeleton, EmptyState, ErrorState } from '@/ui';
 import { useListLoad } from '@/components/profile';
 import { Rise } from '@/motion';
 import { Text, Label } from '@/theme/Text';
@@ -97,7 +97,9 @@ export default function ClipsScreen() {
               <Text size={15}>Transition</Text>
               <View style={{ flexDirection: 'row', alignItems: 'center', gap: 4 }}>
                 <Label letterSpacing={1.6}>{transition}</Label>
-                <Icon name="chevronDown" size={14} color={color.ink} />
+                <Text size={11} color={color.ink} accessible={false}>
+                  ▾
+                </Text>
               </View>
             </Press>
             {pickTransition ? (

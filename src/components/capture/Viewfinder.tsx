@@ -14,7 +14,7 @@ export interface ViewfinderProps {
   figureAngle: AngleName | 'Side';
   /** Slide the figure 18 % right and shrink it (Angle Proof's "step into the outline"). */
   figureOffTarget?: boolean;
-  /** Drawn over the picture: HUD, brackets, ring, outline. */
+  /** Drawn over the picture: HUD, ring, outline. */
   children?: React.ReactNode;
   style?: StyleProp<ViewStyle>;
 }
@@ -39,7 +39,7 @@ export function Viewfinder({ camera, figureAngle, figureOffTarget, children, sty
       {children}
       {camera ? <PermissionGate status={camera.status} onAllow={() => void camera.requestPermission()} onOpenSettings={camera.openSettings} /> : null}
       {__DEV__ && camera && camera.status === 'mock' && !cameraModuleAvailable ? (
-        <Text size={11} color={color.ink} style={{ position: 'absolute', left: 14, right: 14, top: 46 }}>
+        <Text size={11} lineHeight={1.3} color="rgba(26,26,26,.55)" style={{ position: 'absolute', right: 14, top: 46, maxWidth: 120, textAlign: 'right' }}>
           Camera unavailable in this build — open with npx expo run:ios
         </Text>
       ) : null}

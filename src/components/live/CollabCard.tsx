@@ -8,10 +8,11 @@ import type { CollabBrief } from './liveData';
 
 /**
  * A paid collab brief for a creator: brand, title, what you get (85% via
- * splitCollab), the ask, the deadline, and Join / Joined.
+ * splitCollab, rounded to whole dollars), the ask, the deadline, and Join / Joined.
  */
 export function CollabCard({ brief, joined, onToggle }: { brief: CollabBrief; joined: boolean; onToggle: () => void }) {
-  const youGet = formatUSD(splitCollab(brief.feeCents).creatorCents);
+  // The design shows whole dollars: Math.round(fee × 85%), e.g. $350 → $298.
+  const youGet = formatUSD(Math.round(splitCollab(brief.feeCents).creatorCents / 100) * 100);
   return (
     <View style={{ paddingVertical: 14, borderBottomWidth: 1, borderBottomColor: color.line, gap: 6 }}>
       <View style={{ flexDirection: 'row', justifyContent: 'space-between', gap: 10 }}>

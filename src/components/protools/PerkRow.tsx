@@ -4,7 +4,8 @@ import { Text } from '@/theme/Text';
 import { color } from '@/theme/tokens';
 
 export interface Perk {
-  icon: string;
+  /** A glyph drawn as text, or an element such as an `Icon`. */
+  icon: React.ReactNode;
   t: string;
   b: string;
 }
@@ -15,7 +16,7 @@ export function PerkRow({ icon, t, b, size = 32 }: Perk & { size?: 32 | 36 }) {
   return (
     <View accessible accessibilityLabel={`${t}. ${b}`} style={{ flexDirection: 'row', gap: 14, paddingVertical: big ? 16 : 14, borderBottomWidth: 1, borderBottomColor: color.line }}>
       <View style={{ width: size, height: size, borderRadius: size / 2, backgroundColor: color.surface, alignItems: 'center', justifyContent: 'center' }}>
-        <Text size={big ? 15 : 14}>{icon}</Text>
+        {typeof icon === 'string' ? <Text size={big ? 15 : 14}>{icon}</Text> : icon}
       </View>
       <View style={{ flex: 1, gap: 2 }}>
         <Text size={big ? 16 : 15}>{t}</Text>

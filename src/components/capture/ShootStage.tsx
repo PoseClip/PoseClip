@@ -9,7 +9,6 @@ import type { ShootView } from './useShootTimeline';
 import type { CameraState } from './useCamera';
 import { CaptureHeader, FlipCameraButton } from './CaptureHeader';
 import { Viewfinder } from './Viewfinder';
-import { TrackBox } from './TrackBox';
 import { AngleHud } from './AngleHud';
 import { ProgressRing } from './ProgressRing';
 import { ShotList } from './ShotList';
@@ -44,7 +43,8 @@ export interface ShootStageProps {
 
 /**
  * The six-angle shoot laid out as in design/Capture.dc.html: header, 18 pt
- * viewfinder with brackets, HUD and countdown ring, shot list, mode strip,
+ * viewfinder (up to 540 pt, filling what the controls leave), HUD and
+ * countdown ring, shot list, mode strip,
  * Angle Proof link and the voice · shutter · skip row. Capture drives it with
  * useShootTimeline; CoachCapture shows it frozen under the tour.
  */
@@ -57,7 +57,6 @@ export function ShootStage({ view, mode, voice, camera, title = 'Look 08 · Shoo
 
       <Target id="finder" onTarget={onTarget} style={{ flex: 1, maxHeight: 544 }}>
         <Viewfinder camera={camera} figureAngle={figureAngle} style={{ flex: 1, maxHeight: 540 }}>
-          <TrackBox visible={view.tracking} close={view.trackClose} stroke={view.trackColor} />
           <AngleHud counter={view.counter} counterSuffix={mode} seen={{ label: view.seen, on: view.seenOn }} rec={view.recording ? view.secs : null} angle={view.angle} line={view.line} angleSpacing={0.5} onTarget={onTarget} />
           <Target id="ring" onTarget={onTarget} style={{ position: 'absolute', right: 10, bottom: 10, padding: 4 }}>
             <ProgressRing progress={view.ringProgress} text={view.ringText} stroke={view.ringColor} />
@@ -69,7 +68,7 @@ export function ShootStage({ view, mode, voice, camera, title = 'Look 08 · Shoo
         <ShotList shots={view.shots} onPick={inert ? undefined : onPickShot} style={{ marginTop: 0, marginHorizontal: 0 }} />
       </Target>
 
-      <Target id="controls" onTarget={onTarget} style={{ flex: 1, marginHorizontal: 8 }}>
+      <Target id="controls" onTarget={onTarget} style={{ marginHorizontal: 8 }}>
         <ModePicker value={mode} onChange={(m) => onPickMode?.(m)} disabled={inert} />
         <PillButton
           title="Angle Proof · 4 set shots"
@@ -85,6 +84,7 @@ export function ShootStage({ view, mode, voice, camera, title = 'Look 08 · Shoo
         />
         <CameraControls
           sidePadding={20}
+          style={{ flex: 0 }}
           left={<PillButton title={voice ? 'Voice on' : 'Voice off'} pressed={voice} onPress={onToggleVoice} />}
           center={
             view.done ? (

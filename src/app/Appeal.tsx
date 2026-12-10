@@ -54,7 +54,7 @@ export default function AppealScreen() {
                   <RadioRow key={r} label={r} selected={pick === i} onPress={() => setPick(i)} dot="solid" minHeight={48} size={14} />
                 ))}
               </View>
-              <Field label="Tell us more" value={more} onChangeText={setMore} multiline placeholder="The blazer is Maison Verre, bought in October. I can share the receipt." textAlignVertical="top" style={{ height: 'auto', minHeight: 48, paddingTop: 10, lineHeight: 22, borderBottomColor: color.ink }} />
+              <Field label="Tell us more" value={more} onChangeText={setMore} multiline numberOfLines={4} placeholder="The blazer is Maison Verre, bought in October. I can share the receipt." textAlignVertical="top" style={{ height: 'auto', minHeight: 100, paddingTop: 10, lineHeight: 22, borderBottomColor: color.ink }} />
               <Press accessibilityState={{ selected: up }} accessibilityLabel={up ? 'receipt.jpg added. Tap to remove' : 'Add a photo or receipt'} onPress={() => setUp((v) => !v)} style={{ height: 52, borderRadius: 26, borderWidth: 1, borderStyle: 'dashed', borderColor: color.ink, alignItems: 'center', justifyContent: 'center', paddingHorizontal: 20 }}>
                 <Label letterSpacing={2}>{up ? 'receipt.jpg added ✓ · tap to remove' : 'Add a photo or receipt'}</Label>
               </Press>

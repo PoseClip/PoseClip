@@ -131,8 +131,11 @@ export default function ReviewVideoScreen() {
 
       {/* Caption */}
       <View accessibilityLiveRegion="polite" style={{ position: 'absolute', left: 20, right: 20, bottom: bottom + 176, alignItems: 'center' }}>
-        <Text size={16} lineHeight={1.4} color={color.paper} align="center" style={{ backgroundColor: 'rgba(17,17,17,.7)', paddingVertical: 4, paddingHorizontal: 8 }}>
-          {F.cap}
+        {/* The highlight hugs each wrapped line, like the design's inline span (box-decoration-break: clone). */}
+        <Text size={16} lineHeight={1.4} color={color.paper} align="center">
+          <Text size={16} lineHeight={1.4} color={color.paper} style={{ backgroundColor: 'rgba(17,17,17,.7)' }}>
+            {`\u2002${F.cap}\u2002`}
+          </Text>
         </Text>
       </View>
 

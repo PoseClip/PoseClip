@@ -48,7 +48,7 @@ export default function AddSoundScreen() {
           </Text>
           <ScrollView horizontal showsHorizontalScrollIndicator={false} accessibilityRole="radiogroup" accessibilityLabel="Mood" style={{ marginTop: 10 }} contentContainerStyle={{ paddingHorizontal: 16, paddingVertical: 4, gap: 6 }}>
             {MOODS.map((m) => (
-              <Chip key={m} label={m} selected={mood === m} onPress={() => setMood(m)} />
+              <Chip key={m} caps label={m} selected={mood === m} onPress={() => setMood(m)} style={{ height: 36, borderRadius: 18, borderColor: color.ink }} />
             ))}
           </ScrollView>
           <View accessibilityRole="radiogroup" accessibilityLabel="Tracks" style={{ marginTop: 6, paddingHorizontal: 16 }}>

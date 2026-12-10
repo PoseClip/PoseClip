@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Screen, ScreenScroll, Header } from '@/ui';
+import { Screen, ScreenScroll, Header, Icon } from '@/ui';
 import { Rise } from '@/motion';
 import { formatUSD, INSIDER_MONTHLY_CENTS, INSIDER_YEARLY_CENTS } from '@/lib/rules';
 import { HubTitle, PerkList, FinePrint, CtaBar, CtaButton, useCtaBarHeight } from '@/components/protools';
@@ -11,8 +11,8 @@ import { HubTitle, PerkList, FinePrint, CtaBar, CtaButton, useCtaBarHeight } fro
  * Prices come from fees.ts (INSIDER_*). No search params. Back → /Settings.
  */
 const PERKS = [
-  { icon: '→', t: 'Early drop access', b: 'Shop drops an hour before they open to everyone.' },
-  { icon: '↓', t: 'Price-drop alerts', b: 'Know the moment a saved piece is marked down.' },
+  { icon: <Icon name="arrowRight" size={15} strokeWidth={1.8} />, t: 'Early drop access', b: 'Shop drops an hour before they open to everyone.' },
+  { icon: <Icon name="arrowDown" size={15} strokeWidth={1.8} />, t: 'Price-drop alerts', b: 'Know the moment a saved piece is marked down.' },
   { icon: '▶', t: 'No ads in your feed', b: 'Free accounts see one labeled shoppable clip between creator clips. Insiders see none.' },
   { icon: '↺', t: 'Free return shipping', b: 'Once a month, on one order. The seller’s return window still applies.' },
 ];

@@ -73,16 +73,13 @@ export default function EditProfileScreen() {
           <View style={{ paddingHorizontal: 16, paddingBottom: 28, gap: 18 }}>
             <Field label="Name" value={name} onChangeText={setName} autoComplete="name" textContentType="name" style={{ height: 48 }} />
             <Field label="Handle" value={handle} onChangeText={setHandle} autoCapitalize="none" autoCorrect={false} hint={`poseclip.com/@${handle.replace(/^@/, '')}`} style={{ height: 48 }} />
-            <Field
-              label="Bio"
-              value={bio}
-              onChangeText={setBio}
-              multiline
-              numberOfLines={3}
-              style={{ height: undefined, minHeight: 48, paddingTop: 10, lineHeight: 22 }}
-              hint={`${bio.length} / ${BIO_MAX}`}
-              hintColor={over ? color.oxblood : color.sub}
-            />
+            {/* A 3-row textarea (3 × 22.4 + 10 pt) with the count right-aligned beneath it, as designed. */}
+            <View style={{ gap: 2 }}>
+              <Field label="Bio" value={bio} onChangeText={setBio} multiline numberOfLines={3} textAlignVertical="top" style={{ height: undefined, minHeight: 77, paddingTop: 10, lineHeight: 22 }} />
+              <Text size={12} color={over ? color.oxblood : color.sub} accessibilityLiveRegion="polite" style={{ alignSelf: 'flex-end' }}>
+                {`${bio.length} / ${BIO_MAX}`}
+              </Text>
+            </View>
             <Field label="Role and city" value={roleCity} onChangeText={setRoleCity} style={{ height: 48 }} />
             <Field label="Website" value={website} onChangeText={setWebsite} autoCapitalize="none" keyboardType="url" textContentType="URL" style={{ height: 48 }} />
             <View style={{ gap: 10 }}>

@@ -50,7 +50,7 @@ export default function BrandCollabsScreen() {
           <PageIntro eyebrow="Seller hub" title="Post a collab" body="Pay creators a flat fee to post. You fund it up front; creators are paid within 72 hours of posting." />
           <View style={{ paddingHorizontal: 16, gap: 16 }}>
             <Field label="Brief title" value={title} onChangeText={setTitle} maxLength={60} style={{ height: 48 }} />
-            <Field label="What to post" value={ask} onChangeText={setAsk} multiline numberOfLines={3} style={{ height: undefined, minHeight: 72, paddingVertical: 10, paddingHorizontal: 12, lineHeight: 22, textAlignVertical: 'top' }} />
+            <Field label="What to post" value={ask} onChangeText={setAsk} multiline numberOfLines={3} style={{ height: undefined, minHeight: 87, paddingVertical: 10, paddingHorizontal: 12, lineHeight: 22, textAlignVertical: 'top' }} />
             <FinePrint style={{ marginTop: -8 }}>You can say what to show, not what to say. Briefs can’t ask creators to hide negatives or skip the “Paid partnership” label.</FinePrint>
 
             <SectionRule>Fee per creator</SectionRule>

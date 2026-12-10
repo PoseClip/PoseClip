@@ -81,7 +81,10 @@ export default function ChatScreen() {
           keyboardShouldPersistTaps="handled"
           keyboardDismissMode="interactive"
           showsVerticalScrollIndicator={false}
-          onContentSizeChange={() => scroll.current?.scrollToEnd({ animated: extra.length > 0 })}
+          onContentSizeChange={() => {
+            // The thread opens at the top (Today, the shared look); only a new message scrolls to the end.
+            if (extra.length > 0) scroll.current?.scrollToEnd({ animated: true });
+          }}
         >
           <Rise style={{ gap: 8 }}>
             {request ? <RequestBanner name={p.name} onAccept={() => setRequest(false)} onDelete={() => router.navigate('/Inbox')} /> : null}

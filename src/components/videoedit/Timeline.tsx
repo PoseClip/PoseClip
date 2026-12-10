@@ -46,10 +46,11 @@ export function Timeline({ clips, selected, onPick, playhead }: TimelineProps) {
               gap: 1,
             }}
           >
-            <Text size={11} letterSpacing={0.8} uppercase color={on ? color.paper : color.ink} numberOfLines={1}>
+            {/* Centered like the design's button text; the label may run into the side padding so "Detail" fits a 52 pt segment. */}
+            <Text size={11} letterSpacing={0.8} uppercase align="center" color={on ? color.paper : color.ink} numberOfLines={1} style={{ marginHorizontal: -10 }}>
               {c.label}
             </Text>
-            <Text size={11} color={on ? color.paper : color.ink} style={{ opacity: 0.75 }} numberOfLines={1}>
+            <Text size={11} align="center" color={on ? color.paper : color.ink} style={{ opacity: 0.75, marginHorizontal: -10 }} numberOfLines={1}>
               {lenText}
             </Text>
           </Press>
