@@ -6,7 +6,7 @@ import { Rise } from '@/motion';
 import { Label, Text } from '@/theme/Text';
 import { color } from '@/theme/tokens';
 import { useListLoad } from '@/components/profile';
-import { usePlan, ProLocked, ProTag, HubTitle, OptionPills, MetricRow, BarChart, ShareBar } from '@/components/protools';
+import { ProLocked, ProTag, HubTitle, OptionPills, MetricRow, BarChart, ShareBar } from '@/components/protools';
 
 /**
  * What sells · Pro analytics (design/ProAnalytics.dc.html).
@@ -16,7 +16,7 @@ import { usePlan, ProLocked, ProTag, HubTitle, OptionPills, MetricRow, BarChart,
  * Free sellers see the same sample under a locked banner (ProLocked) that links to '/ProPlans'.
  *
  * Search params:
- *  - plan = Free | Pro  (design default Pro; without the param the session plan is used)
+ *  - plan = Free | Pro  (design default Pro: no banner unless ?plan=Free)
  *  - state = loading | empty | error  (preview the looks list states)
  * Back → /Sellers.
  */
@@ -54,7 +54,8 @@ const PIECES = Object.keys(DATA) as (keyof typeof DATA)[];
 
 export default function ProAnalyticsScreen() {
   const params = useLocalSearchParams<{ plan?: string; state?: string }>();
-  const locked = usePlan(params.plan) === 'Free';
+  const planParam = Array.isArray(params.plan) ? params.plan[0] : params.plan;
+  const locked = (planParam ?? 'Pro') === 'Free';
   const [piece, setPiece] = useState<keyof typeof DATA>('loafer');
   const [asked, setAsked] = useState<Partial<Record<keyof typeof DATA, boolean>>>({});
   const d = DATA[piece];

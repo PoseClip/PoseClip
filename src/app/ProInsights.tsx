@@ -79,7 +79,7 @@ export default function ProInsightsScreen() {
                 <Text size={14}>2 sales · $650</Text>
               </View>
               <ColumnChart values={[45, 100, 25, 35, 15, 65]} style={{ marginTop: 4 }} />
-              <BlurView intensity={14} tint="light" style={StyleSheet.absoluteFill} />
+              <BlurView intensity={30} tint="light" style={StyleSheet.absoluteFill} />
             </View>
             <Text size={13} lineHeight={1.45} color={color.body} style={{ marginVertical: 12 }}>
               Pro also shows which of the six angles shoppers watched before buying. You’d also get a magazine storefront, a featured drop and 3 promoted looks a month.

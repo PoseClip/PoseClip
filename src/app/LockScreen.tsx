@@ -3,7 +3,7 @@ import { ScrollView, View } from 'react-native';
 import { Href, useRouter } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
 import Svg, { Defs, LinearGradient, Rect, Stop } from 'react-native-svg';
-import { Screen, Press, AngleClipMark, Icon } from '@/ui';
+import { Screen, Press, AngleClipMark } from '@/ui';
 import { RiseItem } from '@/motion';
 import { Text, Label } from '@/theme/Text';
 import { color } from '@/theme/tokens';
@@ -12,7 +12,7 @@ import { color } from '@/theme/tokens';
  * Alerts on the lock screen (design/LockScreen.dc.html).
  * A lock-screen preview: date, 9:41, then five POSECLIP alerts arrive one every 1.4 s,
  * newest on top; each opens its screen. "Replay alerts" starts over. No search params.
- * Deviation: a 44 pt Close button sits at the top-left (the design has no way back).
+ * Like the design, there are no controls at the top: leave through an alert or the system back gesture.
  */
 const N: { title: string; body: string; href: Href }[] = [
   { title: 'Live now · Maison Verre', body: 'Winter tailoring, part 2 just dropped. 12 pieces, sizes going fast.', href: '/DropLive' },
@@ -35,7 +35,6 @@ export default function LockScreenScreen() {
   }, []);
 
   const shown = N.slice(0, n).reverse();
-  const close = () => (router.canGoBack() ? router.back() : router.replace('/AlertSettings'));
 
   return (
     <Screen dark background={BG}>
@@ -49,9 +48,6 @@ export default function LockScreenScreen() {
         </Defs>
         <Rect x="0" y="0" width="100%" height="100%" fill="url(#lock)" />
       </Svg>
-      <Press accessibilityLabel="Close" onPress={close} style={{ position: 'absolute', top: insets.top, left: 4, width: 44, height: 44, alignItems: 'center', justifyContent: 'center', zIndex: 2 }}>
-        <Icon name="close" size={20} color={color.paper} strokeWidth={1.5} />
-      </Press>
       <View style={{ position: 'absolute', top: Math.max(insets.top, 59) + 11, left: 0, right: 0, alignItems: 'center' }}>
         <Text size={16} color={color.paper} style={{ opacity: 0.85 }}>
           Thursday, December 4

@@ -131,8 +131,13 @@ export function LegalDocument({ sections, variant = 'plain', anchors, openIds = 
         }
         return (
           <View key={s.id} ref={anchors?.register(s.id)} style={{ padding: 16, borderBottomWidth: 1, borderBottomColor: color.line }}>
-            {s.n ? <Label color={color.sub}>{s.n}</Label> : null}
-            <Text size={17} weight={500} accessibilityRole="header" style={{ marginBottom: 6 }}>
+            {/* The design's number is an inline 11 px span on a 16 px line (~23 pt), and the h2 uses Jost's normal line height (~1.45). */}
+            {s.n ? (
+              <Label color={color.sub} lineHeight={23 / 11}>
+                {s.n}
+              </Label>
+            ) : null}
+            <Text size={17} weight={500} lineHeight={1.45} accessibilityRole="header" style={{ marginBottom: 6 }}>
               {s.title}
             </Text>
             {s.body ? (

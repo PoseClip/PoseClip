@@ -28,7 +28,7 @@ export default function OfflineScreen() {
         <Text size={14} lineHeight={1.5} color={color.body} align="center" accessibilityLiveRegion="polite">
           {msg}
         </Text>
-        <Button title={cta} onPress={() => setTries((n) => n + 1)} style={{ height: 54, borderRadius: 27, marginTop: 12 }} />
+        <Button title={cta} onPress={() => setTries((n) => n + 1)} style={{ height: 54, borderRadius: 27, marginTop: 12, alignSelf: 'stretch' }} />
         <Press accessibilityRole="link" onPress={() => router.push('/Profile')} style={{ minHeight: 44, justifyContent: 'center' }}>
           <Text size={13} style={{ textDecorationLine: 'underline' }}>
             Open saved looks

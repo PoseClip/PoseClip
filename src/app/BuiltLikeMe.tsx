@@ -95,7 +95,7 @@ export default function BuiltLikeMeScreen() {
           {on ? (
             <ChipRow accessibilityLabel="Height range" style={{ paddingTop: 12, paddingHorizontal: 16 }}>
               {RANGE_LABELS.map((label, i) => (
-                <Chip key={label} label={label} selected={r === i} onPress={() => setR(i)} />
+                <Chip key={label} caps label={label} selected={r === i} onPress={() => setR(i)} />
               ))}
             </ChipRow>
           ) : null}

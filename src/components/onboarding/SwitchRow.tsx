@@ -41,8 +41,9 @@ export function SwitchRow({ title, detail, value, onValueChange, locked, minHeig
           </Text>
         ) : null}
       </View>
-      <View style={{ opacity: locked ? 0.45 : 1 }} pointerEvents="none">
-        <Switch value={value} onValueChange={flip} accessibilityLabel={title} disabled={locked} />
+      {/* Only the design's .45 fades a locked switch: no `disabled` here, or Press would dim it again. */}
+      <View style={{ opacity: locked ? 0.45 : 1 }} pointerEvents="none" accessibilityElementsHidden importantForAccessibility="no-hide-descendants">
+        <Switch value={value} onValueChange={flip} accessibilityLabel={title} />
       </View>
     </Press>
   );

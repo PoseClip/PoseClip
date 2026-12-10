@@ -86,7 +86,7 @@ export function SellerHubPreview() {
 
       <ChipRow style={{ paddingTop: 16, paddingHorizontal: 16, columnGap: 6 }}>
         {['7 days', '30 days', '90 days'].map((p) => (
-          <Chip key={p} label={p} selected={p === '30 days'} size="s" style={{ height: 34, borderRadius: 17, paddingHorizontal: 14 }} />
+          <Chip key={p} caps label={p} selected={p === '30 days'} />
         ))}
       </ChipRow>
 

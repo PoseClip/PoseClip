@@ -150,16 +150,7 @@ export default function SellersScreen() {
             <>
               <ChipRow accessibilityLabel="Period" style={{ paddingTop: 16, paddingHorizontal: 16 }}>
                 {PERIODS.map((p) => (
-                  <Chip
-                    key={p}
-                    label={p.toUpperCase()}
-                    accessibilityLabel={p}
-                    role="radio"
-                    size="s"
-                    selected={period === p}
-                    onPress={() => setPeriod(p)}
-                    style={{ height: 34, borderRadius: 17, paddingHorizontal: 14 }}
-                  />
+                  <Chip key={p} caps label={p} role="radio" selected={period === p} onPress={() => setPeriod(p)} />
                 ))}
               </ChipRow>
 

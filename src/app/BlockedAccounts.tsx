@@ -63,7 +63,7 @@ export default function BlockedAccountsScreen() {
                       @{handle} · {off ? (tab === 'blocked' ? 'Unblocked' : 'Unmuted') : since}
                     </Text>
                   </View>
-                  <Pill title={cta} tone={off ? 'outline' : 'ink'} accessibilityLabel={off ? name : `${verb} ${name}`} onPress={() => setUndone((s) => ({ ...s, [handle]: !off }))} />
+                  <Pill title={cta} tone={off ? 'outline' : 'ink'} accessibilityLabel={off ? name : `${verb} ${name}`} onPress={() => setUndone((s) => ({ ...s, [handle]: !off }))} style={{ alignSelf: 'center' }} />
                 </View>
               );
             })}

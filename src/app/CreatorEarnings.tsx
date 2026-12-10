@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { View } from 'react-native';
 import { Href, useLocalSearchParams, useRouter } from 'expo-router';
 import { Screen, ScreenScroll, Header, ScreenTitle, Button, ButtonRow, Press, Skeleton, EmptyState, ErrorState } from '@/ui';
@@ -9,53 +9,33 @@ import { COLLAB_CREATOR_SHARE, CREATOR_SHARE_OF_FEE, formatUSD } from '@/lib/rul
 import { ADULT_AGE, ATTRIBUTION_DAYS } from '@/lib/rules/account';
 import { InlineLink } from '@/components/help';
 import { useListLoad } from '@/components/profile';
-import { BarChart, PeriodTabs, minus, pct } from '@/components/money';
+import { minus, pct } from '@/components/money';
 
 /**
  * CreatorEarnings (design/CreatorEarnings.dc.html) · "Creator credit".
  * Available / pending credit, how credit is earned (links: Top creators → /CreatorPayTerms,
  * tax information → /TaxInfo, under 18? → /AdultOnly), shortcuts (→ /PayoutTimeline, /FitScore,
- * /Collabs, /CashOut, /Main "Spend in shop"), and "From your looks": a period filter, a bar per
- * look and the per-look attribution rows (looks → /Angles, cash-outs → /Wallet). Back → /Profile.
- *
- * The period chips and bar chart are additions to the design (the design shows "This month"
- * only); "This month" is the default and its rows are the design's.
+ * /Collabs, /CashOut, /Main "Spend in shop"), and "From your looks" (this month): the per-look
+ * attribution rows (looks → /Angles, cash-outs → /Wallet). Back → /Profile.
  *
  * Search params (previews): `state=loading|empty|error` for the "From your looks" list.
  */
 
-const PERIODS = ['This month', 'Last month', 'Last 90 days'] as const;
-type Period = (typeof PERIODS)[number];
-
 interface Credit {
   name: string;
-  /** Short name for the bar chart. */
-  short?: string;
   meta: string;
   cents: number;
   bg: string;
   href: Href;
 }
 
-const DATA: Record<Period, Credit[]> = {
-  'This month': [
-    { name: 'Look 01 · Cream Tailoring', short: 'Look 01', meta: '14 sales · blazer, trouser', cents: 62_000, bg: '#CBCBC7', href: '/Angles' },
-    { name: 'Look 07 · Brown on brown', short: 'Look 07', meta: '6 sales · loafer', cents: 19_500, bg: '#D6D1C8', href: '/Angles' },
-    { name: 'Look 12 · Black column', short: 'Look 12', meta: '3 sales · knit tank', cents: 5_000, bg: '#EDEDEA', href: '/Angles' },
-    { name: 'Cashed out to Visa \u2022 4821', meta: 'Nov 15', cents: -12_000, bg: '#F2F1EE', href: '/Wallet' },
-  ],
-  'Last month': [
-    { name: 'Look 01 · Cream Tailoring', short: 'Look 01', meta: '9 sales · blazer', cents: 41_000, bg: '#CBCBC7', href: '/Angles' },
-    { name: 'Look 04 · Linen weekend', short: 'Look 04', meta: '4 sales · linen shirt', cents: 9_600, bg: '#E4DDCD', href: '/Angles' },
-  ],
-  'Last 90 days': [
-    { name: 'Look 01 · Cream Tailoring', short: 'Look 01', meta: '31 sales · blazer, trouser', cents: 138_000, bg: '#CBCBC7', href: '/Angles' },
-    { name: 'Look 07 · Brown on brown', short: 'Look 07', meta: '6 sales · loafer', cents: 19_500, bg: '#D6D1C8', href: '/Angles' },
-    { name: 'Look 04 · Linen weekend', short: 'Look 04', meta: '4 sales · linen shirt', cents: 9_600, bg: '#E4DDCD', href: '/Angles' },
-    { name: 'Look 12 · Black column', short: 'Look 12', meta: '3 sales · knit tank', cents: 5_000, bg: '#EDEDEA', href: '/Angles' },
-    { name: 'Cashed out to Visa \u2022 4821', meta: 'Nov 15', cents: -12_000, bg: '#F2F1EE', href: '/Wallet' },
-  ],
-};
+/** "This month", the design's rows. */
+const ROWS: Credit[] = [
+  { name: 'Look 01 · Cream Tailoring', meta: '14 sales · blazer, trouser', cents: 62_000, bg: '#CBCBC7', href: '/Angles' },
+  { name: 'Look 07 · Brown on brown', meta: '6 sales · loafer', cents: 19_500, bg: '#D6D1C8', href: '/Angles' },
+  { name: 'Look 12 · Black column', meta: '3 sales · knit tank', cents: 5_000, bg: '#EDEDEA', href: '/Angles' },
+  { name: 'Cashed out to Visa \u2022 4821', meta: 'Nov 15', cents: -12_000, bg: '#F2F1EE', href: '/Wallet' },
+];
 
 const AVAILABLE_CENTS = 62_000;
 const PENDING_CENTS = 18_400;
@@ -64,10 +44,8 @@ const RELEASED_TODAY_CENTS = 8_450;
 export default function CreatorEarningsScreen() {
   const router = useRouter();
   const params = useLocalSearchParams<{ state?: string }>();
-  const [period, setPeriod] = useState<Period>('This month');
-  const rows = DATA[period];
+  const rows = ROWS;
   const { status, retry } = useListLoad(rows.length, params.state, 600);
-  const bars = rows.filter((r) => r.cents > 0 && r.short).map((r) => ({ label: r.short ?? r.name, cents: r.cents }));
 
   return (
     <Screen>
@@ -120,13 +98,11 @@ export default function CreatorEarningsScreen() {
             <Display size={24} accessibilityRole="header">
               From your looks
             </Display>
-            <Label color={color.sub}>{period}</Label>
+            <Label color={color.sub}>This month</Label>
           </View>
-          <PeriodTabs periods={PERIODS} value={period} onChange={setPeriod} accessibilityLabel="Earnings period" style={{ marginHorizontal: 16, marginTop: 12 }} />
           <View style={{ paddingHorizontal: 16, paddingBottom: 28 }}>
             {status === 'loading' ? (
               <View style={{ gap: 12, paddingTop: 16 }}>
-                <Skeleton height={120} />
                 {[0, 1, 2].map((i) => (
                   <Skeleton key={i} height={60} />
                 ))}
@@ -137,7 +113,6 @@ export default function CreatorEarningsScreen() {
               <EmptyState glyph="◻" title="No credit yet" body={`When someone buys a piece you tagged within ${ATTRIBUTION_DAYS} days of viewing your look, it shows up here.`} style={{ paddingVertical: 32 }} />
             ) : (
               <>
-                {bars.length ? <BarChart data={bars} height={88} accessibilityLabel={`Credit by look, ${period.toLowerCase()}`} style={{ paddingTop: 16, paddingBottom: 8 }} /> : null}
                 {rows.map((r) => (
                   <Press
                     key={r.name + r.meta}

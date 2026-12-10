@@ -41,7 +41,7 @@ export default function ProSizeRunScreen() {
           </Text>
           <ScrollView horizontal showsHorizontalScrollIndicator={false} accessibilityRole="radiogroup" accessibilityLabel="Piece" style={{ marginTop: 9 }} contentContainerStyle={{ paddingHorizontal: 16, paddingVertical: 4, gap: 6 }}>
             {SIZE_RUN_PIECES.map((p, i) => (
-              <Chip key={p.name} label={p.name} selected={i === k} onPress={() => setK(i)} />
+              <Chip key={p.name} caps label={p.name} selected={i === k} onPress={() => setK(i)} />
             ))}
           </ScrollView>
           <View style={{ marginTop: 12, paddingHorizontal: 16 }}>

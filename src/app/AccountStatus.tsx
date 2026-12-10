@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { View } from 'react-native';
+import Svg, { Path } from 'react-native-svg';
 import { Screen, ScreenScroll, Header, ScreenTitle, Row, Button, ButtonRow, Icon } from '@/ui';
 import { Rise } from '@/motion';
 import { Text, Label } from '@/theme/Text';
@@ -31,7 +32,13 @@ export default function AccountStatusScreen() {
           <ScreenTitle title="Account status" />
           <View accessible accessibilityLiveRegion="polite" style={{ margin: 16, padding: 16, backgroundColor: color.surface, flexDirection: 'row', gap: 14, alignItems: 'center' }}>
             <View style={{ width: 48, height: 48, borderRadius: 24, backgroundColor: r ? color.ink : color.oxblood, alignItems: 'center', justifyContent: 'center' }}>
-              <Icon name={r ? 'check' : 'info'} size={22} color={color.paper} strokeWidth={2} />
+              {r ? (
+                <Icon name="check" size={22} color={color.paper} strokeWidth={2} />
+              ) : (
+                <Svg width={22} height={22} viewBox="0 0 24 24" fill="none">
+                  <Path d="M12 7v6M12 17h.01" stroke={color.paper} strokeWidth={2} strokeLinecap="round" />
+                </Svg>
+              )}
             </View>
             <View style={{ flex: 1, gap: 2 }}>
               <Text size={17} weight={500}>

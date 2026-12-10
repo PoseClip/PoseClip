@@ -8,7 +8,7 @@ import { MeasurementField, useFit, fitActions, FIT_SIZES, FIT_PREFERENCES } from
 
 /**
  * Fit Twins · your fit, once (design/FitProfile.dc.html).
- * Back → /Settings. Height slider (58–76 in, shown as 5′6″ with cm beside it),
+ * Back → /Settings. Height slider (58–76 in, shown as 5′6″),
  * usual size for tops (XS–2X) and how you like it to fit (Close, Relaxed,
  * Oversized). Every change is kept in the fit store (src/components/fit/fitStore.ts)
  * so Fit Twins reads it back. "Find my Fit Twins" → /FitTwins. No search params.
@@ -33,7 +33,7 @@ export default function FitProfileScreen() {
               <Label color={color.sub}>Usual size, tops</Label>
               <ChipRow accessibilityLabel="Size">
                 {FIT_SIZES.map((z) => (
-                  <Chip key={z} label={z} selected={fit.size === z} haptic="selection" onPress={() => fitActions.setSize(z)} />
+                  <Chip key={z} caps label={z} selected={fit.size === z} haptic="selection" onPress={() => fitActions.setSize(z)} />
                 ))}
               </ChipRow>
             </View>
@@ -41,7 +41,7 @@ export default function FitProfileScreen() {
               <Label color={color.sub}>How you like it to fit</Label>
               <ChipRow accessibilityLabel="Fit">
                 {FIT_PREFERENCES.map((z) => (
-                  <Chip key={z} label={z} selected={fit.fit === z} haptic="selection" onPress={() => fitActions.setFit(z)} />
+                  <Chip key={z} caps label={z} selected={fit.fit === z} haptic="selection" onPress={() => fitActions.setFit(z)} />
                 ))}
               </ChipRow>
             </View>

@@ -106,10 +106,10 @@ export default function ProCheckoutScreen() {
               <TextInput
                 value={code}
                 onChangeText={(t) => {
-                  setCode(t);
+                  setCode(t.toUpperCase());
                   setTried(false);
                 }}
-                placeholder="Enter code"
+                placeholder="ENTER CODE"
                 placeholderTextColor={color.placeholder}
                 autoCapitalize="characters"
                 autoCorrect={false}
