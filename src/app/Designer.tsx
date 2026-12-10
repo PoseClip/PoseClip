@@ -55,7 +55,7 @@ export default function DesignerScreen() {
   const { status, retry } = useListLoad(state === 'empty' ? 0 : showLooks ? LOOKS.length : PIECES.length, state);
   const cellW = (width - 32 - 2) / 2;
   const icon = (n: 'back' | 'message' | 'share' | 'more', label: string, onPress: () => void) => (
-    <Press key={n} accessibilityLabel={label} onPress={onPress} style={{ width: 44, height: 44, alignItems: 'center', justifyContent: 'center' }}>
+    <Press key={label} accessibilityLabel={label} onPress={onPress} style={{ width: 44, height: 44, alignItems: 'center', justifyContent: 'center' }}>
       <Icon name={n} size={20} strokeWidth={1.5} />
     </Press>
   );
