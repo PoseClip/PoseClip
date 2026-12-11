@@ -31,7 +31,7 @@ export function AngleRing({ active = null, done, size = 20, onDark, strokeWidth 
   const faint = onDark ? 'rgba(255,255,255,.45)' : 'rgba(26,26,26,.3)';
   const hot = onDark ? color.ember : color.oxblood;
   return (
-    <Svg width={size} height={size} viewBox="0 0 24 24" accessible={false} importantForAccessibility="no">
+    <Svg width={size} height={size} viewBox="0 0 24 24" aria-hidden>
       {ANGLES.map((_, i) => {
         const isActive = active === i;
         const isDone = done ? done.includes(i) : true;

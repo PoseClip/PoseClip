@@ -13,8 +13,11 @@ export interface HeaderProps {
   leading?: 'back' | 'close' | 'none';
   /** Where back goes when the design names a screen. Defaults to router.back(). */
   backHref?: Href;
+  /** Accessibility label for the leading button when the design names one ("Back to settings"). */
+  backLabel?: string;
   /** Center: the wordmark (default), a tracked label, or custom. */
-  center?: 'wordmark' | string | React.ReactNode;
+  /** wordmark = mark + word; wordmarkText = the word alone, as the access and consent designs draw it. */
+  center?: 'wordmark' | 'wordmarkText' | string | React.ReactNode;
   /** Right-side 44 pt slot. */
   right?: React.ReactNode;
   onDark?: boolean;
@@ -27,7 +30,7 @@ export interface HeaderProps {
  * Screen header: starts at the top safe-area inset (never hard-coded 59),
  * 44 pt back/close button, centered wordmark or step label, 44 pt right slot.
  */
-export function Header({ leading = 'back', backHref, center = 'wordmark', right, onDark, style, sidePadding = 4 }: HeaderProps) {
+export function Header({ leading = 'back', backHref, backLabel, center = 'wordmark', right, onDark, style, sidePadding = 4 }: HeaderProps) {
   const router = useRouter();
   const insets = useSafeAreaInsets();
   const fg = onDark ? color.paper : color.ink;
@@ -41,13 +44,13 @@ export function Header({ leading = 'back', backHref, center = 'wordmark', right,
       {leading === 'none' ? (
         <View style={{ width: 44 }} />
       ) : (
-        <Press accessibilityLabel={leading === 'close' ? 'Close' : 'Back'} onPress={goBack} style={{ width: 44, height: 44, alignItems: 'center', justifyContent: 'center' }}>
+        <Press accessibilityLabel={backLabel ?? (leading === 'close' ? 'Close' : 'Back')} onPress={goBack} style={{ width: 44, height: 44, alignItems: 'center', justifyContent: 'center' }}>
           <Icon name={leading === 'close' ? 'close' : 'back'} size={20} color={fg} strokeWidth={1.5} />
         </Press>
       )}
       <View style={{ flex: 1, alignItems: 'center' }}>
-        {center === 'wordmark' ? (
-          <Wordmark onDark={onDark} />
+        {center === 'wordmark' || center === 'wordmarkText' ? (
+          <Wordmark variant={center === 'wordmark' ? 'header' : 'headerText'} onDark={onDark} />
         ) : typeof center === 'string' ? (
           <Label letterSpacing={1.5} color={onDark ? color.darkText : color.sub}>
             {center}

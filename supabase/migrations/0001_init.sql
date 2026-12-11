@@ -107,6 +107,10 @@ create or replace function redeem_access_code(p_code text) returns boolean
 language plpgsql security definer set search_path = public as $$
 declare c access_codes;
 begin
+  -- Only a signed-in member who is still on the waitlist can take a seat, so a
+  -- code can't be burned by anonymous or repeated calls.
+  if auth.uid() is null then return false; end if;
+  if not exists (select 1 from profiles p where p.id = auth.uid() and p.waitlisted) then return false; end if;
   select * into c from access_codes where code = upper(p_code) for update;
   if not found or c.expires_at <= now() or c.used >= c.seats then return false; end if;
   update access_codes set used = used + 1 where code = c.code;
@@ -135,9 +139,17 @@ create table consent_appeals (
   decision text,
   decided_at timestamptz,
   -- Appeal documents are deleted 30 days after the decision unless the law requires keeping them longer.
-  delete_after timestamptz generated always as (decided_at + interval '30 days') stored,
+  -- (Kept by the trigger below: timestamptz + interval is not immutable, so it can't be a generated column.)
+  delete_after timestamptz,
   created_at timestamptz not null default now()
 );
+
+create or replace function consent_appeals_retention() returns trigger language plpgsql as $$
+begin
+  new.delete_after := case when new.decided_at is null then null else new.decided_at + interval '30 days' end;
+  return new;
+end $$;
+create trigger consent_appeals_retention before insert or update on consent_appeals for each row execute function consent_appeals_retention();
 
 -- ---------------------------------------------------------------------------
 -- Looks, clips, pieces and tags
@@ -330,7 +342,8 @@ create table payouts (
   created_at timestamptz not null default now()
 );
 
-create or replace function schedule_creator_pay() returns trigger language plpgsql as $$
+-- Runs as the definer: the seller who marks the order delivered has no insert right on payouts.
+create or replace function schedule_creator_pay() returns trigger language plpgsql security definer set search_path = public as $$
 begin
   if new.status = 'delivered' and old.status <> 'delivered' and new.attributed_creator_id is not null then
     insert into payouts (order_id, payee_id, kind, amount_cents, release_at)
@@ -347,12 +360,41 @@ create table tax_forms (
   on_file_at timestamptz not null default now()
 );
 
+-- Every cash-out is recorded so the available balance goes down.
+create table cash_outs (
+  id uuid primary key default gen_random_uuid(),
+  owner_id uuid not null references profiles (id) on delete restrict,
+  amount_cents int not null check (amount_cents > 0),
+  method text not null check (method in ('bank', 'instant', 'apple')),
+  created_at timestamptz not null default now()
+);
+
+-- Released payouts minus what has already been cashed out.
+create or replace function available_balance_cents(p_user uuid) returns int
+language sql stable security definer set search_path = public as $$
+  select coalesce((select sum(amount_cents - held_cents) from payouts where payee_id = p_user and status = 'released'), 0)
+       - coalesce((select sum(amount_cents) from cash_outs where owner_id = p_user), 0)
+$$;
+
 -- Creator cash-out: $100 minimum, W-9 (or W-8BEN) first.
 create or replace function can_cash_out(p_user uuid) returns boolean
 language sql stable security definer set search_path = public as $$
   select exists (select 1 from tax_forms t where t.owner_id = p_user)
-     and coalesce((select sum(amount_cents - held_cents) from payouts where payee_id = p_user and status = 'released'), 0) >= 10000
+     and available_balance_cents(p_user) >= 10000
 $$;
+
+-- Cash out: checks the gate and the balance inside one transaction and records the ledger row.
+create or replace function cash_out(p_amount_cents int, p_method text) returns uuid
+language plpgsql security definer set search_path = public as $$
+declare v_id uuid;
+begin
+  if auth.uid() is null then raise exception 'Sign in first'; end if;
+  perform 1 from profiles where id = auth.uid() for update;
+  if not can_cash_out(auth.uid()) then raise exception 'W-9 first and a $100 minimum'; end if;
+  if p_amount_cents < 10000 or p_amount_cents > available_balance_cents(auth.uid()) then raise exception 'Amount is outside the available balance'; end if;
+  insert into cash_outs (owner_id, amount_cents, method) values (auth.uid(), p_amount_cents, p_method) returning id into v_id;
+  return v_id;
+end $$;
 
 -- ---------------------------------------------------------------------------
 -- Row-level security on every table
@@ -374,6 +416,7 @@ alter table messages enable row level security;
 alter table orders enable row level security;
 alter table payouts enable row level security;
 alter table tax_forms enable row level security;
+alter table cash_outs enable row level security;
 
 create policy "profiles are public to read" on profiles for select using (true);
 create policy "own profile" on profiles for insert with check (id = auth.uid());
@@ -413,7 +456,7 @@ create policy "own look pieces" on look_pieces for all using (exists (select 1 f
 create policy "follows visible" on follows for select using (follower_id = auth.uid() or followee_id = auth.uid());
 create policy "follow" on follows for insert with check (follower_id = auth.uid());
 create policy "unfollow" on follows for delete using (follower_id = auth.uid() or followee_id = auth.uid());
-create policy "approve follow" on follows for update using (followee_id = auth.uid());
+create policy "approve follow" on follows for update using (followee_id = auth.uid()) with check (followee_id = auth.uid());
 create policy "own blocks" on blocks for all using (blocker_id = auth.uid()) with check (blocker_id = auth.uid());
 create policy "own views" on look_views for all using (viewer_id = auth.uid()) with check (viewer_id = auth.uid());
 
@@ -425,3 +468,4 @@ create policy "place order" on orders for insert with check (buyer_id = auth.uid
 create policy "seller updates order" on orders for update using (seller_id = auth.uid());
 create policy "own payouts" on payouts for select using (payee_id = auth.uid());
 create policy "own tax form" on tax_forms for all using (owner_id = auth.uid()) with check (owner_id = auth.uid());
+create policy "own cash-outs" on cash_outs for select using (owner_id = auth.uid());  -- writes go through cash_out()

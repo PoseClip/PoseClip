@@ -59,8 +59,10 @@ export function splitSellerHubSale(saleCents: number, opts: SellerHubOptions): S
   const rate = opts.fitVerified ? FIT_VERIFIED_BRAND_RATE : SELLER_HUB_FEE;
   const feeCents = round(saleCents * rate);
   const creatorCents = opts.creatorDrove ? round(saleCents * CREATOR_SHARE_OF_FEE) : 0;
-  // On fit-verified orders the extra 5% stays with the creator pool per the 85/15 split note; keep it simple and
-  // explicit: creator gets 10% of the sale when they drove it, POSECLIP the rest of the fee.
+  // Fit-verified orders: the brand pays 25%. The creator who drove the sale still gets 10% of the sale and
+  // POSECLIP the rest of the fee (15%). CANVAS_NOTES.md pairs the 25% with "creators 85%, PoseClip 15%";
+  // if that means 85% of the fee, change CREATOR_SHARE_OF_FEE here and in split_seller_hub_sale together.
+  // TODO(product): confirm the fit-verified creator share.
   let poseclipCents = feeCents - creatorCents;
   if (opts.foundingWaiver && opts.creatorDrove) poseclipCents = Math.max(0, poseclipCents - round(saleCents * POSECLIP_SHARE_OF_FEE));
   else if (opts.foundingWaiver) poseclipCents = Math.max(0, poseclipCents - round(saleCents * POSECLIP_SHARE_OF_FEE));

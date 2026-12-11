@@ -1,4 +1,4 @@
-import React, { useCallback, useEffect, useState } from 'react';
+import React, { useCallback, useEffect, useRef, useState } from 'react';
 import { Modal, Pressable, StyleProp, View, ViewStyle } from 'react-native';
 import { useRouter } from 'expo-router';
 import { useSafeAreaInsets } from 'react-native-safe-area-context';
@@ -102,9 +102,17 @@ export function Sheet({ visible, onClose, children, title, handle = true, maxHei
 export function SheetScreen({ children, title, dark, maxHeight }: { children: React.ReactNode; title: string; dark?: boolean; maxHeight?: number }) {
   const router = useRouter();
   const [open, setOpen] = useState(true);
+  const timer = useRef<ReturnType<typeof setTimeout> | null>(null);
+  useEffect(
+    () => () => {
+      if (timer.current) clearTimeout(timer.current);
+    },
+    [],
+  );
   const close = () => {
+    if (timer.current) return;
     setOpen(false);
-    setTimeout(() => (router.canGoBack() ? router.back() : router.replace('/Main')), 220);
+    timer.current = setTimeout(() => (router.canGoBack() ? router.back() : router.replace('/Main')), 220);
   };
   return (
     <View style={{ flex: 1 }}>

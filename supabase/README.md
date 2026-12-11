@@ -12,3 +12,11 @@ Apply locally:
 npx supabase start
 npx supabase db reset
 ```
+
+Server-rule tests (runs the migration and `tests/rules.sql` on a throwaway local Postgres; the `auth` schema is stubbed by `tests/local-auth-stub.sql`):
+
+```bash
+supabase/tests/run.sh
+```
+
+It checks: under-16 refused, reserved usernames held, memorial text forces a look private, the 20% split with 2.9% + 30¢ on top, a seller marking an order delivered schedules the creator's payout under the seller's own RLS, invite seats can't be burned by anonymous or repeat calls, the $100 cash-out gate with a W-9 first and a ledger that lowers the balance, 16–17s forced to Stylist with consent pending and only messaged by people they follow, and selling being 18+.

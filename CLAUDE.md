@@ -20,6 +20,9 @@ src/motion/              springs.ts (snappy/smooth/bouncy), Rise (staggered rows
 src/ui/                  Press, Button, Switch, Chip/ChipRow, Row/Section, Field, Header/ScreenTitle,
                          Screen/ScreenScroll/BottomBar, TabBar, Sheet/SheetScreen, Toast, Skeleton/EmptyState/ErrorState,
                          Figure/Avatar, Wordmark/AngleClipMark, AngleRing, Icon
+src/components/<flow>/   screen-group components (feed, profile, shop, settings, social, discover, onboarding,
+                         access, security, runway, inbox, orders, create, fit, help, capture, videoedit,
+                         seller, storefront, money, wallet, pro, protools, live, drops); each has an index.ts
 src/lib/rules/           business rules with tests (fees, memorial, account, music)
 src/state/               createStore + session, bag, lookbooks, draft (create flow)
 src/navigation/          screens.ts (generated), PlaceholderScreen
@@ -27,7 +30,7 @@ scripts/check-routes.mjs regenerates screens.ts + docs/ROUTES.md, creates placeh
 supabase/migrations/     schema, server-side rules, RLS
 ```
 
-Import with the `@/` alias (`@/ui`, `@/theme`, `@/motion`, `@/lib/rules`, `@/state`).
+Import with the `@/` alias (`@/ui`, `@/theme`, `@/motion`, `@/lib/rules`, `@/state`, `@/components/<flow>`). Reuse a flow's components before adding new ones; `src/ui`, `src/theme`, `src/motion` and `src/state` are the shared kit and change rarely.
 
 ## How to build a screen
 1. Open `design/<Screen>.dc.html`. Read the markup top to bottom and the script's `renderVals()` for data and behaviour.
@@ -54,7 +57,7 @@ Import with the `@/` alias (`@/ui`, `@/theme`, `@/motion`, `@/lib/rules`, `@/sta
 - Share, photo picker and camera flip use the phone's own sheets and APIs. Pro checkout finishes on poseclip.com (Stripe), not App Store purchase.
 
 ## Navigation
-Single root `Stack` (`src/app/_layout.tsx`), headers off, 380 ms slide; feed tabs cross-fade. Sheet screens (`Unfollow`, `Block`, `LookOptions`, `Report`, `ChatOptions`, `CancelOrder`) are transparent modals built with `SheetScreen`. Camera/live screens are full-screen modals. `TabBar` uses `router.navigate` so tabs never stack. Screens with a tab bar in the design: Main, Look, Angles, Runway, Highlights, Profile, Search, Inbox, Notifications, PersonProfile.
+Single root `Stack` (`src/app/_layout.tsx`), headers off, 380 ms slide; feed tabs cross-fade. Sheet screens (`Unfollow`, `Block`, `LookOptions`, `Report`, `ChatOptions`) are transparent modals built with `SheetScreen`; `CancelOrder` is a full page (normal stack screen). Camera/live screens are full-screen modals. `TabBar` uses `router.navigate` so tabs never stack. Screens with a tab bar in the design: Main, Look, Angles, Runway, Highlights, Profile, Search, Inbox, Notifications, PersonProfile.
 
 ## Done means
 A screen matches its design file side by side, passes `docs/QA_CHECKLIST.md`, every link and button goes where the design says (`npm run routes:check` is clean for it), and it handles the app states.

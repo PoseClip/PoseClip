@@ -1,7 +1,7 @@
 import React from 'react';
 import { StyleProp, View, ViewStyle } from 'react-native';
 import { Press, PressProps } from './Press';
-import { Text } from '@/theme/Text';
+import { Label, Text } from '@/theme/Text';
 import { color } from '@/theme/tokens';
 
 export interface ChipProps extends Omit<PressProps, 'children'> {
@@ -13,13 +13,15 @@ export interface ChipProps extends Omit<PressProps, 'children'> {
   size?: 'm' | 's';
   /** Light variant on dark photos: white outline, translucent fill. */
   onDark?: boolean;
+  /** Design filter chips: 11 pt uppercase tracked label on a 34 pt pill (Search, Notifications, Drops…). */
+  caps?: boolean;
   left?: React.ReactNode;
   style?: StyleProp<ViewStyle>;
 }
 
 /** Selectable pill chip. Selected: ink fill, white text. Unselected: lineStrong outline. */
-export function Chip({ label, selected = false, role = 'radio', size = 'm', onDark, left, style, ...rest }: ChipProps) {
-  const h = size === 'm' ? 38 : 30;
+export function Chip({ label, selected = false, role = 'radio', size = 'm', onDark, caps, left, style, ...rest }: ChipProps) {
+  const h = caps ? 34 : size === 'm' ? 38 : 30;
   const bg = selected ? (onDark ? color.paper : color.ink) : onDark ? 'rgba(255,255,255,.14)' : color.paper;
   const fg = selected ? (onDark ? color.ink : color.paper) : onDark ? color.paper : color.ink;
   const border = selected ? (onDark ? color.paper : color.ink) : onDark ? 'rgba(255,255,255,.4)' : color.lineStrong;
@@ -45,9 +47,15 @@ export function Chip({ label, selected = false, role = 'radio', size = 'm', onDa
       ]}
     >
       {left}
-      <Text size={size === 'm' ? 13 : 11} color={fg} numberOfLines={1}>
-        {label}
-      </Text>
+      {caps ? (
+        <Label size={11} letterSpacing={1.3} color={fg} numberOfLines={1}>
+          {label}
+        </Label>
+      ) : (
+        <Text size={size === 'm' ? 13 : 11} color={fg} numberOfLines={1}>
+          {label}
+        </Text>
+      )}
     </Press>
   );
 }
